@@ -1,0 +1,9 @@
+Licences and credits of the data downloads
+
+These files are made from the public boards of other organizations. Where a board publishes its data under a licence that asks for credit, its benchmark is listed below with the licence and the credit to give. A benchmark that is not listed has no such licence recorded in H2O.ai's data. Every row names its benchmark and the day the board was read, and llms.txt on the page gives each board's address.
+
+EnergyBench by Foretec
+  Files:   energybench.csv, and this benchmark's rows in h2o-benchmarks.csv
+  Board:   https://energybench.foretec.co/
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), covering the board's data and scores
+  Credit:  EnergyBench by Foretec
