@@ -29,41 +29,43 @@ rank,model,author,open_weights,listing,composite,capability,intelligence,calibra
 28,Clef (Cloudflare),Model author not reported,No,ranked,18.652173,58.078072,47.40309,68.753054,75.731576,32.193053,No
 29,GPT-6 Luna via OpenAI Decisions (OpenAI),OpenAI,No,ranked,17.305447,62.868586,45.001713,80.735458,81.944592,32.236655,No
 30,Winnow-12B (Q8_0 + F16 vision projector),Model author not reported,No,ranked,17.076041,49.993274,38.631948,61.354599,82.529427,37.968863,No
-31,Image Hopper (HopitAI),Model author not reported,No,ranked,15.299609,51.682148,32.493234,70.871061,83.15802,42.654459,No
-32,OmniJev-Qwen3.5-9B-v4 (tzcfly),tzcfly (model repository owner),No,ranked,14.988416,33.143127,29.009173,37.27708,89.464406,57.613028,No
-33,OmniJev 4B (tinnel123),tinnel123 (model repository owner),No,ranked,14.830724,47.211306,28.040398,66.382214,86.373017,49.332425,No
-34,Reflex 4B (released stable configuration),Model author not reported,No,ranked,13.799726,53.343727,27.366047,79.321408,85.669045,48.431674,No
-35,GPT-6 Luna (low reasoning effort),Hosted API provider,No,ranked,12.189124,74.440162,72.403726,76.476597,64.618377,25.039489,No
-36,Bonsai-2-27B v2 PQ2_0 + Q8_0 MMProj,Model author not reported,No,ranked,11.982904,63.069903,43.227289,82.912517,72.870865,28.923657,No
-37,CUA-S1 4B,cua-ai (model repository owner),No,ranked,11.538924,48.205886,28.883584,67.528188,81.852964,42.855286,No
-38,Visual-Jev generic (zero-shot Qwen3.5-4B baseline),Qwen (model repository owner),No,ranked,11.136399,56.730444,29.700913,83.759974,80.551628,40.406488,No
-39,Mapika decider-2b-vision BF16,Model author not reported,No,ranked,9.520408,42.838795,23.076242,62.601347,85.763693,53.979691,No
-40,vjev-vision (yah01),yah01 (model repository owner),No,ranked,8.857241,55.663746,21.72754,89.599952,89.732684,58.998294,No
-41,Visual-Jev 4B Answer-SFT,guanxuyu (model repository owner),No,ranked,8.706793,35.886804,24.030767,47.742841,84.20244,47.436157,No
-42,GPT-5.6 Luna,Hosted API provider,No,ranked,7.870043,76.823975,75.994003,77.653947,66.621736,20.908249,No
-43,Jevify Gemma 4 E4B,kushalpatil (model repository owner),No,ranked,7.261254,43.713651,20.43584,66.991461,89.841645,58.71733,No
-44,JPT-0.8B (kirp / llm2jev),kirp (model repository owner),No,ranked,7.170925,46.068419,20.418452,71.718387,87.144309,53.679571,No
-45,Glance (frozen Qwen3-VL-4B),Qwen (model repository owner),No,ranked,6.853979,28.425743,21.255834,35.595651,87.772224,52.801751,No
-46,Gemini 3.1 Flash Lite,Hosted API provider,No,ranked,6.452066,46.83402,45.701496,47.966545,74.437793,22.120029,No
-47,diffusiongemma-26b djev v10 step160 (snowicarus),snowicarus (model repository owner),No,ranked,5.902685,36.73985,23.225024,50.254676,82.895445,41.203055,No
-48,imajev 2B,mohit67890 (model repository owner),No,ranked,5.758835,46.418681,19.524067,73.313294,85.15112,47.962646,No
-49,"Gevva E4B (text checkpoint, image input)",davidburhans (model repository owner),No,ranked,4.139103,49.575467,17.377596,81.773338,84.121774,46.957287,No
-50,Liquid d1-3B (Liquid AI),Liquid AI,Yes,ranked,4.096383,47.781214,16.305929,79.2565,87.59772,54.081859,No
-51,djev-distill-v4 (tarsur385),tarsur385 (model repository owner),No,ranked,3.615593,40.246912,18.818077,61.675748,82.877443,41.076687,No
-52,Jevify Qwen3-VL-2B T2,Praveenrajus (model repository owner),No,ranked,3.287126,43.932256,15.05698,72.807532,86.958645,53.467799,No
-53,OmniJev 2B (tinnel123),tinnel123 (model repository owner),No,ranked,3.16763,37.93118,14.999978,60.862381,87.566518,52.268097,No
-54,Gevva E2B multimodal,davidburhans (model repository owner),No,ranked,2.018756,47.336749,12.750615,81.922883,85.052162,48.825702,No
-55,jev-spatial (Fr0zencr4nE),Fr0zencr4nE (model repository owner),No,ranked,1.969794,26.231722,12.739376,39.724067,89.749693,58.782835,No
-56,"JEVision (divyanshx11, visual route)",Qwen (model repository owner),No,ranked,1.844492,16.201179,15.011091,17.391266,83.816791,44.992613,No
-57,OmniJev 0.8B (tinnel123),tinnel123 (model repository owner),No,ranked,1.571382,38.582913,11.413026,65.7528,88.352564,54.102566,No
-58,PlayJev 0.8B,OmniJev (model repository owner),No,ranked,0.502441,25.598351,7.609178,43.587524,87.253527,53.893916,No
-59,Liquid d1-omni-600M (Liquid AI),Liquid AI,Yes,ranked,0.236759,26.537495,5.734487,47.340503,90.948094,63.581119,No
-60,djev-dev BF16,Model author not reported,No,ranked,0.039395,25.406742,3.93986,46.873624,83.053743,35.369123,No
-61,Qevi-2B (MeerDevelopment),MeerDevelopment (model repository owner),No,ranked,0.025179,11.149289,2.676661,19.621918,86.360899,52.301413,No
-62,djev-spark NVFP4,Model author not reported,No,ranked,0.002735,24.52332,1.515935,47.530704,83.697759,36.587632,No
-63,OpenJev 4B NLI v2 (official image-premise path),Model author not reported,No,ranked,0.0,8.20441,16.408821,0.0,75.086254,33.917695,No
-64,OpenJev 4B NLI v5,AlexWortega (model repository owner),No,ranked,0.0,16.40808,32.816159,0.0,75.10978,33.954037,No
-65,Gemini 3.8 Flash,Hosted API provider,No,ranked,0.0,19.342745,7.609205,31.076285,63.618441,0.0,No
+31,Minimodels Optical,Minimodels,Yes,ranked,15.888657,79.43424,67.845423,91.023058,72.313848,27.465433,No
+32,Image Hopper (HopitAI),Model author not reported,No,ranked,15.299609,51.682148,32.493234,70.871061,83.15802,42.654459,No
+33,OmniJev-Qwen3.5-9B-v4 (tzcfly),tzcfly (model repository owner),No,ranked,14.988416,33.143127,29.009173,37.27708,89.464406,57.613028,No
+34,OmniJev 4B (tinnel123),tinnel123 (model repository owner),No,ranked,14.830724,47.211306,28.040398,66.382214,86.373017,49.332425,No
+35,Minimodels Vision One,Minimodels,Yes,ranked,13.843365,70.778341,62.058135,79.498546,70.448869,26.428176,No
+36,Reflex 4B (released stable configuration),Model author not reported,No,ranked,13.799726,53.343727,27.366047,79.321408,85.669045,48.431674,No
+37,GPT-6 Luna (low reasoning effort),Hosted API provider,No,ranked,12.189124,74.440162,72.403726,76.476597,64.618377,25.039489,No
+38,Bonsai-2-27B v2 PQ2_0 + Q8_0 MMProj,Model author not reported,No,ranked,11.982904,63.069903,43.227289,82.912517,72.870865,28.923657,No
+39,CUA-S1 4B,cua-ai (model repository owner),No,ranked,11.759433,48.42708,29.104778,67.749382,81.852964,42.855286,No
+40,Visual-Jev generic (zero-shot Qwen3.5-4B baseline),Qwen (model repository owner),No,ranked,11.136399,56.730444,29.700913,83.759974,80.551628,40.406488,No
+41,Mapika decider-2b-vision BF16,Model author not reported,No,ranked,9.520408,42.838795,23.076242,62.601347,85.763693,53.979691,No
+42,vjev-vision (yah01),yah01 (model repository owner),No,ranked,8.857241,55.663746,21.72754,89.599952,89.732684,58.998294,No
+43,Visual-Jev 4B Answer-SFT,guanxuyu (model repository owner),No,ranked,8.706793,35.886804,24.030767,47.742841,84.20244,47.436157,No
+44,GPT-5.6 Luna,Hosted API provider,No,ranked,7.870043,76.823975,75.994003,77.653947,66.621736,20.908249,No
+45,Jevify Gemma 4 E4B,kushalpatil (model repository owner),No,ranked,7.261254,43.713651,20.43584,66.991461,89.841645,58.71733,No
+46,JPT-0.8B (kirp / llm2jev),kirp (model repository owner),No,ranked,7.170925,46.068419,20.418452,71.718387,87.144309,53.679571,No
+47,Glance (frozen Qwen3-VL-4B),Qwen (model repository owner),No,ranked,6.853979,28.425743,21.255834,35.595651,87.772224,52.801751,No
+48,Gemini 3.1 Flash Lite,Hosted API provider,No,ranked,6.452066,46.83402,45.701496,47.966545,74.437793,22.120029,No
+49,diffusiongemma-26b djev v10 step160 (snowicarus),snowicarus (model repository owner),No,ranked,5.902685,36.73985,23.225024,50.254676,82.895445,41.203055,No
+50,imajev 2B,mohit67890 (model repository owner),No,ranked,5.758835,46.418681,19.524067,73.313294,85.15112,47.962646,No
+51,"Gevva E4B (text checkpoint, image input)",davidburhans (model repository owner),No,ranked,4.139103,49.575467,17.377596,81.773338,84.121774,46.957287,No
+52,Liquid d1-3B (Liquid AI),Liquid AI,Yes,ranked,4.096383,47.781214,16.305929,79.2565,87.59772,54.081859,No
+53,djev-distill-v4 (tarsur385),tarsur385 (model repository owner),No,ranked,3.615593,40.246912,18.818077,61.675748,82.877443,41.076687,No
+54,Jevify Qwen3-VL-2B T2,Praveenrajus (model repository owner),No,ranked,3.287126,43.932256,15.05698,72.807532,86.958645,53.467799,No
+55,OmniJev 2B (tinnel123),tinnel123 (model repository owner),No,ranked,3.16763,37.93118,14.999978,60.862381,87.566518,52.268097,No
+56,jev-spatial (Fr0zencr4nE),Fr0zencr4nE (model repository owner),No,ranked,2.061926,26.452916,12.96057,39.945261,89.749693,58.782835,No
+57,Gevva E2B multimodal,davidburhans (model repository owner),No,ranked,2.018756,47.336749,12.750615,81.922883,85.052162,48.825702,No
+58,"JEVision (divyanshx11, visual route)",Qwen (model repository owner),No,ranked,1.844492,16.201179,15.011091,17.391266,83.816791,44.992613,No
+59,OmniJev 0.8B (tinnel123),tinnel123 (model repository owner),No,ranked,1.571382,38.582913,11.413026,65.7528,88.352564,54.102566,No
+60,PlayJev 0.8B,OmniJev (model repository owner),No,ranked,0.502441,25.598351,7.609178,43.587524,87.253527,53.893916,No
+61,Liquid d1-omni-600M (Liquid AI),Liquid AI,Yes,ranked,0.236759,26.537495,5.734487,47.340503,90.948094,63.581119,No
+62,djev-dev BF16,Model author not reported,No,ranked,0.039395,25.406742,3.93986,46.873624,83.053743,35.369123,No
+63,Qevi-2B (MeerDevelopment),MeerDevelopment (model repository owner),No,ranked,0.025179,11.149289,2.676661,19.621918,86.360899,52.301413,No
+64,djev-spark NVFP4,Model author not reported,No,ranked,0.002735,24.52332,1.515935,47.530704,83.697759,36.587632,No
+65,OpenJev 4B NLI v2 (official image-premise path),Model author not reported,No,ranked,0.0,8.20441,16.408821,0.0,75.086254,33.917695,No
+66,OpenJev 4B NLI v5,AlexWortega (model repository owner),No,ranked,0.0,16.40808,32.816159,0.0,75.10978,33.954037,No
+67,Gemini 3.8 Flash,Hosted API provider,No,ranked,0.0,19.342745,7.609205,31.076285,63.618441,0.0,No
 ,H2O-Lightning-4B v1.4.1 @d7f1b05a (image),H2O.ai,Yes,unranked,68.513737,71.837263,55.482492,88.192034,88.719198,56.343302,No
 ,Standard One 3B,StandardThinking (model repository owner),No,unranked,,49.553367,13.499357,85.607378,84.969732,,No
 ,Standard One 8B,StandardThinking (model repository owner),No,unranked,,51.54923,27.660471,75.437989,83.344118,,No
