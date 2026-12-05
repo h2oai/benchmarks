@@ -31,6 +31,5 @@ rank,framework,model,organization,events,level1,level2,level3,level4,score,h2o
 30,HorizonCast-A-v0.3.2,DeepSeek-V4-Pro-0813,Individual_AI_Researcher,66,66.67,45.45,24.98,18.37,30.6,No
 31,HorizonCast-A-v0.3.1,GPT-6-Astra,Individual_AI_Researcher,66,53.33,45.45,41.15,8.89,30.32,No
 32,email-submission,Busuanzi-V3,gmail.com,66,66.67,40.91,35.8,10.67,29.85,No
-33,email-submission,Jiarong Wen (model unspecified),gmail.com,66,73.33,36.36,29.44,12.44,28.42,No
-34,email-submission,OP-Gemini4,nuaa.edu.cn,66,60.0,31.82,23.67,20.17,27.53,No
-35,email-submission,OpenPredictor-Baseline-Gemini4,nuaa.edu.cn,66,46.67,31.82,16.99,0.0,16.13,No
+33,email-submission,OP-Gemini4,nuaa.edu.cn,66,60.0,31.82,23.67,20.17,27.53,No
+34,email-submission,OpenPredictor-Baseline-Gemini4,nuaa.edu.cn,66,46.67,31.82,16.99,0.0,16.13,No

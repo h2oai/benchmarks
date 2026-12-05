@@ -1,23 +1,21 @@
 rank,method,organization,type,pairwise_win_rate,questions_answered,h2o
-1,H2O.ai SuperAgent,H2O.ai,participant,68.73,95,Yes
-2,Apodex-FutureFlow,Apodex,participant,68.36,97,No
-3,H2O.ai Marina,H2O.ai,participant,62.82,96,Yes
-4,Vac,,entrant,58.01,76,No
-5,worldVac,Astraculum,participant,53.19,97,No
-6,Crowd,,baseline,52.31,97,No
-7,Persistence,,baseline,43.58,97,No
-8,YuLan-OneSim,Renmin University of China,participant,41.78,72,No
-9,Gemini 3.1 Pro · web,,llm,37.09,70,No
-10,Gemini 3.1 Pro · web+sfc,,llm,36.81,70,No
-11,Claude Sonnet 5 · web+sfc,,llm,36.63,70,No
-12,ZhengZheng Forecaster,xuanzhengwenhua,participant,36.31,97,No
-13,Claude Sonnet 5 · web,,llm,34.56,70,No
-14,GPT-5.6 Luna · web+sfc,,llm,33.43,70,No
-15,DeepSeek V4 Pro · web+sfc,,llm,32.09,64,No
-16,DeepSeek V4 Pro · web,,llm,31.25,63,No
-17,GPT-5.6 Luna · web,,llm,29.86,70,No
-18,GLM-5.2 · web,,llm,29.35,60,No
-19,EWMA,,baseline,29.29,70,No
-20,GLM-5.2 · web+sfc,,llm,28.86,66,No
-21,Linear trend,,baseline,18.08,70,No
-22,Climatology,,baseline,17.5,70,No
+1,H2O.ai SuperAgent,H2O.ai,participant,68.27,87,Yes
+2,Apodex-FutureFlow,Apodex,participant,67.83,89,No
+3,H2O.ai Marina,H2O.ai,participant,61.42,89,Yes
+4,Vac,,entrant,53.32,66,No
+5,worldVac,Astraculum,participant,51.58,89,No
+6,Crowd,,baseline,51.51,89,No
+7,YuLan-OneSim,Renmin University of China,participant,43.53,64,No
+8,Persistence,,baseline,39.79,89,No
+9,Claude Sonnet 5 · web+sfc,,llm,38.99,66,No
+10,Gemini 3.1 Pro · web,,llm,37.75,66,No
+11,Gemini 3.1 Pro · web+sfc,,llm,36.93,66,No
+12,Claude Sonnet 5 · web,,llm,36.47,66,No
+13,GPT-5.6 Luna · web+sfc,,llm,35.53,66,No
+14,DeepSeek V4 Pro · web+sfc,,llm,34.43,63,No
+15,ZhengZheng Forecaster,xuanzhengwenhua,participant,34.32,89,No
+16,DeepSeek V4 Pro · web,,llm,33.13,63,No
+17,GPT-5.6 Luna · web,,llm,32.35,66,No
+18,EWMA,,baseline,28.54,61,No
+19,Climatology,,baseline,16.54,61,No
+20,Linear trend,,baseline,15.76,61,No
