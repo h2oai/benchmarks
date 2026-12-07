@@ -1,37 +1,41 @@
 rank,model,organization,model_type,win_rate_pct,skill_score_pct,skill_rank,commercial_use,h2o
-1,ci-proto,Continuous Intelligence,pretrained,89.2857,51.5086,1,Yes,No
-2,TimeH2O-v1,H2O.ai,pretrained,88.9714,50.8334,2,No,Yes
-3,Timestral-209M,Mistral AI,pretrained,86.3714,50.3902,3,No,No
-4,ChakraTS-OS-10M,YHat Labs,pretrained,83.8286,49.9214,4,No,No
-5,t0-gamma,The Forecasting Company,pretrained,83.6,49.4167,5,Yes,No
-6,Simons-297M,Abel AI Lab,pretrained,80.9429,48.4141,7,Yes,No
-7,TimesFM-3,Google,pretrained,78.3143,48.9938,6,No,No
-8,iAmTime-base-forecast,Walmart Labs,pretrained,72.5143,46.7758,9,Yes,No
-9,Chronos-2,AWS,pretrained,70.7429,47.2806,8,Yes,No
-10,t0-beta,The Forecasting Company,pretrained,68.4286,46.6527,10,Yes,No
-11,Toto-2.0-2.5B,Datadog,pretrained,68.2571,44.4208,12,Yes,No
-12,TiRex-2,NX-AI,pretrained,67.5714,45.499,11,Yes,No
-13,TiRex,NX-AI,pretrained,60.7429,42.5761,16,No,No
-14,Toto-2.0-22m,Datadog,pretrained,60.3714,42.907,15,Yes,No
-15,TimesFM-2.5,Google,pretrained,56.9714,42.2006,17,Yes,No
-16,TabPFN-TS-3,Prior Labs,pretrained,54.2286,43.1499,13,No,No
-17,TS-ICL,EDF-Lab,pretrained,53.8,43.1148,14,Yes,No
-18,CITRAS-FM,Hitachi,pretrained,51.5429,41.1776,19,No,No
-19,FlowState,IBM,pretrained,51.3429,39.911,21,Yes,No
-20,Toto-1.0,Datadog,pretrained,50.3143,40.7555,20,Yes,No
-21,TabPFN-TS,Prior Labs,pretrained,49.3571,41.4866,18,Yes,No
-22,Moirai-2.0,Salesforce,pretrained,45.0286,39.3137,22,No,No
-23,Chronos-Bolt,AWS,pretrained,44.1714,38.893,23,Yes,No
-24,TFT,—,task-specific,33.8,32.1792,25,Yes,No
-25,Sundial-Base,Tsinghua University,pretrained,29.9429,33.4229,24,Yes,No
-26,Stat. Ensemble,—,statistical,29.8286,20.655,31,Yes,No
-27,PatchTST,—,task-specific,29.2,30.0889,26,Yes,No
-28,DeepAR,—,task-specific,28.1857,29.0835,27,Yes,No
-29,AutoARIMA,—,statistical,25.8571,21.3041,29,Yes,No
-30,AutoETS,—,statistical,22.0143,-26.8185,34,Yes,No
-31,CatBoost,—,task-specific,21.2286,22.9975,28,Yes,No
-32,LightGBM,—,task-specific,19.7143,20.9791,30,Yes,No
-33,AutoTheta,—,statistical,17.4571,5.4574,32,Yes,No
-34,Seasonal Naive,—,statistical,11.6571,0.0,33,Yes,No
-35,Naive,—,statistical,7.5857,-45.399,35,Yes,No
-36,Drift,—,statistical,6.8286,-45.7759,36,Yes,No
+1,Chronos-3 (Large),Amazon,pretrained,94.4615,53.5031,1,Yes,No
+2,Chronos-3 (Base),Amazon,pretrained,92.5128,53.1266,2,Yes,No
+3,ci-proto,Continuous Intelligence,pretrained,84.6923,51.5086,3,Yes,No
+4,TimeH2O-v1,H2O.ai,pretrained,84.2308,50.8334,5,No,Yes
+5,TSFM-1-224M,Predict.ai (by CelMind),pretrained,84.1538,51.3651,4,No,No
+6,Timestral-209M,Mistral AI,pretrained,81.4872,50.3902,6,No,No
+7,ChakraTS-OS-10M,YHat Labs,pretrained,78.7179,49.9214,7,No,No
+8,t0-gamma,The Forecasting Company,pretrained,78.5641,49.4167,8,Yes,No
+9,Simons-297M,Abel AI Lab,pretrained,75.7949,48.4141,10,Yes,No
+10,TimesFM-3,Google,pretrained,73.641,48.9938,9,No,No
+11,iAmTime-base-forecast,Walmart Labs,pretrained,67.7949,46.7758,13,Yes,No
+12,Chronos-2,AWS,pretrained,65.5641,47.2806,12,Yes,No
+13,Toto-2.0-2.5B,Datadog,pretrained,63.5128,44.4208,16,Yes,No
+14,t0-beta,The Forecasting Company,pretrained,63.3333,46.6527,14,Yes,No
+15,PathFM-300M,Caltech / AWS,pretrained,62.4103,47.3533,11,No,No
+16,TiRex-2,NX-AI,pretrained,62.3077,45.499,15,Yes,No
+17,TiRex,NX-AI,pretrained,55.8718,42.5761,20,No,No
+18,Toto-2.0-22m,Datadog,pretrained,55.8462,42.907,19,Yes,No
+19,TimesFM-2.5,Google,pretrained,52.3077,42.2006,21,Yes,No
+20,TabPFN-TS-3,Prior Labs,pretrained,49.7179,43.1499,17,No,No
+21,TS-ICL,EDF-Lab,pretrained,49.2564,43.1148,18,Yes,No
+22,CITRAS-FM,Hitachi,pretrained,47.2308,41.1776,23,No,No
+23,FlowState,IBM,pretrained,47.1282,39.911,25,Yes,No
+24,Toto-1.0,Datadog,pretrained,46.1795,40.7555,24,Yes,No
+25,TabPFN-TS,Prior Labs,pretrained,45.1154,41.4866,22,Yes,No
+26,Moirai-2.0,Salesforce,pretrained,41.1026,39.3137,26,No,No
+27,Chronos-Bolt,AWS,pretrained,40.2564,38.893,27,Yes,No
+28,TFT,—,task-specific,30.7179,32.1792,29,Yes,No
+29,Stat. Ensemble,—,statistical,27.3077,20.655,35,Yes,No
+30,Sundial-Base,Tsinghua University,pretrained,27.1282,33.4229,28,Yes,No
+31,PatchTST,—,task-specific,26.3846,30.0889,30,Yes,No
+32,DeepAR,—,task-specific,25.5,29.0835,31,Yes,No
+33,AutoARIMA,—,statistical,23.4359,21.3041,33,Yes,No
+34,AutoETS,—,statistical,20.1154,-26.8185,38,Yes,No
+35,CatBoost,—,task-specific,19.1282,22.9975,32,Yes,No
+36,LightGBM,—,task-specific,17.7692,20.9791,34,Yes,No
+37,AutoTheta,—,statistical,15.7949,5.4574,36,Yes,No
+38,Seasonal Naive,—,statistical,10.4615,0.0,37,Yes,No
+39,Naive,—,statistical,6.8077,-45.399,39,Yes,No
+40,Drift,—,statistical,6.2564,-45.7759,40,Yes,No
