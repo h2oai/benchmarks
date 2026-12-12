@@ -5,7 +5,7 @@
 
 <h1>Leading AI in <br>Predictive, Generative, and Agentic AI.</h1>
 
-Benchmark data read on December 7, 2026.
+Benchmark data read on December 12, 2026.
 
 [Overview](#overview-cards) · [Featured](#featured) · [fev-bench](#fev-bench) · [EnergyBench by Foretec](#energybench) · [ImageJevBench](#imagejevbench) · [ImageJevBench Box Track](#imagejevbench-box-track) · [JevBench](#jevbench) · [TabH2O](#tabh2o) · [FutureX](#futurex) · [Social Simulation Arena](#social-simulation-arena)
 
@@ -59,11 +59,11 @@ Benchmark data read on December 7, 2026.
 | Rank | Company | Model | Capability |
 | ---: | --- | --- | ---: |
 | **1** | **H2O.ai** | **H2O-Lightning-31B** | **80.88** |
-| 7 | TypeSafe AI | Jev 1.13.0 + images | 72.44 |
-| 14 | OpenAI | GPT-6 Luna | 62.90 |
-| 22 | Cloudflare | Clef | 58.10 |
-| 24 | Qwen | Visual-Jev (Qwen3.5-4B) | 56.70 |
-| 35 | Liquid AI | d1-3B | 47.80 |
+| 8 | TypeSafe AI | Jev 1.13.0 + images | 72.44 |
+| 15 | OpenAI | GPT-6 Luna | 62.90 |
+| 23 | Cloudflare | Clef | 58.10 |
+| 25 | Qwen | Visual-Jev (Qwen3.5-4B) | 56.70 |
+| 36 | Liquid AI | d1-3B | 47.80 |
 
 ### #1 EnergyBench by Foretec
 
@@ -72,11 +72,11 @@ Benchmark data read on December 7, 2026.
 **TimeH2O-v1**
 
 <table width="560">
-<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 66 live days to December 7. Data and scores: CC BY 4.0.</td></tr>
+<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 70 live days to December 11. Data and scores: CC BY 4.0.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>1190</code></b><br><sub>ELO</sub></td>
-<td width="186" align="center" valign="top"><b><code>73.80%</code></b><br><sub>WIN RATE</sub></td>
-<td width="186" align="center" valign="top"><b><code>66.90%</code></b><br><sub>SKILL SCORE</sub></td>
+<td width="186" align="center" valign="top"><b><code>1180</code></b><br><sub>ELO</sub></td>
+<td width="186" align="center" valign="top"><b><code>73.50%</code></b><br><sub>WIN RATE</sub></td>
+<td width="186" align="center" valign="top"><b><code>67.40%</code></b><br><sub>SKILL SCORE</sub></td>
 </tr>
 <tr><td colspan="3" width="560"><a href="https://energybench.foretec.co/">Leaderboard</a> · <a href="https://energybench.foretec.co/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
 </table>
@@ -90,13 +90,13 @@ Benchmark data read on December 7, 2026.
 
 | Rank | Company | Model | Elo |
 | ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1190.00** |
-| 2 | The Forecasting Company | t0-gamma + covariates | 1182.00 |
-| 3 | Google | TimesFM 3 + covariates | 1169.00 |
-| 4 | AWS | Chronos-2 + covariates | 1161.00 |
-| 5 | Mistral AI | Timestral + covariates | 1158.00 |
-| 9 | NX-AI | TiRex-2 + covariates | 1094.00 |
-| 23 | Datadog | Toto 2.0 (1B) | 976.00 |
+| **1** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1180.00** |
+| 2 | AWS | Chronos-3 (Small) + covariates | 1178.00 |
+| 3 | The Forecasting Company | t0-gamma + covariates | 1175.00 |
+| 4 | Google | TimesFM 3 + covariates | 1161.00 |
+| 5 | Mistral AI | Timestral + covariates | 1152.00 |
+| 13 | NX-AI | TiRex-2 + covariates | 1084.00 |
+| 26 | Datadog | Toto 2.0 (1B) | 968.00 |
 
 ### #1 Social Simulation Arena
 
@@ -175,7 +175,7 @@ Benchmark data read on December 7, 2026.
 <table width="560">
 <tr><td colspan="3" width="560">Zero-shot forecasting on real time series across many domains and frequencies, scored by probabilistic accuracy against a seasonal-naive baseline. 108.8M parameters.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>84.20%</code></b><br><sub>WIN RATE</sub></td>
+<td width="186" align="center" valign="top"><b><code>84.30%</code></b><br><sub>WIN RATE</sub></td>
 <td width="186" align="center" valign="top"><b><code>50.80%</code></b><br><sub>SKILL SCORE</sub></td>
 <td width="186" align="center" valign="top"><b><code>108.8M</code></b><br><sub>PARAMETERS</sub></td>
 </tr>
@@ -192,13 +192,13 @@ Benchmark data read on December 7, 2026.
 | Rank | Company | Model | Win rate |
 | ---: | --- | --- | ---: |
 | 1 | AWS | Chronos-3 (Large) | 94.50% |
-| **4** | **H2O.ai** | **TimeH2O-v1** | **84.20%** |
-| 6 | Mistral AI | Timestral-209M | 81.50% |
-| 8 | The Forecasting Company | t0-gamma | 78.60% |
-| 10 | Google | TimesFM-3 | 73.60% |
-| 13 | Datadog | Toto-2.0-2.5B | 63.50% |
-| 23 | IBM | FlowState | 47.10% |
-| 26 | Salesforce | Moirai-2.0 | 41.10% |
+| **4** | **H2O.ai** | **TimeH2O-v1** | **84.30%** |
+| 6 | Mistral AI | Timestral-209M | 81.40% |
+| 8 | The Forecasting Company | t0-gamma | 78.40% |
+| 10 | Google | TimesFM-3 | 73.50% |
+| 14 | Datadog | Toto-2.0-2.5B | 63.00% |
+| 24 | IBM | FlowState | 46.30% |
+| 27 | Salesforce | Moirai-2.0 | 40.40% |
 
 ### #3 JevBench
 
@@ -282,7 +282,7 @@ Benchmark data read on December 7, 2026.
 <table width="560">
 <tr><td colspan="3" width="560">Zero-shot forecasting on real time series across many domains and frequencies, scored by probabilistic accuracy against a seasonal-naive baseline. 108.8M parameters.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>84.20%</code></b><br><sub>WIN RATE</sub></td>
+<td width="186" align="center" valign="top"><b><code>84.30%</code></b><br><sub>WIN RATE</sub></td>
 <td width="186" align="center" valign="top"><b><code>50.80%</code></b><br><sub>SKILL SCORE</sub></td>
 <td width="186" align="center" valign="top"><b><code>108.8M</code></b><br><sub>PARAMETERS</sub></td>
 </tr>
@@ -300,14 +300,14 @@ Benchmark data read on December 7, 2026.
 | ---: | --- | --- | ---: |
 | 1 | AWS | Chronos-3 (Large) | 94.50% |
 | 2 | AWS | Chronos-3 (Base) | 92.50% |
-| 3 | Continuous Intelligence | ci-proto | 84.70% |
-| **4** | **H2O.ai** | **TimeH2O-v1** | **84.20%** |
-| 5 | Predict.ai | TSFM-1-224M | 84.20% |
-| 6 | Mistral AI | Timestral-209M | 81.50% |
+| 3 | Continuous Intelligence | ci-proto | 84.60% |
+| **4** | **H2O.ai** | **TimeH2O-v1** | **84.30%** |
+| 5 | Predict.ai | TSFM-1-224M | 84.10% |
+| 6 | Mistral AI | Timestral-209M | 81.40% |
 | 7 | YHat Labs | ChakraTS-OS-10M | 78.70% |
-| 8 | The Forecasting Company | t0-gamma | 78.60% |
-| 9 | Abel AI Lab | Simons-297M | 75.80% |
-| 10 | Google | TimesFM-3 | 73.60% |
+| 8 | The Forecasting Company | t0-gamma | 78.40% |
+| 9 | Abel AI Lab | Simons-297M | 75.60% |
+| 10 | Google | TimesFM-3 | 73.50% |
 
 [↑ Back to top](#top)
 
@@ -320,11 +320,11 @@ Benchmark data read on December 7, 2026.
 **TimeH2O-v1**
 
 <table width="560">
-<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 66 live days to December 7. Data and scores: CC BY 4.0.</td></tr>
+<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 70 live days to December 11. Data and scores: CC BY 4.0.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>1190</code></b><br><sub>ELO</sub></td>
-<td width="186" align="center" valign="top"><b><code>73.80%</code></b><br><sub>WIN RATE</sub></td>
-<td width="186" align="center" valign="top"><b><code>66.90%</code></b><br><sub>SKILL SCORE</sub></td>
+<td width="186" align="center" valign="top"><b><code>1180</code></b><br><sub>ELO</sub></td>
+<td width="186" align="center" valign="top"><b><code>73.50%</code></b><br><sub>WIN RATE</sub></td>
+<td width="186" align="center" valign="top"><b><code>67.40%</code></b><br><sub>SKILL SCORE</sub></td>
 </tr>
 <tr><td colspan="3" width="560"><a href="https://energybench.foretec.co/">Leaderboard</a> · <a href="https://energybench.foretec.co/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
 </table>
@@ -338,16 +338,16 @@ Benchmark data read on December 7, 2026.
 
 | Rank | Company | Model | Score |
 | ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1190.00** |
-| 2 | The Forecasting Company | t0-gamma + covariates | 1182.00 |
-| 3 | Google | TimesFM 3 + covariates | 1169.00 |
-| 4 | AWS | Chronos-2 + covariates | 1161.00 |
-| 5 | Mistral AI | Timestral + covariates | 1158.00 |
-| 6 | Foretec | LightGBM (lgbm\_prod) | 1138.00 |
-| 7 | The Forecasting Company | t0-beta + covariates | 1122.00 |
-| 8 | Huawei Noah's Ark Lab | Tabby + covariates | 1107.00 |
-| 9 | NX-AI | TiRex-2 + covariates | 1094.00 |
-| 10 | Huawei Noah's Ark Lab | Tabby-Pretrain + covariates | 1091.00 |
+| **1** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1180.00** |
+| 2 | AWS | Chronos-3 (Small) + covariates | 1178.00 |
+| 3 | The Forecasting Company | t0-gamma + covariates | 1175.00 |
+| 4 | Google | TimesFM 3 + covariates | 1161.00 |
+| 5 | Mistral AI | Timestral + covariates | 1152.00 |
+| 6 | AWS | Chronos-2 + covariates | 1150.00 |
+| 7 | Foretec | LightGBM (lgbm\_prod) | 1131.00 |
+| 8 | Tafsut-FM | Tafsut-FEV + covariates | 1119.00 |
+| 9 | The Forecasting Company | t0-beta + covariates | 1114.00 |
+| 10 | Huawei Noah's Ark Lab | Tabby + covariates | 1099.00 |
 
 [↑ Back to top](#top)
 
@@ -380,14 +380,14 @@ Benchmark data read on December 7, 2026.
 | ---: | --- | --- | ---: |
 | **1** | **H2O.ai** | **H2O-Lightning-31B** | **80.88** |
 | **2** | **H2O.ai** | **H2O-Lightning-31B v1.3.4 @c35ed950** | **80.34** |
-| 3 | Minimodels | Minimodels Optical | 79.43 |
-| 4 | Sqwish | kettei-fat | 75.89 |
-| 5 | Levanto Labs | Sage 1.4 + images, beta | 75.79 |
-| 6 | Nace AI | Drex Max | 72.47 |
-| 7 | TypeSafe AI | Jev 1.13.0 + images, preview | 72.44 |
-| 8 | Autoloops | Autoloops – Gemma 4 31B IT | 68.35 |
-| 9 | Mohit Garg | Imajev-4B | 68.01 |
-| 10 | Mohit Garg | imajev 9B | 67.07 |
+| 3 | Minimodels | Minimodels Optical 1.1 | 79.67 |
+| 4 | Minimodels | Minimodels Optical | 79.43 |
+| 5 | Sqwish | kettei-fat | 75.90 |
+| 6 | Levanto Labs | Sage 1.4 + images, beta | 75.79 |
+| 7 | Nace AI | Drex Max | 72.47 |
+| 8 | TypeSafe AI | Jev 1.13.0 + images, preview | 72.44 |
+| 9 | Autoloops | Autoloops – Gemma 4 31B IT | 68.35 |
+| 10 | Mohit Garg | Imajev-4B | 68.01 |
 
 <details>
 <summary><b>Composite · top 10</b> · Higher is better</summary>
@@ -399,11 +399,11 @@ Benchmark data read on December 7, 2026.
 
 | Rank | Company | Model | Composite |
 | ---: | --- | --- | ---: |
-| 1 | Sqwish | kettei-fat | 75.38 |
+| 1 | Sqwish | kettei-fat | 75.39 |
 | 2 | AlphaNimble | Wity-1 | 71.21 |
 | **3** | **H2O.ai** | **H2O-Lightning-4B v1.4.1** | **66.58** |
 | 4 | Mohit Garg | Imajev-4B | 63.71 |
-| 5 | Sqwish | kettei-chub | 63.34 |
+| 5 | Sqwish | kettei-chub | 63.35 |
 | **6** | **H2O.ai** | **H2O-Lightning-31B** | **51.22** |
 | **7** | **H2O.ai** | **H2O-Lightning-31B v1.3.4 @c35ed950** | **50.96** |
 | 8 | Levanto Labs | Sage 1.4 + images, beta | 47.91 |
