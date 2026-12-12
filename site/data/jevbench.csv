@@ -300,6 +300,7 @@ rank,model,author,open_weights,listing,composite,capability,intelligence,calibra
 ,"Instinct (ZooWork, Qwen3.8-27B)",rayrain-srp (ZooWork),No,api_offering,62.23,70.47,47.77,93.17,87.14,64.41,39.53,72.11,No
 ,HS1 0.1.2 (Hyland),Hyland,No,api_offering,61.068034,64.348569,52.865451,75.831688,93.5138,49.099779,52.374567,62.421813,No
 ,NVIDIA Nemotron 3.5 Super VL,NVIDIA,Yes,api_offering,52.204846,57.199156,57.489668,56.908644,81.977472,47.221368,51.006317,54.975056,No
+,APUS_Reflex2.2,APUS (submitter),Yes,api_offering,51.475064,82.20301,74.936569,89.469452,88.722668,43.488978,51.225305,52.555812,No
 ,"SPX-CD Pro (SurdAI, hosted /v1/systemone, Oct-4 checkpoint)","SPX AI team (SurdAI, formerly Simplex AI)",Yes,api_offering,47.553774,78.479596,64.627773,92.331419,77.434312,43.076275,46.273332,48.086823,No
 ,Strike-1,Strike (strike-ai.eu),Yes,api_offering,44.230359,65.983637,42.463024,89.504251,83.295647,54.059581,36.465577,64.90036,No
 ,Bespoke Nimble-v4 (Bespoke Labs),Bespoke Labs,No,api_offering,43.228743,64.019681,41.405096,86.634266,88.5256,60.742822,32.261296,56.16953,No
