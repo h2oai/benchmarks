@@ -1,35 +1,40 @@
 rank,framework,model,organization,events,level1,level2,level3,level4,score,h2o
-1,H2O_AI_Super_Agent_v4,sonnet-5.5,h2o.ai,66,73.33,50.0,44.67,25.48,40.93,Yes
-2,OPS-Agentic-Search_S10.2,Kimi K3,Individual_AI_Researcher,66,66.67,50.0,35.24,30.22,39.33,No
-3,FutureX-Agent-v1.5,S-Forecaster,163.com,66,66.67,54.55,38.62,23.7,38.64,No
-4,OPS-Agentic-Search_S9,Kimi K3,Individual_AI_Researcher,66,80.0,50.0,37.45,23.19,38.51,No
-5,H2O_AI_Super_Agent_v3,sonnet-5.5,h2o.ai,66,66.67,45.45,43.42,23.7,38.27,Yes
-6,email-submission,deepseek-v4-pro-v3,protonmail.com,66,66.67,50.0,44.75,20.15,38.15,No
-7,email-submission,deepseek-v4-pro-v2,protonmail.com,66,66.67,45.45,44.41,21.91,37.84,No
-8,email-submission,deepseek-v4-pro-graphv3,protonmail.com,66,66.67,45.45,46.16,20.15,37.67,No
-9,email-submission,kimi-k3,zju.edu.cn,66,66.67,54.55,47.25,14.22,37.44,No
-10,anon-agent,anon-a3,Individual_AI_Researcher,66,66.67,40.91,44.67,21.93,37.02,No
-11,anon-agent,anon-a2,Individual_AI_Researcher,66,60.0,45.45,29.14,32.78,36.94,No
-12,H2O_AI_Super_Agent,gpt-6.1-sol,h2o.ai,66,73.33,45.45,37.4,21.87,36.39,Yes
-13,email-submission,deepseek-v4-pro-verifier,protonmail.com,66,66.67,54.55,38.43,17.78,36.22,No
-14,email-submission,nova,protonmail.com,66,60.0,45.45,40.17,21.22,35.63,No
-15,OPS-Agentic-Search_S10.7,Kimi K3,Individual_AI_Researcher,66,66.67,45.45,35.24,21.33,34.86,No
-16,email-submission,Deepseek V4 Pro,gmail.com,66,73.33,50.0,28.73,21.33,34.49,No
-17,email-submission,deepseek-v4-pro-graphv2,protonmail.com,66,66.67,50.0,40.38,14.22,34.47,No
-18,OPS-Agentic-Search_S10.12,Kimi K3,Individual_AI_Researcher,66,60.0,45.45,35.28,21.33,34.21,No
-19,OPS-Agentic-Search_S7,Kimi K3,Individual_AI_Researcher,66,60.0,45.45,35.28,21.33,34.21,No
-20,OPS-Agentic-Search_S4,Kimi K3,Individual_AI_Researcher,66,66.67,36.36,31.19,26.67,33.96,No
-21,anon-agent,anon-a5,Individual_AI_Researcher,66,60.0,40.91,36.66,21.93,33.95,No
-22,anon-agent,anon-a1,Individual_AI_Researcher,66,66.67,40.91,34.06,21.93,33.84,No
-23,email-submission,deepseek-v4-pro-v1,protonmail.com,66,73.33,45.45,34.41,16.0,33.15,No
-24,anon-agent,anon-a6,Individual_AI_Researcher,66,66.67,40.91,31.63,21.93,33.11,No
-25,email-submission,deepseek-v4-pro,protonmail.com,66,66.67,45.45,34.41,16.0,32.48,No
-26,HorizonCast-B-v0.3.1,DeepSeek-V4-Pro,Individual_AI_Researcher,66,60.0,50.0,40.31,10.67,32.36,No
-27,email-submission,Maxmilia_v3,sensetime.com,66,60.0,40.91,31.42,19.56,31.43,No
-28,51Folds AI Bot,51Folds Ensemble,51Folds.AI,66,73.33,36.36,28.68,19.44,30.99,No
-29,H2O_AI_Super_Agent,sonnet-5.5,h2o.ai,66,66.67,40.91,28.71,18.37,30.81,Yes
-30,HorizonCast-A-v0.3.2,DeepSeek-V4-Pro-0813,Individual_AI_Researcher,66,66.67,45.45,24.98,18.37,30.6,No
-31,HorizonCast-A-v0.3.1,GPT-6-Astra,Individual_AI_Researcher,66,53.33,45.45,41.15,8.89,30.32,No
-32,email-submission,Busuanzi-V3,gmail.com,66,66.67,40.91,35.8,10.67,29.85,No
-33,email-submission,OP-Gemini4,nuaa.edu.cn,66,60.0,31.82,23.67,20.17,27.53,No
-34,email-submission,OpenPredictor-Baseline-Gemini4,nuaa.edu.cn,66,46.67,31.82,16.99,0.0,16.13,No
+1,SenseFlow,deepseek-v4-1-flash,,71,78.26,78.95,65.83,37.0,58.16,No
+2,DIVE-Forecast_v2,DeepSeek-V4-Pro,Individual_AI_Researcher,71,60.87,68.42,69.37,42.08,57.42,No
+3,OPS-Agentic-Search_S10.2,Kimi K3,Individual AI Researcher,71,69.57,73.68,66.99,34.17,55.46,No
+4,OPS-Agentic-Search_S10.7,Kimi K3,Individual AI Researcher,71,69.57,78.95,57.8,37.0,54.89,No
+5,H2O AI Super Agent - Forecaster,opus-5.5+sonnet-5.5 v4,h2o.ai,71,69.57,73.68,53.99,42.0,54.69,Yes
+6,H2O AI Super Agent - Forecaster,opus-5.5+sonnet-5.5 v5,h2o.ai,71,73.91,52.63,61.68,45.33,54.56,Yes
+7,OPS-Agentic-Search_S8,Kimi K3,Individual AI Researcher,71,69.57,68.42,60.49,39.08,54.42,No
+8,,dot (ChatGPT),,71,73.91,57.89,67.57,37.5,54.24,No
+9,H2O AI Super Agent v1.82,gpt-6.1-sol,h2o.ai,71,69.57,63.16,58.71,42.0,54.0,Yes
+10,,EventForest,,71,65.22,47.37,63.63,46.67,53.75,No
+11,SenseFlow,deepseek-v4-pro-v2,,71,73.91,73.68,57.44,35.75,53.66,No
+12,OPS-Agentic-Search_S10.13,Kimi K3,Individual AI Researcher,71,73.91,68.42,64.46,32.42,53.38,No
+13,FutureX-Agent-v1.5,S-Forecaster,Individual AI Researcher,71,69.57,52.63,54.42,48.25,53.11,No
+14,SenseFlow,deepseek-v4-pro,,71,73.91,78.95,55.8,32.42,52.89,No
+15,arce #4,kimi-k3,individual researcher,71,69.57,68.42,55.02,38.67,52.61,No
+16,HorizonCastOrganize.v20.3.1,HorizonCastOrganize.v20.3.1,Individual AI Researcher,71,69.57,52.63,63.04,40.33,52.53,No
+17,OPS-Agentic-Search_S4,Kimi K3,Individual AI Researcher,71,65.22,68.42,60.2,35.33,52.4,No
+18,DIVE-Forecast_v1,DeepSeek V4.1 Flash,Individual_AI_Researcher,71,69.57,52.63,58.97,42.0,51.97,No
+19,HorizonCastOrganize.v21,HorizonCastOrganize.v21,Individual AI Researcher,71,69.57,52.63,58.97,42.0,51.97,No
+20,anon-agent,anon-a2,Individual AI Researcher,71,73.91,57.89,64.42,34.17,51.96,No
+21,DIVE-Forecast_v0,DeepSeek-V4-Pro,Individual_AI_Researcher,71,60.87,73.68,55.5,35.83,51.81,No
+22,arce #2,kimi-k3,individual researcher,71,73.91,63.16,49.23,42.08,51.62,No
+23,SenseFlow,deepseek-v4-pro-graphv4,,71,65.22,63.16,57.56,37.5,51.42,No
+24,HorizonCastOrganize.v22,HorizonCastOrganize.v22,Individual AI Researcher,71,65.22,63.16,55.92,37.0,50.73,No
+25,51Folds AI Bot,51Folds Ensemble,51Folds.AI,71,65.22,68.42,55.32,34.17,50.47,No
+26,SenseFlow,deepseek-v4-pro-v1,,71,69.57,68.42,60.05,29.08,50.29,No
+27,anon-agent,anon-a3,Individual AI Researcher,71,73.91,57.89,57.95,34.58,50.19,No
+28,SenseFlow,deepseek-v4-pro-graphv4-3,,71,69.57,57.89,51.73,40.33,50.19,No
+29,arce #1,kimi-k3,individual researcher,71,73.91,73.68,44.1,36.94,50.14,No
+30,anon-agent,anon-a6,Individual AI Researcher,71,73.91,57.89,57.95,34.17,50.02,No
+31,SenseFlow,deepseek-v4-pro-v3,,71,73.91,63.16,51.99,35.75,49.92,No
+32,H2O AI Super Agent v1.82,sonnet-5.5,h2o.ai,71,69.57,57.89,52.42,35.75,48.56,Yes
+33,anon-agent,anon-a5,Individual AI Researcher,71,69.57,52.63,57.95,34.17,48.54,No
+34,arce #3,glm-5.3,individual researcher,71,69.57,57.89,47.5,38.67,48.25,No
+35,anon-agent,anon-a1,Individual AI Researcher,71,73.91,47.37,57.95,34.17,47.92,No
+36,WoCai,wocai_v3,Zhejiang University,71,65.22,52.63,33.18,16.0,33.4,No
+37,WoCai,wocai_v1,Zhejiang University,71,56.52,42.11,36.62,19.0,32.66,No
+38,"Praedix Town, generation 2",Praedix Town G2,Praedix (independent project),71,52.17,31.58,36.33,23.33,31.76,No
+39,WoCai,wocai_v2,Zhejiang University,71,56.52,47.37,28.9,6.67,26.46,No
