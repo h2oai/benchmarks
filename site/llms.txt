@@ -6,18 +6,18 @@ The page at https://h2oai.github.io/benchmarks/ draws its tables and charts in t
 
 **Leading AI in Predictive, Generative, and Agentic AI.**
 
-Benchmark data read on December 12, 2026.
+Benchmark data read on December 15, 2026.
 
 **Overview**
 
 | Category | Rank | Benchmark | Model |
 | --- | --- | --- | --- |
 | Generative | #1 | ImageJevBench | H2O-Lightning-31B |
-| Agentic | #1 | Social Simulation Arena | H2O AI Super Agent |
-| Agentic | #1 | FutureX | H2O AI Super Agent |
-| Predictive | #4 | fev-bench | TimeH2O-v1 |
+| Agentic | #2 | Social Simulation Arena | H2O AI Super Agent |
 | Generative | #3 | JevBench | H2O-Lightning-31B |
 | Agentic | #3 | Social Simulation Arena | H2O AI Marina |
+| Predictive | #4 | fev-bench | TimeH2O-v1 |
+| Agentic | #5 | FutureX | H2O AI Super Agent |
 | Predictive | #5 | TALENT | TabH2O |
 | Predictive | #7 | TabArena | TabH2O |
 
@@ -38,7 +38,7 @@ Capability · Higher is better
 | 25 | Qwen | Visual-Jev (Qwen3.5-4B) | 56.70 |
 | 36 | Liquid AI | d1-3B | 47.80 |
 
-**#1 EnergyBench by Foretec** · Predictive AI · Energy forecasting
+**#2 EnergyBench by Foretec** · Predictive AI · Energy forecasting
 
 Models: TimeH2O-v1
 
@@ -46,15 +46,15 @@ Elo · Higher is better
 
 | Rank | Company | Model | Elo |
 | ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1180.00** |
-| 2 | AWS | Chronos-3 (Small) + covariates | 1178.00 |
-| 3 | The Forecasting Company | t0-gamma + covariates | 1175.00 |
-| 4 | Google | TimesFM 3 + covariates | 1161.00 |
-| 5 | Mistral AI | Timestral + covariates | 1152.00 |
-| 13 | NX-AI | TiRex-2 + covariates | 1084.00 |
+| 1 | AWS | Chronos-3 (Small) + covariates | 1217.00 |
+| **2** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1184.00** |
+| 3 | The Forecasting Company | t0-gamma + covariates | 1178.00 |
+| 4 | Google | TimesFM 3 + covariates | 1162.00 |
+| 5 | Mistral AI | Timestral + covariates | 1157.00 |
+| 13 | NX-AI | TiRex-2 + covariates | 1085.00 |
 | 26 | Datadog | Toto 2.0 (1B) | 968.00 |
 
-**#1 Social Simulation Arena** · Agentic AI · Social forecasting
+**#2 Social Simulation Arena** · Agentic AI · Social forecasting
 
 Models: H2O AI Super Agent · #3 H2O AI Marina
 
@@ -62,47 +62,13 @@ Pairwise win rate · Higher is better
 
 | Rank | Company | Model | Pairwise win rate |
 | ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **H2O AI Super Agent** | **68.27** |
-| 2 | Apodex | Apodex-FutureFlow | 67.83 |
-| **3** | **H2O.ai** | **H2O AI Marina** | **61.42** |
-| 9 | Anthropic | Claude Sonnet 5 · web+sfc | 38.99 |
-| 10 | Google | Gemini 3.1 Pro · web | 37.75 |
-| 13 | OpenAI | GPT-5.6 Luna · web+sfc | 35.53 |
-| 14 | DeepSeek | DeepSeek V4 Pro · web+sfc | 34.43 |
-
-**#1 FutureX** · Agentic AI · Future prediction
-
-Models: H2O AI Super Agent
-
-Overall score · Higher is better
-
-| Rank | Company | Model | Overall score |
-| ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **H2O\_AI\_Super\_Agent\_v4** | **40.93** |
-| 2 | Indiv. AI Researcher | OPS-Agentic-Search\_S10.2 | 39.33 |
-| 3 | 163.com | FutureX-Agent-v1.5 | 38.64 |
-| 4 | Indiv. AI Researcher | OPS-Agentic-Search\_S9 | 38.51 |
-| **5** | **H2O.ai** | **H2O\_AI\_Super\_Agent\_v3** | **38.27** |
-| 6 | protonmail.com | email-submission | 38.15 |
-| 7 | protonmail.com | email-submission | 37.84 |
-| 8 | protonmail.com | email-submission | 37.67 |
-
-**#4 fev-bench** · Predictive AI · Time-series forecasting
-
-Models: TimeH2O-v1
-
-Win rate · Higher is better
-
-| Rank | Company | Model | Win rate |
-| ---: | --- | --- | ---: |
-| 1 | AWS | Chronos-3 (Large) | 94.50% |
-| **4** | **H2O.ai** | **TimeH2O-v1** | **84.30%** |
-| 6 | Mistral AI | Timestral-209M | 81.40% |
-| 8 | The Forecasting Company | t0-gamma | 78.40% |
-| 10 | Google | TimesFM-3 | 73.50% |
-| 14 | Datadog | Toto-2.0-2.5B | 63.00% |
-| 24 | IBM | FlowState | 46.30% |
-| 27 | Salesforce | Moirai-2.0 | 40.40% |
+| 1 | Apodex | Apodex-FutureFlow | 69.20 |
+| **2** | **H2O.ai** | **H2O AI Super Agent** | **69.04** |
+| **3** | **H2O.ai** | **H2O AI Marina** | **62.73** |
+| 8 | Anthropic | Claude Sonnet 5 · web+sfc | 39.69 |
+| 9 | Google | Gemini 3.1 Pro · web | 38.63 |
+| 12 | OpenAI | GPT-5.6 Luna · web+sfc | 36.25 |
+| 13 | DeepSeek | DeepSeek V4 Pro · web+sfc | 35.27 |
 
 **#3 JevBench** · Generative AI · Decision models
 
@@ -137,6 +103,40 @@ Capability · Higher is better
 | 11 | OpenAI | GPT-6 Luna | 70.70 |
 | 19 | Microsoft | Florence-2-large | 28.95 |
 
+**#4 fev-bench** · Predictive AI · Time-series forecasting
+
+Models: TimeH2O-v1
+
+Win rate · Higher is better
+
+| Rank | Company | Model | Win rate |
+| ---: | --- | --- | ---: |
+| 1 | AWS | Chronos-3 (Large) | 94.50% |
+| **4** | **H2O.ai** | **TimeH2O-v1** | **84.30%** |
+| 6 | Mistral AI | Timestral-209M | 81.40% |
+| 8 | The Forecasting Company | t0-gamma | 78.40% |
+| 10 | Google | TimesFM-3 | 73.50% |
+| 14 | Datadog | Toto-2.0-2.5B | 63.00% |
+| 24 | IBM | FlowState | 46.30% |
+| 27 | Salesforce | Moirai-2.0 | 40.40% |
+
+**#5 FutureX** · Agentic AI · Future prediction
+
+Models: H2O AI Super Agent
+
+Overall score · Higher is better
+
+| Rank | Company | Model | Overall score |
+| ---: | --- | --- | ---: |
+| 1 | — | SenseFlow | 58.16 |
+| 2 | Indiv. AI Researcher | DIVE-Forecast\_v2 | 57.42 |
+| 3 | Indiv. AI Researcher | OPS-Agentic-Search\_S10.2 | 55.46 |
+| 4 | Indiv. AI Researcher | OPS-Agentic-Search\_S10.7 | 54.89 |
+| **5** | **H2O.ai** | **H2O AI Super Agent - Forecaster** | **54.69** |
+| **6** | **H2O.ai** | **H2O AI Super Agent - Forecaster** | **54.56** |
+| 7 | Indiv. AI Researcher | OPS-Agentic-Search\_S8 | 54.42 |
+| 8 | — | dot (ChatGPT) | 54.24 |
+
 **The benchmarks in detail**
 
 **#4 fev-bench** · Predictive AI · Time-series forecasting
@@ -164,13 +164,13 @@ Win rate · top 10 · Higher is better
 | 9 | Abel AI Lab | Simons-297M | 75.60% |
 | 10 | Google | TimesFM-3 | 73.50% |
 
-**#1 EnergyBench by Foretec** · Predictive AI · Energy forecasting
+**#2 EnergyBench by Foretec** · Predictive AI · Energy forecasting
 
 Models: TimeH2O-v1
 
-Day-ahead electricity forecasting in six European zones, scored every day against the grid operators' own figures. Ranked by Elo on the board's default view (all zones, all four targets) over 70 live days to December 11. Data and scores: CC BY 4.0.
+Day-ahead electricity forecasting in six European zones, scored every day against the grid operators' own figures. Ranked by Elo on the board's default view (all zones, all four targets) over 74 live days to December 15. Data and scores: CC BY 4.0.
 
-Numbers: 1180 (Elo) · 73.50% (Win rate) · 67.40% (Skill score)
+Numbers: 1184 (Elo) · 73.90% (Win rate) · 68.10% (Skill score)
 
 Links: [Leaderboard](https://energybench.foretec.co/) · [How it scores](https://energybench.foretec.co/methodology.html) · [Model card](https://huggingface.co/h2oai/timeh2o-v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
@@ -178,16 +178,16 @@ Elo · top 10 · Higher is better
 
 | Rank | Company | Model | Score |
 | ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1180.00** |
-| 2 | AWS | Chronos-3 (Small) + covariates | 1178.00 |
-| 3 | The Forecasting Company | t0-gamma + covariates | 1175.00 |
-| 4 | Google | TimesFM 3 + covariates | 1161.00 |
-| 5 | Mistral AI | Timestral + covariates | 1152.00 |
-| 6 | AWS | Chronos-2 + covariates | 1150.00 |
+| 1 | AWS | Chronos-3 (Small) + covariates | 1217.00 |
+| **2** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1184.00** |
+| 3 | The Forecasting Company | t0-gamma + covariates | 1178.00 |
+| 4 | Google | TimesFM 3 + covariates | 1162.00 |
+| 5 | Mistral AI | Timestral + covariates | 1157.00 |
+| 6 | AWS | Chronos-2 + covariates | 1152.00 |
 | 7 | Foretec | LightGBM (lgbm\_prod) | 1131.00 |
-| 8 | Tafsut-FM | Tafsut-FEV + covariates | 1119.00 |
-| 9 | The Forecasting Company | t0-beta + covariates | 1114.00 |
-| 10 | Huawei Noah's Ark Lab | Tabby + covariates | 1099.00 |
+| 8 | YHat Labs | ChakraTS-OS-10M + covariates | 1124.00 |
+| 9 | Tafsut-FM | Tafsut-FEV + covariates | 1118.00 |
+| 10 | The Forecasting Company | t0-beta + covariates | 1114.00 |
 
 **#1 ImageJevBench** · Generative AI · Image decision models
 
@@ -394,13 +394,13 @@ TabArena · average rank across datasets · top 10 · Lower is better
 | 9 | Prior Labs | TabPFN v2.5 | 9.76 |
 | 10 | Yandex | CatBoost (tuned) | 14.50 |
 
-**#1 FutureX** · Agentic AI · Future prediction
+**#5 FutureX** · Agentic AI · Future prediction
 
 Models: H2O AI Super Agent
 
-Agents predict real-world events before they resolve, with a new board every week, scored once the answers are known. H2O AI Super Agent has earned 28 FutureX medals (11 first places) across 48 weekly boards entered.
+Agents predict real-world events before they resolve, with a new board every week, scored once the answers are known. H2O AI Super Agent has earned 28 FutureX medals (11 first places) across 49 weekly boards entered.
 
-Numbers: #1 (Latest weekly board) · 28 (FutureX medals) · 11 (First places) · 21 / 48 (Boards with a medal)
+Numbers: #5 (Latest weekly board) · 28 (FutureX medals) · 11 (First places) · 21 / 49 (Boards with a medal)
 
 Links: [Leaderboard](https://futurex.live/) · [FutureX paper](https://arxiv.org/abs/2508.11987) · [Enterprise h2oGPTe](https://h2o.ai/products/h2ogpte)
 
@@ -408,24 +408,24 @@ Overall score, weekly board · top 10 · Higher is better
 
 | Rank | Company | Framework | Base model | Score |
 | ---: | --- | --- | --- | ---: |
-| **1** | **H2O.ai** | **H2O\_AI\_Super\_Agent\_v4** | **sonnet-5.5** | **40.93** |
-| 2 | Indiv. AI Researcher | OPS-Agentic-Search\_S10.2 | Kimi K3 | 39.33 |
-| 3 | 163.com | FutureX-Agent-v1.5 | S-Forecaster | 38.64 |
-| 4 | Indiv. AI Researcher | OPS-Agentic-Search\_S9 | Kimi K3 | 38.51 |
-| **5** | **H2O.ai** | **H2O\_AI\_Super\_Agent\_v3** | **sonnet-5.5** | **38.27** |
-| 6 | protonmail.com | email-submission | deepseek-v4-pro-v3 | 38.15 |
-| 7 | protonmail.com | email-submission | deepseek-v4-pro-v2 | 37.84 |
-| 8 | protonmail.com | email-submission | deepseek-v4-pro-graphv3 | 37.67 |
-| 9 | Zhejiang University | email-submission | kimi-k3 | 37.44 |
-| 10 | Indiv. AI Researcher | anon-agent | anon-a3 | 37.02 |
+| 1 | — | SenseFlow | deepseek-v4-1-flash | 58.16 |
+| 2 | Indiv. AI Researcher | DIVE-Forecast\_v2 | DeepSeek-V4-Pro | 57.42 |
+| 3 | Indiv. AI Researcher | OPS-Agentic-Search\_S10.2 | Kimi K3 | 55.46 |
+| 4 | Indiv. AI Researcher | OPS-Agentic-Search\_S10.7 | Kimi K3 | 54.89 |
+| **5** | **H2O.ai** | **H2O AI Super Agent - Forecaster** | **opus-5.5+sonnet-5.5 v4** | **54.69** |
+| **6** | **H2O.ai** | **H2O AI Super Agent - Forecaster** | **opus-5.5+sonnet-5.5 v5** | **54.56** |
+| 7 | Indiv. AI Researcher | OPS-Agentic-Search\_S8 | Kimi K3 | 54.42 |
+| 8 | — |  | dot (ChatGPT) | 54.24 |
+| **9** | **H2O.ai** | **H2O AI Super Agent v1.82** | **gpt-6.1-sol** | **54.00** |
+| 10 | — |  | EventForest | 53.75 |
 
-**#1 Social Simulation Arena** · Agentic AI · Social forecasting
+**#2 Social Simulation Arena** · Agentic AI · Social forecasting
 
 Models: H2O AI Super Agent · #3 H2O AI Marina
 
 Entrants forecast the next public release of poll, sentiment and attention series. Forecasts are locked before the answer exists and scored against the published number.
 
-Numbers: 68.27 (Pairwise win rate) · 87 (Questions answered) · +29.28 (Ahead of Anthropic)
+Numbers: 69.04 (Pairwise win rate) · 87 (Questions answered) · +29.35 (Ahead of Anthropic)
 
 Links: [Leaderboard](https://social-simulation-arena.com/#leaderboard) · [Enterprise h2oGPTe](https://h2o.ai/products/h2ogpte) · [H2O AI Marina](https://h2oai.github.io/marina/)
 
@@ -433,41 +433,41 @@ Pairwise win rate · top 10 · Higher is better
 
 | Rank | Company | Model | Score |
 | ---: | --- | --- | ---: |
-| **1** | **H2O.ai** | **H2O AI Super Agent** | **68.27** |
-| 2 | Apodex | Apodex-FutureFlow | 67.83 |
-| **3** | **H2O.ai** | **H2O AI Marina** | **61.42** |
-| 4 | Astraculum | Vac | 53.32 |
-| 5 | Astraculum | worldVac | 51.58 |
-| 6 | Social Atoms | Crowd (baseline) | 51.51 |
-| 7 | Renmin University of China | YuLan-OneSim | 43.53 |
-| 8 | Persistence | Persistence | 39.79 |
-| 9 | Anthropic | Claude Sonnet 5 · web+sfc | 38.99 |
-| 10 | Google | Gemini 3.1 Pro · web | 37.75 |
+| 1 | Apodex | Apodex-FutureFlow | 69.20 |
+| **2** | **H2O.ai** | **H2O AI Super Agent** | **69.04** |
+| **3** | **H2O.ai** | **H2O AI Marina** | **62.73** |
+| 4 | Astraculum | worldVac | 53.04 |
+| 5 | Social Atoms | Crowd (baseline) | 52.87 |
+| 6 | Renmin University of China | YuLan-OneSim | 44.38 |
+| 7 | Persistence | Persistence | 40.77 |
+| 8 | Anthropic | Claude Sonnet 5 · web+sfc | 39.69 |
+| 9 | Google | Gemini 3.1 Pro · web | 38.63 |
+| 10 | Google | Gemini 3.1 Pro · web+sfc | 37.77 |
 
 ## Benchmarks
 
-- [fev-bench](https://huggingface.co/spaces/autogluon/fev-bench): Zero-shot forecasting on real time series across many domains and frequencies, scored by probabilistic accuracy (scaled quantile loss) and summarized as win rate and skill score against a seasonal-naive baseline. Read 2026-12-12.
+- [fev-bench](https://huggingface.co/spaces/autogluon/fev-bench): Zero-shot forecasting on real time series across many domains and frequencies, scored by probabilistic accuracy (scaled quantile loss) and summarized as win rate and skill score against a seasonal-naive baseline. Read 2026-12-15.
   - TimeH2O-v1 ranks #4 of 41 on the fev-bench leaderboard, by win rate. Population: The leaderboard's default view: the full task set, SQL, pretrained, task-specific and statistical models with non-commercial models included; closed-API models excluded.
-- [EnergyBench by Foretec](https://energybench.foretec.co/): A live, open benchmark of day-ahead electricity forecasting: every day before the auction gate, each entry forecasts price, wind, solar and load for the next delivery day in six European bidding zones from one frozen set of public inputs, and is scored against the grid operators' own actuals. Read 2026-12-12.
+- [EnergyBench by Foretec](https://energybench.foretec.co/): A live, open benchmark of day-ahead electricity forecasting: every day before the auction gate, each entry forecasts price, wind, solar and load for the next delivery day in six European bidding zones from one frozen set of public inputs, and is scored against the grid operators' own actuals. Read 2026-12-15.
   - Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), covering the board's data and scores. Credit: EnergyBench by Foretec.
-  - TimeH2O-v1 ranks #1 of 46 on EnergyBench's standings over all targets. Population: the board's standings for all six zones and all four targets (price, wind, solar and load), rated over all 70 live issue days (2026-10-02 to 2026-12-11); covariates all, ensembles excluded, series combined by the mean; the backtest is not in it
-- [ImageJevBench](https://benchmarkheaven.com/image-jev-bench): Image decision models get a picture and typed questions and must return calibrated answers. Scored on intelligence, calibration, speed and cost; the Capability score, the board's headline, averages intelligence and calibration for the systems inside its cost and latency caps. Read 2026-12-12.
+  - TimeH2O-v1 ranks #2 of 46 on EnergyBench's standings over all targets. Population: the board's standings for all six zones and all four targets (price, wind, solar and load), rated over all 74 live issue days (2026-10-02 to 2026-12-15); covariates all, ensembles excluded, series combined by the mean; the backtest is not in it
+- [ImageJevBench](https://benchmarkheaven.com/image-jev-bench): Image decision models get a picture and typed questions and must return calibrated answers. Scored on intelligence, calibration, speed and cost; the Capability score, the board's headline, averages intelligence and calibration for the systems inside its cost and latency caps. Read 2026-12-15.
   - H2O-Lightning-31B ranks #1 of 58 on ImageJevBench Capability, the board's headline score. Population: Jev-class systems on the core track: inside the board's official cost and latency caps, as listed in its Capability table.
-- [ImageJevBench Box Track](https://benchmarkheaven.com/image-jev-bench#box-track): Box questions show one image and a short description, such as the signature field or the rightmost truck, and the model answers with a bounding box and a confidence. Scored on Box Intelligence (mean IoU), Acc@0.5 and Calibration; the Box Capability score, the track's headline, is the mean of Box Intelligence and Calibration. Read 2026-12-12.
+- [ImageJevBench Box Track](https://benchmarkheaven.com/image-jev-bench#box-track): Box questions show one image and a short description, such as the signature field or the rightmost truck, and the model answers with a bounding box and a confidence. Scored on Box Intelligence (mean IoU), Acc@0.5 and Calibration; the Box Capability score, the track's headline, is the mean of Box Intelligence and Calibration. Read 2026-12-15.
   - H2O-Lightning-4B ranks #3 of 20 on the ImageJevBench Box track (preview). Population: Ranked systems on the Box track, a preview track: the board scores it on its public items and holds its sealed items back for official runs. It does not change ImageJevBench's core ranking.
-- [JevBench](https://benchmarkheaven.com/jev-models): Decision models get a situation and typed questions and must return calibrated answers. Scored on intelligence, calibration, speed and cost; open-weights systems are ranked on their own board. Read 2026-12-12.
+- [JevBench](https://benchmarkheaven.com/jev-models): Decision models get a situation and typed questions and must return calibrated answers. Scored on intelligence, calibration, speed and cost; open-weights systems are ranked on their own board. Read 2026-12-15.
   - H2O-Lightning-31B ranks #3 of 251 on JevBench Capability, the board's headline score. Population: Systems on Pool Epoch 1 (Oct–Nov 2026), the epoch the board opens on, inside its cost and latency caps, as listed in its Capability table. Pool Epoch 2 (Dec 2026+) has its own scale and ranking.
   - H2O-Lightning-4B ranks #4 of 269 on the JevBench Composite score for open-weights systems. Population: Ranked open-weights systems on Pool Epoch 1 (Oct–Nov 2026), the epoch the live board opens on; Pool Epoch 2 (Dec 2026+) has its own scale and ranking. Hosted API offerings are listed for comparison but not ranked.
-- [TALENT](https://github.com/LAMDA-Tabular/TALENT): A public benchmark suite of tabular classification and regression datasets. Here: TabH2O against other tabular foundation models, AutoML and tuned gradient-boosting baselines. Read 2026-12-12.
+- [TALENT](https://github.com/LAMDA-Tabular/TALENT): A public benchmark suite of tabular classification and regression datasets. Here: TabH2O against other tabular foundation models, AutoML and tuned gradient-boosting baselines. Read 2026-12-15.
   - TabH2O ranks #5 of 13 on TALENT. Population: The comparison set on the TALENT datasets, with a single TabH2O entry: other tabular foundation models, AutoML and tuned gradient-boosting baselines. Basis: H2O.ai's own run. Rank derived by H2O.ai: Per task, rank completed runs (ties share the best rank); average over tasks; order by the average - the method of H2O's own report for this suite.
-- [TabArena](https://tabarena.ai): A public benchmark suite of tabular datasets with a living leaderboard. Here: TabH2O against other tabular foundation models and tuned baselines on the TabArena datasets. Read 2026-12-12.
+- [TabArena](https://tabarena.ai): A public benchmark suite of tabular datasets with a living leaderboard. Here: TabH2O against other tabular foundation models and tuned baselines on the TabArena datasets. Read 2026-12-15.
   - TabH2O ranks #7 of 39 on TabArena. Population: The comparison set on the TabArena datasets, with a single TabH2O entry: other tabular foundation models and tuned baselines. Basis: H2O.ai's own run. Rank derived by H2O.ai: Per task, rank completed runs (ties share the best rank); average over tasks; order by the average - the method of H2O's own report for this suite.
-- [FutureX](https://futurex.live/): Agents predict real-world events before they resolve, with a new board every week that is scored once the answers are known. Harder question levels carry more weight. Read 2026-12-12.
-  - H2O AI Super Agent ranks #1 of 34 on FutureX's weekly board for 2026 Nov. Week 4. Population: Every submission on the weekly board for November 2026, week 4 (FutureX numbers weeks within the month).
-  - 28 medals on the 48 weekly boards entered (2025 Oct. Week 3 – 2026 Nov. Week 4): 11 first, 10 second and 7 third places, counting every H2O entry. Population: Every H2O submission on every weekly board the agent entered, ranked by the board's own score order; each submission placed first, second or third counts as a medal, so one board can add more than one.
-- [Social Simulation Arena](https://social-simulation-arena.com/#leaderboard): Entrants forecast the next public release of poll, sentiment and attention series. Forecasts are locked before the answer exists and scored against the published number, relative to simply copying the last release. Read 2026-12-12.
-  - H2O AI Super Agent ranks #1 of 20 on Social Simulation Arena's Season 0 pairwise win rate. Population: The site's default view: the Season 0 window (every question type from its start to its close), one row per method, ranked by pairwise win rate; the organizer calls the ranking preliminary until its review. The arena-score views are listed beside it.
-  - H2O AI Marina ranks #3 of 20 on Social Simulation Arena's Season 0 pairwise win rate. Population: The site's default view.
+- [FutureX](https://futurex.live/): Agents predict real-world events before they resolve, with a new board every week that is scored once the answers are known. Harder question levels carry more weight. Read 2026-12-15.
+  - H2O AI Super Agent ranks #5 of 39 on FutureX's weekly board for 2026 Dec. Week 1. Population: Every submission on the weekly board for December 2026, week 1 (FutureX numbers weeks within the month).
+  - 28 medals on the 49 weekly boards entered (2025 Oct. Week 3 – 2026 Dec. Week 1): 11 first, 10 second and 7 third places, counting every H2O entry. Population: Every H2O submission on every weekly board the agent entered, ranked by the board's own score order; each submission placed first, second or third counts as a medal, so one board can add more than one.
+- [Social Simulation Arena](https://social-simulation-arena.com/#leaderboard): Entrants forecast the next public release of poll, sentiment and attention series. Forecasts are locked before the answer exists and scored against the published number, relative to simply copying the last release. Read 2026-12-15.
+  - H2O AI Super Agent ranks #2 of 19 on Social Simulation Arena's Season 0 pairwise win rate. Population: The site's default view: the Season 0 window (every question type from its start to its close), one row per method, ranked by pairwise win rate; the organizer calls the ranking preliminary until its review. The arena-score views are listed beside it.
+  - H2O AI Marina ranks #3 of 19 on Social Simulation Arena's Season 0 pairwise win rate. Population: The site's default view.
 
 ## Data
 
