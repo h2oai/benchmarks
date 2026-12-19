@@ -172,7 +172,7 @@ Day-ahead electricity forecasting in six European zones, scored every day agains
 
 Numbers: 1184 (Elo) · 73.90% (Win rate) · 68.10% (Skill score)
 
-Links: [Leaderboard](https://energybench.foretec.co/) · [How it scores](https://energybench.foretec.co/methodology.html) · [Model card](https://huggingface.co/h2oai/timeh2o-v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Links: [Leaderboard](https://energybench.live/) · [How it scores](https://energybench.live/methodology.html) · [Model card](https://huggingface.co/h2oai/timeh2o-v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Elo · top 10 · Higher is better
 
@@ -448,7 +448,7 @@ Pairwise win rate · top 10 · Higher is better
 
 - [fev-bench](https://huggingface.co/spaces/autogluon/fev-bench): Zero-shot forecasting on real time series across many domains and frequencies, scored by probabilistic accuracy (scaled quantile loss) and summarized as win rate and skill score against a seasonal-naive baseline. Read 2026-12-15.
   - TimeH2O-v1 ranks #4 of 41 on the fev-bench leaderboard, by win rate. Population: The leaderboard's default view: the full task set, SQL, pretrained, task-specific and statistical models with non-commercial models included; closed-API models excluded.
-- [EnergyBench by Foretec](https://energybench.foretec.co/): A live, open benchmark of day-ahead electricity forecasting: every day before the auction gate, each entry forecasts price, wind, solar and load for the next delivery day in six European bidding zones from one frozen set of public inputs, and is scored against the grid operators' own actuals. Read 2026-12-15.
+- [EnergyBench by Foretec](https://energybench.live/): A live, open benchmark of day-ahead electricity forecasting: every day before the auction gate, each entry forecasts price, wind, solar and load for the next delivery day in six European bidding zones from one frozen set of public inputs, and is scored against the grid operators' own actuals. Read 2026-12-15.
   - Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), covering the board's data and scores. Credit: EnergyBench by Foretec.
   - TimeH2O-v1 ranks #2 of 46 on EnergyBench's standings over all targets. Population: the board's standings for all six zones and all four targets (price, wind, solar and load), rated over all 74 live issue days (2026-10-02 to 2026-12-15); covariates all, ensembles excluded, series combined by the mean; the backtest is not in it
 - [ImageJevBench](https://benchmarkheaven.com/image-jev-bench): Image decision models get a picture and typed questions and must return calibrated answers. Scored on intelligence, calibration, speed and cost; the Capability score, the board's headline, averages intelligence and calibration for the systems inside its cost and latency caps. Read 2026-12-15.
