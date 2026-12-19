@@ -4,6 +4,6 @@ These files are made from the public boards of other organizations. Where a boar
 
 EnergyBench by Foretec
   Files:   energybench.csv, and this benchmark's rows in h2o-benchmarks.csv
-  Board:   https://energybench.foretec.co/
+  Board:   https://energybench.live/
   Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), covering the board's data and scores
   Credit:  EnergyBench by Foretec
