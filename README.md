@@ -5,7 +5,7 @@
 
 <h1>Leading AI in <br>Predictive, Generative, and Agentic AI.</h1>
 
-Benchmark data read on December 18, 2026.
+Benchmark data read on December 21, 2026; FutureX and Social Simulation Arena on December 18, 2026.
 
 [Overview](#overview-cards) · [Featured](#featured) · [fev-bench](#fev-bench) · [EnergyBench by Foretec](#energybench) · [ImageJevBench](#imagejevbench) · [ImageJevBench Box Track](#imagejevbench-box-track) · [JevBench](#jevbench) · [TabH2O](#tabh2o) · [FutureX](#futurex) · [Social Simulation Arena](#social-simulation-arena)
 
@@ -20,18 +20,51 @@ Benchmark data read on December 18, 2026.
 
 | Category | Rank | Benchmark | Model |
 | --- | --- | --- | --- |
+| Generative | #1 | JevBench | H2O-Lightning-27B |
 | Generative | #1 | ImageJevBench | H2O-Lightning-31B |
 | Agentic | #1 | Social Simulation Arena | H2O AI Super Agent |
 | Agentic | #3 | Social Simulation Arena | H2O AI Marina |
 | Predictive | #4 | fev-bench | TimeH2O-v1 |
 | Agentic | #5 | FutureX | H2O AI Super Agent |
 | Predictive | #5 | TALENT | TabH2O |
-| Generative | #7 | JevBench | H2O-Lightning-31B |
 | Predictive | #7 | TabArena | TabH2O |
 
 <a id="featured"></a>
 
 ## H2O vs Major AI Labs
+
+### #1 JevBench
+
+*Generative AI · Decision models*
+
+**H2O-Lightning-27B**
+
+<table width="560">
+<tr><td colspan="3" width="560">Decision models get a situation and typed questions and must return calibrated answers, scored on intelligence, calibration, speed and cost. A 27B model with open weights, in its JevBench mode.</td></tr>
+<tr>
+<td width="186" align="center" valign="top"><b><code>91.34</code></b><br><sub>CAPABILITY SCORE</sub></td>
+<td width="186" align="center" valign="top"><b><code>0.32s</code></b><br><sub>LATENCY INCL. NETWORK</sub></td>
+<td width="186" align="center" valign="top"><b><code>$0.046</code></b><br><sub>PER 1,000 DECISIONS</sub></td>
+</tr>
+<tr><td colspan="3" width="560"><a href="https://benchmarkheaven.com/jev-models">Leaderboard</a> · <a href="https://benchmarkheaven.com/jev-models/methodology">How it scores</a> · <a href="https://h2o.ai/blog/2026/h2o-lightning-jevbench">H2O blog post</a> · <a href="https://huggingface.co/h2oai/h2o-lightning-27b">Model card</a></td></tr>
+</table>
+
+**Capability** · Higher is better
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-1-jevbench-dark.png">
+  <img src="readme/carousel-1-jevbench.png" alt="JevBench capability by model" width="560">
+</picture>
+
+| Rank | Company | Model | Capability |
+| ---: | --- | --- | ---: |
+| **1** | **H2O.ai** | **H2O-Lightning-27B v2.0** | **91.34** |
+| 1 | AWS | Strands Decider v2 31B | 90.40 |
+| 1 | TypeSafe AI | Jev 1.16.0 | 89.40 |
+| 27 | Perplexity | pplx-decider-v1.3 | 84.40 |
+| 64 | Liquid AI | d1-ultra | 80.50 |
+| 103 | Cloudflare | Clef | 75.30 |
+| 301 | Qwen | Qwen3-Reranker-4B | 44.70 |
 
 ### #1 ImageJevBench
 
@@ -52,8 +85,8 @@ Benchmark data read on December 18, 2026.
 **Capability** · Higher is better
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-1-imagejevbench-dark.png">
-  <img src="readme/carousel-1-imagejevbench.png" alt="ImageJevBench capability by model" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-2-imagejevbench-dark.png">
+  <img src="readme/carousel-2-imagejevbench.png" alt="ImageJevBench capability by model" width="560">
 </picture>
 
 | Rank | Company | Model | Capability |
@@ -84,8 +117,8 @@ Benchmark data read on December 18, 2026.
 **Pairwise win rate** · Higher is better
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-2-social-simulation-arena-dark.png">
-  <img src="readme/carousel-2-social-simulation-arena.png" alt="Social Simulation Arena pairwise win rate by model" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-3-social-simulation-arena-dark.png">
+  <img src="readme/carousel-3-social-simulation-arena.png" alt="Social Simulation Arena pairwise win rate by model" width="560">
 </picture>
 
 | Rank | Company | Model | Pairwise win rate |
@@ -105,11 +138,11 @@ Benchmark data read on December 18, 2026.
 **TimeH2O-v1**
 
 <table width="560">
-<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 77 live days to December 18. Data and scores: CC BY 4.0.</td></tr>
+<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 80 live days to December 21. Data and scores: CC BY 4.0.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>1185</code></b><br><sub>ELO</sub></td>
-<td width="186" align="center" valign="top"><b><code>73.90%</code></b><br><sub>WIN RATE</sub></td>
-<td width="186" align="center" valign="top"><b><code>68.10%</code></b><br><sub>SKILL SCORE</sub></td>
+<td width="186" align="center" valign="top"><b><code>1183</code></b><br><sub>ELO</sub></td>
+<td width="186" align="center" valign="top"><b><code>73.80%</code></b><br><sub>WIN RATE</sub></td>
+<td width="186" align="center" valign="top"><b><code>67.80%</code></b><br><sub>SKILL SCORE</sub></td>
 </tr>
 <tr><td colspan="3" width="560"><a href="https://energybench.live/">Leaderboard</a> · <a href="https://energybench.live/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
 </table>
@@ -117,19 +150,19 @@ Benchmark data read on December 18, 2026.
 **Elo** · Higher is better
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-3-energybench-dark.png">
-  <img src="readme/carousel-3-energybench.png" alt="EnergyBench Elo by model" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-4-energybench-dark.png">
+  <img src="readme/carousel-4-energybench.png" alt="EnergyBench Elo by model" width="560">
 </picture>
 
 | Rank | Company | Model | Elo |
 | ---: | --- | --- | ---: |
-| 1 | AWS | Chronos-3 (Small) + covariates | 1232.00 |
-| **2** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1185.00** |
-| 3 | The Forecasting Company | t0-gamma + covariates | 1179.00 |
-| 4 | Google | TimesFM 3 + covariates | 1163.00 |
+| 1 | AWS | Chronos-3 (Small) + covariates | 1230.00 |
+| **2** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1183.00** |
+| 3 | The Forecasting Company | t0-gamma + covariates | 1176.00 |
+| 4 | Google | TimesFM 3 + covariates | 1161.00 |
 | 5 | Mistral AI | Timestral + covariates | 1158.00 |
-| 13 | NX-AI | TiRex-2 + covariates | 1084.00 |
-| 26 | Datadog | Toto 2.0 (1B) | 967.00 |
+| 12 | NX-AI | TiRex-2 + covariates | 1084.00 |
+| 26 | Datadog | Toto 2.0 (1B) | 966.00 |
 
 ### #3 ImageJevBench Box Track
 
@@ -150,8 +183,8 @@ Benchmark data read on December 18, 2026.
 **Capability** · Higher is better
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-4-imagejevbench-box-track-dark.png">
-  <img src="readme/carousel-4-imagejevbench-box-track.png" alt="ImageJevBench Box Track Capability by model" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-5-imagejevbench-box-track-dark.png">
+  <img src="readme/carousel-5-imagejevbench-box-track.png" alt="ImageJevBench Box Track Capability by model" width="560">
 </picture>
 
 | Rank | Company | Model | Capability |
@@ -184,8 +217,8 @@ Benchmark data read on December 18, 2026.
 **Win rate** · Higher is better
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-5-fev-bench-dark.png">
-  <img src="readme/carousel-5-fev-bench.png" alt="fev-bench win rate by model" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-6-fev-bench-dark.png">
+  <img src="readme/carousel-6-fev-bench.png" alt="fev-bench win rate by model" width="560">
 </picture>
 
 | Rank | Company | Model | Win rate |
@@ -208,7 +241,7 @@ Benchmark data read on December 18, 2026.
 <table width="560">
 <tr><td colspan="4" width="560">Agents predict real-world events before they resolve, with a new board every week, scored once the answers are known. H2O AI Super Agent has earned 28 FutureX medals (11 first places) across 49 weekly boards entered.</td></tr>
 <tr>
-<td width="140" align="center" valign="top"><b><code>#5</code></b><br><sub>LATEST WEEKLY BOARD</sub></td>
+<td width="140" align="center" valign="top"><b><code>#5</code></b><br><sub>2026 DEC. WEEK 1</sub></td>
 <td width="140" align="center" valign="top"><b><code>28</code></b><br><sub>FUTUREX MEDALS</sub></td>
 <td width="140" align="center" valign="top"><b><code>11</code></b><br><sub>FIRST PLACES</sub></td>
 <td width="140" align="center" valign="top"><b><code>21 / 49</code></b><br><sub>BOARDS WITH A MEDAL</sub></td>
@@ -219,8 +252,8 @@ Benchmark data read on December 18, 2026.
 **Overall score** · Higher is better
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-6-futurex-dark.png">
-  <img src="readme/carousel-6-futurex.png" alt="FutureX overall score by agent" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-7-futurex-dark.png">
+  <img src="readme/carousel-7-futurex.png" alt="FutureX overall score by agent" width="560">
 </picture>
 
 | Rank | Company | Model | Overall score |
@@ -233,39 +266,6 @@ Benchmark data read on December 18, 2026.
 | **6** | **H2O.ai** | **H2O AI Super Agent - Forecaster** | **54.56** |
 | 7 | Indiv. AI Researcher | OPS-Agentic-Search\_S8 | 54.42 |
 | 8 | — | dot (ChatGPT) | 54.24 |
-
-### #7 JevBench
-
-*Generative AI · Decision models*
-
-**H2O-Lightning-31B**
-
-<table width="560">
-<tr><td colspan="3" width="560">Decision models get a situation and typed questions and must return calibrated answers, scored on intelligence, calibration, speed and cost. A 31B model with open weights.</td></tr>
-<tr>
-<td width="186" align="center" valign="top"><b><code>87.86</code></b><br><sub>CAPABILITY SCORE</sub></td>
-<td width="186" align="center" valign="top"><b><code>0.25s</code></b><br><sub>LATENCY INCL. NETWORK</sub></td>
-<td width="186" align="center" valign="top"><b><code>$0.021</code></b><br><sub>PER 1,000 DECISIONS</sub></td>
-</tr>
-<tr><td colspan="3" width="560"><a href="https://benchmarkheaven.com/jev-models">Leaderboard</a> · <a href="https://benchmarkheaven.com/jev-models/methodology">How it scores</a> · <a href="https://h2o.ai/blog/2026/h2o-lightning-jevbench">H2O blog post</a> · <a href="https://huggingface.co/h2oai/h2o-lightning-31b">Model card</a></td></tr>
-</table>
-
-**Capability** · Higher is better
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/carousel-7-jevbench-dark.png">
-  <img src="readme/carousel-7-jevbench.png" alt="JevBench capability by model" width="560">
-</picture>
-
-| Rank | Company | Model | Capability |
-| ---: | --- | --- | ---: |
-| 1 | AWS | Strands Decider v2 31B | 90.40 |
-| 1 | TypeSafe AI | Jev 1.16.0 | 89.40 |
-| **7** | **H2O.ai** | **H2O-Lightning-31B v1.3.4** | **87.86** |
-| 25 | Perplexity | pplx-decider-v1.3 | 84.40 |
-| 61 | Liquid AI | d1-ultra | 80.50 |
-| 97 | Cloudflare | Clef | 75.30 |
-| 293 | Qwen | Qwen3-Reranker-4B | 44.70 |
 
 [↑ Back to top](#top)
 
@@ -320,11 +320,11 @@ Benchmark data read on December 18, 2026.
 **TimeH2O-v1**
 
 <table width="560">
-<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 77 live days to December 18. Data and scores: CC BY 4.0.</td></tr>
+<tr><td colspan="3" width="560">Day-ahead electricity forecasting in six European zones, scored every day against the grid operators&#x27; own figures. Ranked by Elo on the board&#x27;s default view (all zones, all four targets) over 80 live days to December 21. Data and scores: CC BY 4.0.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>1185</code></b><br><sub>ELO</sub></td>
-<td width="186" align="center" valign="top"><b><code>73.90%</code></b><br><sub>WIN RATE</sub></td>
-<td width="186" align="center" valign="top"><b><code>68.10%</code></b><br><sub>SKILL SCORE</sub></td>
+<td width="186" align="center" valign="top"><b><code>1183</code></b><br><sub>ELO</sub></td>
+<td width="186" align="center" valign="top"><b><code>73.80%</code></b><br><sub>WIN RATE</sub></td>
+<td width="186" align="center" valign="top"><b><code>67.80%</code></b><br><sub>SKILL SCORE</sub></td>
 </tr>
 <tr><td colspan="3" width="560"><a href="https://energybench.live/">Leaderboard</a> · <a href="https://energybench.live/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
 </table>
@@ -338,16 +338,16 @@ Benchmark data read on December 18, 2026.
 
 | Rank | Company | Model | Score |
 | ---: | --- | --- | ---: |
-| 1 | AWS | Chronos-3 (Small) + covariates | 1232.00 |
-| **2** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1185.00** |
-| 3 | The Forecasting Company | t0-gamma + covariates | 1179.00 |
-| 4 | Google | TimesFM 3 + covariates | 1163.00 |
+| 1 | AWS | Chronos-3 (Small) + covariates | 1230.00 |
+| **2** | **H2O.ai** | **TimeH2O-v1 + covariates** | **1183.00** |
+| 3 | The Forecasting Company | t0-gamma + covariates | 1176.00 |
+| 4 | Google | TimesFM 3 + covariates | 1161.00 |
 | 5 | Mistral AI | Timestral + covariates | 1158.00 |
-| 6 | AWS | Chronos-2 + covariates | 1152.00 |
-| 7 | Foretec | LightGBM (lgbm\_prod) | 1132.00 |
-| 8 | Tafsut-FM | Tafsut-FEV + covariates | 1131.00 |
-| 9 | YHat Labs | ChakraTS-OS-10M + covariates | 1131.00 |
-| 10 | The Forecasting Company | t0-beta + covariates | 1113.00 |
+| 6 | AWS | Chronos-2 + covariates | 1150.00 |
+| 7 | Tafsut-FM | Tafsut-FEV + covariates | 1139.00 |
+| 8 | YHat Labs | ChakraTS-OS-10M + covariates | 1136.00 |
+| 9 | Foretec | LightGBM (lgbm\_prod) | 1129.00 |
+| 10 | The Forecasting Company | t0-beta + covariates | 1112.00 |
 
 [↑ Back to top](#top)
 
@@ -502,20 +502,20 @@ Benchmark data read on December 18, 2026.
 
 <a id="jevbench"></a>
 
-### #7 JevBench
+### #1 JevBench
 
 *Generative AI · Decision models*
 
-**H2O-Lightning-31B**
+**H2O-Lightning-27B**
 
 <table width="560">
-<tr><td colspan="3" width="560">Decision models get a situation and typed questions and must return calibrated answers, scored on intelligence, calibration, speed and cost. A 31B model with open weights.</td></tr>
+<tr><td colspan="3" width="560">Decision models get a situation and typed questions and must return calibrated answers, scored on intelligence, calibration, speed and cost. A 27B model with open weights, in its JevBench mode.</td></tr>
 <tr>
-<td width="186" align="center" valign="top"><b><code>87.86</code></b><br><sub>CAPABILITY SCORE</sub></td>
-<td width="186" align="center" valign="top"><b><code>0.25s</code></b><br><sub>LATENCY INCL. NETWORK</sub></td>
-<td width="186" align="center" valign="top"><b><code>$0.021</code></b><br><sub>PER 1,000 DECISIONS</sub></td>
+<td width="186" align="center" valign="top"><b><code>91.34</code></b><br><sub>CAPABILITY SCORE</sub></td>
+<td width="186" align="center" valign="top"><b><code>0.32s</code></b><br><sub>LATENCY INCL. NETWORK</sub></td>
+<td width="186" align="center" valign="top"><b><code>$0.046</code></b><br><sub>PER 1,000 DECISIONS</sub></td>
 </tr>
-<tr><td colspan="3" width="560"><a href="https://benchmarkheaven.com/jev-models">Leaderboard</a> · <a href="https://benchmarkheaven.com/jev-models/methodology">How it scores</a> · <a href="https://h2o.ai/blog/2026/h2o-lightning-jevbench">H2O blog post</a> · <a href="https://huggingface.co/h2oai/h2o-lightning-31b">Model card</a></td></tr>
+<tr><td colspan="3" width="560"><a href="https://benchmarkheaven.com/jev-models">Leaderboard</a> · <a href="https://benchmarkheaven.com/jev-models/methodology">How it scores</a> · <a href="https://h2o.ai/blog/2026/h2o-lightning-jevbench">H2O blog post</a> · <a href="https://huggingface.co/h2oai/h2o-lightning-27b">Model card</a></td></tr>
 </table>
 
 **Capability · top 10** · Higher is better
@@ -527,16 +527,16 @@ Benchmark data read on December 18, 2026.
 
 | Rank | Company | Model | Capability |
 | ---: | --- | --- | ---: |
+| **1** | **H2O.ai** | **H2O-Lightning-27B v2.0** | **91.34** |
 | 1 | xsdfasfgsa | Starlord-27B-v2.4 | 91.33 |
 | 1 | AWS | Strands Decider v2 31B | 90.43 |
+| 1 | chiranko | UbiAgent Meteor v1.0 27B | 90.04 |
 | 1 | Torchcast AI | Torchcast Decision 31B v1.0 | 89.45 |
 | 1 | TypeSafe AI | Jev 1.16.0 | 89.37 |
 | 1 | xsdfasfgsa | Starlord-27B-v2.2-preview | 89.32 |
 | 1 | Rain Wong | MetaDecision-31B-Rain | 88.28 |
-| **7** | **H2O.ai** | **H2O-Lightning-31B v1.3.4** | **87.86** |
-| 8 | MachinePulse AI | Karpo-Decision-31B | 87.16 |
-| 8 | APUS AI | APUS-Reflex-v2.3 | 86.50 |
-| 8 | Scar AI | Vera Large 3o | 86.38 |
+| **9** | **H2O.ai** | **H2O-Lightning-31B v1.3.4** | **87.86** |
+| 10 | MachinePulse AI | Karpo-Decision-31B | 87.16 |
 
 <details>
 <summary><b>Composite · top 10</b> · Higher is better</summary>
@@ -684,7 +684,7 @@ Benchmark data read on December 18, 2026.
 <table width="560">
 <tr><td colspan="4" width="560">Agents predict real-world events before they resolve, with a new board every week, scored once the answers are known. H2O AI Super Agent has earned 28 FutureX medals (11 first places) across 49 weekly boards entered.</td></tr>
 <tr>
-<td width="140" align="center" valign="top"><b><code>#5</code></b><br><sub>LATEST WEEKLY BOARD</sub></td>
+<td width="140" align="center" valign="top"><b><code>#5</code></b><br><sub>2026 DEC. WEEK 1</sub></td>
 <td width="140" align="center" valign="top"><b><code>28</code></b><br><sub>FUTUREX MEDALS</sub></td>
 <td width="140" align="center" valign="top"><b><code>11</code></b><br><sub>FIRST PLACES</sub></td>
 <td width="140" align="center" valign="top"><b><code>21 / 49</code></b><br><sub>BOARDS WITH A MEDAL</sub></td>
