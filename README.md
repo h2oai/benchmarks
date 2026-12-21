@@ -111,7 +111,7 @@ Benchmark data read on December 18, 2026.
 <td width="186" align="center" valign="top"><b><code>73.90%</code></b><br><sub>WIN RATE</sub></td>
 <td width="186" align="center" valign="top"><b><code>68.10%</code></b><br><sub>SKILL SCORE</sub></td>
 </tr>
-<tr><td colspan="3" width="560"><a href="https://energybench.foretec.co/">Leaderboard</a> · <a href="https://energybench.foretec.co/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+<tr><td colspan="3" width="560"><a href="https://energybench.live/">Leaderboard</a> · <a href="https://energybench.live/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
 </table>
 
 **Elo** · Higher is better
@@ -326,7 +326,7 @@ Benchmark data read on December 18, 2026.
 <td width="186" align="center" valign="top"><b><code>73.90%</code></b><br><sub>WIN RATE</sub></td>
 <td width="186" align="center" valign="top"><b><code>68.10%</code></b><br><sub>SKILL SCORE</sub></td>
 </tr>
-<tr><td colspan="3" width="560"><a href="https://energybench.foretec.co/">Leaderboard</a> · <a href="https://energybench.foretec.co/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+<tr><td colspan="3" width="560"><a href="https://energybench.live/">Leaderboard</a> · <a href="https://energybench.live/methodology.html">How it scores</a> · <a href="https://huggingface.co/h2oai/timeh2o-v1">Model card</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
 </table>
 
 **Elo · top 10** · Higher is better
