@@ -1,47 +1,49 @@
 rank,model,entered_by,developer,kind,elo,avg_rank,win_rate_pct,skill_score_pct,rel_mae,rel_rmse,rel_wis,n_evaluations,h2o
-1,chronos3_small_cov,Amazon,AWS,FM,1230,9.49,77.6,72.5,0.279,0.293,0.242,301,No
-2,timeh2o_cov,H2O.ai,H2O.ai,FM,1183,10.4,73.8,67.8,0.383,0.425,0.346,1211,Yes
-3,t0_gamma_cov,The Forecasting Company,The Forecasting Company,FM,1176,10.64,73.2,66.5,0.372,0.421,0.339,1519,No
-4,timesfm3_cov,Foretec,Google,FM,1161,10.24,71.8,66.2,0.38,0.421,0.348,1656,No
-5,timestral_cov,Mistral AI,Mistral AI,FM,1158,11.22,71.2,66.0,0.375,0.417,0.343,1519,No
-6,chronos2_cov,Foretec,AWS,FM,1150,10.63,70.5,64.6,0.389,0.432,0.357,1656,No
-7,tafsut_cov,Tafsut-FM,Tafsut-FM,FM,1139,12.74,67.6,67.2,0.324,0.33,0.283,301,No
-8,chakrats_os_10m_cov,YHat Labs,YHat Labs,FM,1136,12.78,67.5,67.2,0.379,0.415,0.317,373,No
-9,lgbm_prod,Foretec,Foretec,Foretec,1129,12.74,67.9,65.5,0.38,0.422,0.357,1519,No
-10,t0_beta_cov,The Forecasting Company,The Forecasting Company,FM,1112,11.75,66.6,60.9,0.438,0.466,0.409,935,No
-11,tabby_cov,Foretec,Huawei Noah's Ark Lab,FM,1097,13.77,64.3,58.7,0.428,0.45,0.397,906,No
-12,tirex2_cov,Foretec,NX-AI,FM,1084,13.67,62.4,61.2,0.429,0.464,0.393,1617,No
-13,t0_alpha_cov,The Forecasting Company,The Forecasting Company,FM,1084,13.56,62.4,60.6,0.435,0.468,0.401,1642,No
-14,tabby_pretrain_cov,Foretec,Huawei Noah's Ark Lab,FM,1065,15.61,59.7,57.7,0.436,0.457,0.398,1519,No
-15,lgbm_cov,Foretec,Foretec,Foretec,1064,14.39,59.9,58.5,0.468,0.503,0.456,1656,No
-16,timesfm25_cov,Foretec,Google,FM,1035,14.65,56.7,54.2,0.512,0.515,,949,No
-17,chronos3_small,Amazon,AWS,FM,1018,17.99,51.9,48.5,0.535,0.54,0.438,301,No
-18,timeh2o,H2O.ai,H2O.ai,FM,1008,17.81,51.9,46.2,0.584,0.623,0.518,1235,Yes
-19,lin_cov_2y,Foretec,Foretec,Foretec,1003,18.28,51.5,52.4,0.562,0.575,0.539,1555,No
-20,timestral,Mistral AI,Mistral AI,FM,999,18.07,51.0,42.9,0.586,0.612,0.517,1519,No
-21,simons,Abel AI Lab,Abel AI Lab,FM,992,17.98,49.5,45.1,0.578,0.618,0.515,827,No
-22,t0_gamma,The Forecasting Company,The Forecasting Company,FM,981,19.05,48.4,41.9,0.603,0.63,0.531,1519,No
-23,chronos2,Foretec,AWS,FM,973,17.79,47.7,41.0,0.629,0.658,0.555,1663,No
-24,chakrats_os_10m,YHat Labs,YHat Labs,FM,972,20.07,46.1,45.0,0.562,0.558,0.458,373,No
-25,tabby,Huawei Noah's Ark Lab (Paris),Huawei Noah's Ark Lab,FM,969,19.72,46.8,40.4,0.617,0.64,0.546,1519,No
-26,toto2_1b,Datadog,Datadog,FM,966,20.75,46.7,40.1,0.647,0.688,0.584,600,No
-27,timesfm3,Foretec,Google,FM,966,18.15,46.7,39.3,0.632,0.653,0.556,1656,No
-28,tabby_pretrain,Huawei Noah's Ark Lab (Paris),Huawei Noah's Ark Lab,FM,964,19.89,46.2,40.4,0.615,0.645,0.549,1519,No
-29,tafsut,Tafsut-FM,Tafsut-FM,FM,958,21.3,44.0,44.4,0.566,0.569,0.474,301,No
-30,toto2,Datadog,Datadog,FM,956,20.59,44.8,40.7,0.631,0.668,0.559,1307,No
-31,timesfm25,Foretec,Google,FM,947,18.6,44.7,36.0,0.664,0.681,0.603,949,No
-32,chronos_bolt,Foretec,AWS,FM,936,19.14,43.2,35.7,0.675,0.692,0.623,949,No
-33,tirex2,Foretec,NX-AI,FM,934,20.43,42.3,37.6,0.648,0.669,0.571,1617,No
-34,lin_cov,Foretec,Foretec,Foretec,933,21.59,42.1,40.7,0.621,0.622,0.611,1555,No
-35,t0_alpha,The Forecasting Company,The Forecasting Company,FM,930,20.3,41.8,36.6,0.66,0.69,0.593,1642,No
-36,t0_beta,The Forecasting Company,The Forecasting Company,FM,929,19.75,42.3,34.7,0.683,0.709,0.614,935,No
-37,lgbm_lags,Foretec,Foretec,baseline,927,20.26,41.4,32.3,0.678,0.698,0.603,1663,No
-38,tirex,Foretec,NX-AI,FM,925,20.27,41.2,35.7,0.663,0.684,0.596,1656,No
-39,moirai2,Foretec,Salesforce,FM,920,20.38,40.5,36.1,0.667,0.69,0.608,1656,No
-40,sundial,Foretec,Tsinghua University,FM,916,20.55,40.0,33.6,0.676,0.673,0.624,1656,No
-41,lin_lags,Foretec,Foretec,baseline,895,22.74,37.1,29.4,0.695,0.687,0.632,1555,No
-42,ttm_r2,Foretec,IBM,FM,858,23.01,32.6,24.7,0.751,0.728,,1656,No
-43,toto,Foretec,Datadog,FM,846,19.09,32.8,20.5,0.828,0.824,0.769,421,No
-44,naive_daily,Foretec,Foretec,baseline,815,24.5,27.6,16.9,0.912,0.988,0.944,1663,No
-45,naive_weekly,Foretec,Foretec,baseline,787,25.36,24.6,0.0,1.0,1.0,1.0,1663,No
-46,climatology,Foretec,Foretec,baseline,773,26.48,23.2,-11.2,1.133,1.039,1.079,1656,No
+1,chronos3_small_cov,Amazon,AWS,FM,1207,9.79,75.4,70.6,0.307,0.331,0.26,534,No
+2,timeh2o_cov,H2O.ai,H2O.ai,FM,1180,10.19,73.5,67.8,0.379,0.425,0.336,1444,Yes
+3,ci_proto_cov,Continuous Intelligence,Continuous Intelligence,FM,1178,9.95,71.4,68.5,0.385,0.398,0.322,152,No
+4,t0_gamma_cov,The Forecasting Company,The Forecasting Company,FM,1169,10.57,72.5,66.5,0.371,0.424,0.335,1752,No
+5,timesfm3_cov,Foretec,Google,FM,1157,10.34,71.4,66.3,0.377,0.419,0.342,1889,No
+6,timestral_cov,Mistral AI,Mistral AI,FM,1157,11.06,71.1,66.1,0.37,0.414,0.336,1752,No
+7,chronos2_cov,Foretec,AWS,FM,1143,10.71,69.8,64.5,0.39,0.439,0.354,1889,No
+8,tafsut_cov,Tafsut-FM,Tafsut-FM,FM,1133,12.61,67.1,65.8,0.347,0.354,0.291,534,No
+9,chakrats_os_10m_cov,YHat Labs,YHat Labs,FM,1128,12.82,66.6,66.0,0.379,0.414,0.312,606,No
+10,lgbm_prod,Foretec,Foretec,Foretec,1125,12.37,67.4,65.1,0.381,0.422,0.358,1752,No
+11,t0_beta_cov,The Forecasting Company,The Forecasting Company,FM,1110,11.75,66.6,60.9,0.438,0.466,0.409,935,No
+12,tabby_cov,Foretec,Huawei Noah's Ark Lab,FM,1095,13.77,64.3,58.7,0.428,0.45,0.397,906,No
+13,tirex2_cov,Foretec,NX-AI,FM,1090,13.42,63.2,61.9,0.419,0.456,0.38,1850,No
+14,t0_alpha_cov,The Forecasting Company,The Forecasting Company,FM,1082,13.38,62.5,60.7,0.433,0.468,0.397,1701,No
+15,tabby_pretrain_cov,Foretec,Huawei Noah's Ark Lab,FM,1062,15.19,59.7,57.6,0.434,0.456,0.393,1578,No
+16,lgbm_cov,Foretec,Foretec,Foretec,1058,14.22,59.1,58.0,0.476,0.511,0.464,1889,No
+17,timesfm25_cov,Foretec,Google,FM,1033,14.65,56.7,54.2,0.512,0.515,,949,No
+18,chronos3_small,Amazon,AWS,FM,1006,18.23,50.8,47.1,0.536,0.548,0.441,556,No
+19,timeh2o,H2O.ai,H2O.ai,FM,1001,18.14,51.0,45.7,0.583,0.62,0.509,1490,Yes
+20,lin_cov_2y,Foretec,Foretec,Foretec,1000,17.93,51.1,51.3,0.584,0.569,0.553,1788,No
+21,timestral,Mistral AI,Mistral AI,FM,997,18.16,50.7,43.1,0.582,0.609,0.51,1774,No
+22,simons,Abel AI Lab,Abel AI Lab,FM,987,18.44,48.9,44.8,0.574,0.613,0.503,1082,No
+23,ci_proto,Continuous Intelligence,Continuous Intelligence,FM,983,18.51,47.2,47.8,0.581,0.6,0.504,174,No
+24,t0_gamma,The Forecasting Company,The Forecasting Company,FM,977,19.06,48.1,42.1,0.6,0.628,0.526,1774,No
+25,chronos2,Foretec,AWS,FM,969,18.04,47.2,41.1,0.628,0.659,0.55,1918,No
+26,tabby,Huawei Noah's Ark Lab (Paris),Huawei Noah's Ark Lab,FM,966,19.56,46.6,40.6,0.617,0.644,0.542,1774,No
+27,toto2_1b,Datadog,Datadog,FM,964,20.75,46.7,40.1,0.647,0.688,0.584,600,No
+28,tabby_pretrain,Huawei Noah's Ark Lab (Paris),Huawei Noah's Ark Lab,FM,963,19.92,46.3,40.5,0.613,0.644,0.544,1578,No
+29,timesfm3,Foretec,Google,FM,961,18.58,46.1,39.3,0.628,0.651,0.549,1911,No
+30,chakrats_os_10m,YHat Labs,YHat Labs,FM,959,20.27,44.5,42.8,0.572,0.567,0.462,628,No
+31,toto2,Datadog,Datadog,FM,953,20.31,44.6,40.9,0.629,0.668,0.553,1562,No
+32,tafsut,Tafsut-FM,Tafsut-FM,FM,952,20.71,43.5,43.0,0.578,0.594,0.482,556,No
+33,timesfm25,Foretec,Google,FM,945,18.6,44.7,36.0,0.664,0.681,0.603,949,No
+34,tirex2,Foretec,NX-AI,FM,935,20.21,42.6,38.4,0.642,0.665,0.562,1872,No
+35,chronos_bolt,Foretec,AWS,FM,934,19.14,43.2,35.7,0.675,0.692,0.623,949,No
+36,t0_alpha,The Forecasting Company,The Forecasting Company,FM,929,20.25,42.0,36.8,0.656,0.688,0.586,1701,No
+37,lgbm_lags,Foretec,Foretec,baseline,929,20.08,41.8,33.3,0.668,0.688,0.594,1918,No
+38,lin_cov,Foretec,Foretec,Foretec,928,21.47,41.5,39.7,0.629,0.628,0.606,1788,No
+39,t0_beta,The Forecasting Company,The Forecasting Company,FM,927,19.75,42.3,34.7,0.683,0.709,0.614,935,No
+40,tirex,Foretec,NX-AI,FM,924,20.23,41.3,35.7,0.659,0.682,0.589,1715,No
+41,moirai2,Foretec,Salesforce,FM,921,20.32,40.8,36.8,0.66,0.685,0.598,1911,No
+42,sundial,Foretec,Tsinghua University,FM,908,20.81,39.1,33.2,0.676,0.674,0.62,1911,No
+43,lin_lags,Foretec,Foretec,baseline,895,22.69,37.2,29.9,0.684,0.675,0.617,1810,No
+44,ttm_r2,Foretec,IBM,FM,854,23.2,32.4,24.4,0.746,0.724,,1715,No
+45,toto,Foretec,Datadog,FM,845,19.09,32.8,20.5,0.828,0.824,0.769,421,No
+46,naive_daily,Foretec,Foretec,baseline,814,24.37,27.6,17.6,0.882,0.948,0.913,1918,No
+47,climatology,Foretec,Foretec,baseline,787,25.63,24.7,-4.8,1.066,0.996,1.009,1911,No
+48,naive_weekly,Foretec,Foretec,baseline,782,25.6,24.1,0.0,1.0,1.0,1.0,1918,No
