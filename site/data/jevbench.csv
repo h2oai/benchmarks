@@ -1,411 +1,665 @@
 rank,model,author,open_weights,listing,composite,capability,intelligence,calibration,speed,cost,ci95_low,ci95_high,h2o
-1,Starlord-4B-v2.4,xsdfasfgsa,Yes,ranked,82.060731,81.014632,70.271224,91.75804,93.933064,77.102759,,,No
+1,Qoder Decision Lite 1 (formerly Starlord-4B-v2.4),xsdfasfgsa,Yes,ranked,82.060731,81.014632,70.271224,91.75804,93.933064,77.102759,,,No
+1,Starlord-4B-v2.5,xsdfasfgsa,Yes,ranked,81.789263,79.373225,67.505974,91.240477,96.409481,78.368683,,,No
 1,H2O-Lightning-4B v2.0 (JevBench mode),H2O.ai,Yes,ranked,81.773774,80.206897,66.820313,93.593481,95.671795,78.045595,,,Yes
 1,Strands Decider v2 26B-A4B,StrandsAgents (Hugging Face),Yes,ranked,80.744298,81.751806,72.820033,90.683578,88.514875,74.174478,78.927827,81.704762,No
 1,Torchcast Decision 4B (v1.3),Torchcast AI,Yes,ranked,80.490786,77.497327,67.147485,87.847168,92.448911,79.350298,,,No
 1,H2O-Lightning-4B v2.0,H2O.ai,Yes,ranked,80.321606,80.797595,68.235014,93.360176,93.299493,72.91185,,,Yes
-6,"decide-1.1 (decide.sh, API)","decide.sh (paid priority evaluation, public)",No,ranked,79.883395,81.63451,72.848463,90.420556,90.545293,70.213722,79.238188,81.888208,No
-7,H2O-Lightning-4B v1.4.1,H2O.ai,Yes,ranked,79.509769,74.671867,61.544377,87.799356,93.861735,83.220488,,,No
-7,Jev 1.16.0 (TypeSafe AI),TypeSafe AI,No,ranked,79.414102,89.366756,79.268832,99.46468,98.863921,56.867115,,,No
-7,H2O-Lightning-31B v1.3.4 (@c35ed950),"H2O.ai (paid evaluation, PUBLIC visibility)",Yes,ranked,79.253413,87.855777,84.985988,90.725567,90.341168,60.193952,79.21067,80.731613,Yes
-7,Starlord-4B-v2.2-preview,xsdfasfgsa (Hugging Face),Yes,ranked,79.167267,76.593325,67.00876,86.177889,93.690305,75.046099,76.78492,80.524406,No
-7,Torchcast Decision 31B v1.0,Torchcast AI,Yes,ranked,78.906967,89.451685,85.474251,93.429118,87.261355,59.417527,,,No
-7,H2O-Lightning-27B v2.0 (JevBench mode),H2O.ai,Yes,ranked,78.869093,91.336832,85.192661,97.481004,90.760035,56.489589,,,Yes
-7,Strands Decider v2 31B,StrandsAgents (Hugging Face),Yes,ranked,78.564048,90.430936,85.290266,95.571606,86.812361,58.116726,77.292161,79.034459,No
-7,Super Decider,Singularity Compute,No,ranked,78.482191,84.867484,78.886685,90.848284,85.306387,64.264246,76.939896,79.391699,No
-15,SubQ Snap 1.2,Subquadratic,No,ranked,78.405858,83.841254,75.470929,92.211579,87.046841,64.792989,77.731718,80.311234,No
-16,WeMM-JEV (Rover00),Rover00 (Hugging Face),Yes,ranked,78.348504,86.2907,78.32318,94.258221,88.099764,61.250463,77.78786,79.935544,No
-16,Starlord-4B-v2.0-preview,xsdfasfgsa (Hugging Face),Yes,ranked,78.222497,74.66131,66.126918,83.195703,93.731652,75.046099,75.893014,79.819012,No
-16,Myles-G 12B (Launchables),Launchables,No,ranked,78.196883,70.65141,57.254091,84.048729,85.292647,99.356831,74.671744,80.110488,No
-16,Strands Decider v2 12B,StrandsAgents (Hugging Face),Yes,ranked,78.034594,78.413549,66.305208,90.52189,90.771085,70.852792,75.904943,79.084212,No
-16,"H2O-Lightning-4B v1.1 (H2O.ai, Qwen3.5-4B fine-tune, stock vLLM + open shim)",H2O.ai,Yes,ranked,77.93773,74.996196,60.038399,89.953994,92.372075,78.588915,,,Yes
-21,Arcbright Elf 1 12B (r2),Arcbright (arcbright on Hugging Face),Yes,ranked,77.859166,77.489252,63.910413,91.068091,92.528572,71.737854,,,No
-21,Starlord-4B-v2.3-preview,xsdfasfgsa (Hugging Face),Yes,ranked,77.839875,72.24187,65.420405,79.063335,95.196992,77.225017,,,No
-21,"SD-JEV-4B-v12.1.0 (Kego, author-hosted API)",Kego,Yes,ranked,77.692641,75.158337,63.336793,86.979882,81.705578,83.609674,76.334729,80.43118,No
-24,kettei-fat (Sqwish),Sqwish,No,ranked,77.691229,86.309986,79.839188,92.780784,92.907996,57.407734,76.065724,78.395961,No
-24,Starlord-27B-v2.4,xsdfasfgsa,Yes,ranked,77.631007,91.326808,84.162099,98.491517,87.047662,55.546753,,,No
-24,T-Decision-1-9B,T-Tech,Yes,ranked,77.599316,77.480204,63.012869,91.94754,94.785912,70.16946,,,No
-24,UbiAgent Meteor v1.0 27B,chiranko,Yes,ranked,77.580796,90.038867,83.060108,97.017627,87.809275,56.104277,,,No
-24,Strands Decider v2 E4B,StrandsAgents (Hugging Face),Yes,ranked,77.552409,72.458505,56.329687,88.587324,92.632195,85.16643,74.04736,79.311396,No
-24,Wald 26B-A4B (Gemma 4 26B-A4B),org2ai (Hugging Face),Yes,ranked,77.547032,76.782161,65.508546,88.055777,92.018725,70.959104,,,No
-30,Starlord-27B-v2.0-preview,xsdfasfgsa,Yes,ranked,77.414262,84.480177,75.431515,93.528839,88.137802,61.067777,76.67675,79.154391,No
-31,Jeff-1.1-Qwen-4B (jgeuter),jgeuter (Hugging Face),Yes,ranked,77.404576,77.265547,65.284729,89.246364,78.37104,80.682511,,,No
-32,Karpo-Decision-31B,MachinePulse AI,Yes,ranked,77.399192,87.159504,80.175945,94.143062,88.290891,57.940017,76.971834,78.890521,No
-33,z3-mini-soup-preview (Zils AI),"Zils AI (zils-ai, Hugging Face)",Yes,ranked,77.340167,72.088323,57.493652,86.682994,93.338406,82.806468,75.616552,80.608032,No
-33,T-Decision-1-27B,T-Tech,Yes,ranked,77.159876,85.063737,75.893499,94.233975,89.651799,59.17893,,,No
-33,Blink v0.5 26B-A4B (NVFP4),PixilabAI,Yes,ranked,77.158993,76.612659,59.551393,93.673925,96.010183,71.644021,,,No
-33,Decisio 12B tuned commit-think (variant of the Decisio family),tachara-ai (Hugging Face),Yes,ranked,77.065288,76.283328,65.736567,86.830089,90.605151,70.730541,,,No
-37,Torchcast Decision 4B (v1.2),Torchcast AI,Yes,ranked,76.967905,72.606672,60.262524,84.950819,90.894311,79.350298,,,No
-38,"iota-decide-4b-v0.4 (Macrocosmos, letter-readout 4B, self-hosted)","Macrocosmos (paid priority evaluation, public)",Yes,ranked,76.96254,71.613933,57.322899,85.904966,92.237934,83.015079,75.482568,80.337004,No
-38,Blink v0.5 26B-A4B (BF16),PixilabAI,Yes,ranked,76.863149,76.693645,59.21954,94.16775,94.544957,71.644021,,,No
-38,VisionJEV 1.0.0,taoszhang (Hugging Face),Yes,ranked,76.829559,84.179638,75.896736,92.46254,84.805632,61.422655,,,No
-41,Quyet-1.2-Large,Chinh Nguyen (chinhnc on Hugging Face),Yes,ranked,76.645874,81.741923,74.516964,88.966882,88.263223,61.734419,75.968672,78.526835,No
-41,Sage-Decision-1.5-9B,InternLM,Yes,ranked,76.645165,78.767734,61.505481,96.029987,93.26477,67.593783,,,No
-41,"Fastino GLiDE (hosted API, 22 Oct 2026)",Fastino,No,ranked,76.441111,84.455981,76.068429,92.843532,87.004139,59.111126,74.900336,77.088749,No
-41,UbiAgent Meteor v1.0 9B,chiranko,Yes,ranked,76.243395,77.464972,61.980304,92.94964,93.750533,67.094807,,,No
-41,Starlord-27B-v2.2-preview,xsdfasfgsa (Hugging Face),Yes,ranked,76.163887,89.319751,85.120076,93.519427,87.85646,53.490094,74.987604,76.715563,No
-41,Sage-Decision-1.5-4B,InternLM,Yes,ranked,76.130935,73.823464,53.861702,93.785227,95.075631,78.159259,,,No
-41,d1-ultra (Liquid AI),Liquid AI,No,ranked,76.046015,80.477043,69.700412,91.253674,88.9443,62.300794,73.893511,76.975731,No
-41,Forge 3.31B v1.0,devabuilds,Yes,ranked,76.015865,70.895495,59.932227,81.858764,95.795411,75.301183,,,No
-41,Adjudex 9B v6,newsbang,Yes,ranked,75.976623,75.993298,59.518651,92.467944,93.738335,69.619634,,,No
-41,pplx-decider-v1.3,Perplexity AI,Yes,ranked,75.937557,84.417309,74.345869,94.488748,85.722866,58.90863,,,No
-41,"Fastino GLiDE 1.2 (open weights, self-hosted)",Fastino (Hugging Face),Yes,ranked,75.903419,84.922576,76.381009,93.464142,85.499033,58.102512,,,No
-52,"Bobcat Flash 1.2 (Gemma-4-26B-A4B-it + two merged rank-64 LoRA adapters, typed-decision readout at the first answer position, FP8, self-hosted)",Foxl AI / The Bobcat Authors,Yes,ranked,75.789532,73.049841,65.569396,80.530287,90.600034,71.065588,,,No
-53,SubQ Snap 1.1 (SubQ),SubQ,No,ranked,75.737025,81.911122,75.757105,88.065139,84.901042,60.67742,74.09062,76.664418,No
-54,"H2O-Lightning-31B v1.0.7 (H2O.ai, Gemma-4-31B-it fine-tune, vLLM + h2oai overlay, one-engine FP8 profile, self-hosted)","H2O.ai (paid evaluation, PUBLIC visibility)",Yes,ranked,75.726596,84.338804,79.298031,89.379576,89.508386,56.020617,,,No
-55,"Microsoft-Decision-1 (updated weights, Oct 2026)",Microsoft,Yes,ranked,75.681656,77.435655,64.225372,90.645939,89.343762,66.40927,74.340554,78.096975,No
-56,"StartLux-Decision v1.1 27B Instant (StartLux Labs, Qwen3.8-27B fine-tune)",StartLux Labs,Yes,ranked,75.628237,82.557721,73.19433,91.921112,90.323603,57.877602,,,No
-56,Vera Large 3o,Scar AI,Yes,ranked,75.421149,86.379587,76.338967,96.420208,84.672516,56.323514,,,No
-56,Drex Max (Nace AI),Nace AI,No,ranked,75.376211,84.229083,78.890215,89.56795,89.642517,55.336763,73.866565,76.21494,No
-59,baselabs mammoth-1 (27B),baselabs (Base Labs at Baseten; baselabs on Hugging Face),Yes,ranked,75.370363,85.233002,76.204475,94.261529,84.408958,57.166365,,,No
-59,kudhab,plantwaterer,Yes,ranked,75.216556,85.974105,72.508788,99.439423,88.074988,55.623495,,,No
-59,Decisio 12B tuned commit (variant of the Decisio family),tachara-ai (Hugging Face),Yes,ranked,75.161313,75.696862,62.780895,88.612829,90.312199,66.967097,,,No
-62,Jeff-1.1-Medium (jgeuter),jgeuter (Hugging Face),Yes,ranked,75.105959,81.888282,74.493938,89.282626,73.981492,66.151137,,,No
-62,Sage-Decision-1.5-27B,InternLM,Yes,ranked,75.03133,85.221433,70.442866,100.0,87.348967,56.603253,,,No
-62,Philly Decider v2 (PhillyLabs),PhillyLabs (Hugging Face),Yes,ranked,75.014344,69.299287,56.082379,82.516195,93.195679,79.093411,,,No
-62,Cloudflare Clef-2,Cloudflare,Yes,ranked,74.960627,73.853144,63.161668,84.544619,84.704763,71.967435,,,No
-62,"Perplexity Decider v1.1 27B (Qwen3.8-27B, noncausal decision readout)",Perplexity,Yes,ranked,74.929683,82.709836,75.590954,89.828719,86.359678,57.331192,,,No
-67,Bespoke Nimble-v4-max (Bespoke Labs),Bespoke Labs,No,ranked,74.821155,79.717453,68.184919,91.249987,87.927084,60.742822,72.72058,75.716567,No
-68,Chon-1.0-E4B,Ninh (ninhnv / xoai),Yes,ranked,74.717922,68.502883,55.488533,81.517234,88.710176,83.521751,,,No
-69,vLLM-SR d3-turbo,vLLM Semantic Router Team (vllm-sr),Yes,ranked,74.664207,82.591139,74.828974,90.353304,85.643775,57.255896,,,No
-69,pplx-decider-flash-v1.3,Perplexity AI,Yes,ranked,74.660517,68.478674,54.884149,82.073199,93.078853,80.464636,,,No
-69,vLLM-SR d3,vLLM Semantic Router Team (vllm-sr),Yes,ranked,74.613822,82.149649,72.923427,91.37587,87.007586,57.276076,,,No
-72,bison-1,Base Labs,Yes,ranked,74.554947,85.549346,78.112841,92.985851,90.563297,52.484107,74.11269,76.004583,No
-73,Super Decider (thinking),Singularity Compute,No,ranked,74.540503,85.852266,80.008998,91.695533,79.830082,56.397623,73.296689,75.309761,No
-74,Decision-King v1.1 (xsdfasfgsa),xsdfasfgsa (Hugging Face),Yes,ranked,74.502175,79.877073,72.819288,86.934858,82.777283,61.073896,73.765434,76.687873,No
-74,"basal-omni-2.0-mini-preview (Remek Kinas, Gemma-4-E4B-it, typed-decision readout, self-hosted)","Remek Kinas (Remigiusz Kinas; Hugging Face Remek, GitHub rkinas)",Yes,ranked,74.484629,68.990552,55.890892,82.090213,91.04937,79.079016,70.006887,76.452108,No
-74,APUS-Reflex-v2.3,APUS (gump2049),Yes,ranked,74.472779,86.498377,76.482445,96.51431,87.612811,53.019484,,,No
-74,KnowLine 26B-A4B-Gen2.5,PelaAI (Hugging Face),Yes,ranked,74.448187,77.339342,65.238259,89.440425,89.461279,62.338051,,,No
-78,Torchcast Decision 4B (v1.1),Torchcast AI,Yes,ranked,74.386937,68.662605,54.208418,83.116792,93.528285,79.350298,,,No
-79,"SubQ Snap (preview, SubQ)",SubQ,No,ranked,74.378451,81.473727,72.250052,90.697401,86.358261,57.693901,72.525023,75.252116,No
-79,KnowLine 12B-Gen1,PelaAI (Hugging Face),Yes,ranked,74.356461,80.822016,64.724738,96.919295,88.529002,59.768283,,,No
-79,KnowLine 35B-A3B-Gen1.5,PelaAI (Hugging Face),Yes,ranked,74.116372,76.650606,60.317985,92.983228,91.724581,63.558454,,,No
-82,"basal-omni-1.0-ultra (Remek Kinas, Gemma-4-31B-it + merged LoRA, typed-decision readout, self-hosted)","Remek Kinas (Remigiusz Kinas; Hugging Face Remek, GitHub rkinas)",Yes,ranked,74.05642,82.132361,74.058109,90.206612,86.631933,55.924618,,,No
-83,"Xor 26B-A4B (Juspay, Gemma-4-26B-A4B, bf16)",Juspay,Yes,ranked,74.008429,71.185395,57.477979,84.89281,90.842556,72.138032,,,No
-84,"torchcast-decision-27b (Torchcast AI, Qwen3.8-27B fine-tune)",Torchcast AI,Yes,ranked,74.00389,80.219125,70.394563,90.043687,87.626497,57.710809,,,No
-84,Valen-Decision-1.5-27B,Valen Team,Yes,ranked,73.959692,81.798959,68.814903,94.783015,83.995281,58.493443,,,No
-84,Arcbright Elf 1 31B,Arcbright (arcbright on Hugging Face),Yes,ranked,73.950464,81.788419,71.946188,91.630649,89.868924,55.09554,,,No
-84,Valen-Decision-1.5-4B,Valen Team,Yes,ranked,73.947508,70.884394,50.766688,91.0021,90.680486,80.78863,,,No
-84,"pplx-decider-v1.2 (Perplexity, Qwen3.8-27B full fine-tune, marker readout, self-hosted)",Perplexity AI (perplexity-ai on Hugging Face),Yes,ranked,73.923605,80.839962,71.717779,89.962146,85.966241,57.411505,,,No
-89,Piccolo 4B (agentscope-ai),agentscope-ai (Hugging Face),Yes,ranked,73.872316,71.218495,56.349251,86.08774,88.056474,74.467849,72.203004,77.106784,No
-90,"Quyet-1.0-Large (Chinh Nguyen, Gemma-4-31B decoder, option-letter logits)",Chinh Nguyen (ncchinh),Yes,ranked,73.77735,81.688805,73.401359,89.97625,86.354823,55.868159,,,No
-91,"Nimble-v4-max (open weights, self-hosted)",Bespoke Labs,Yes,ranked,73.75671,81.15705,70.95116,91.362941,84.785259,57.476907,,,No
-92,Sage 1.3.0 (Levanto Labs),Levanto Labs,No,ranked,73.72798,78.595543,65.592909,91.598176,91.593833,58.231204,71.403227,74.842357,No
-93,decider-12b v2 (Mapika),Mark Marosi (Mapika),Yes,ranked,73.726718,71.34907,61.943967,80.754173,90.455325,68.155402,,,No
-94,Xevn-4B,quevirus (Hugging Face),Yes,ranked,73.724842,68.639893,52.145237,85.134549,91.647629,80.508038,,,No
-95,Jeff-1.1-Large (jgeuter),jgeuter (Hugging Face),Yes,ranked,73.589966,85.852743,81.604947,90.100539,72.19754,58.304017,,,No
-96,kettei-chub (Sqwish),Sqwish,No,ranked,73.447128,73.142905,62.182715,84.103096,94.896924,62.690472,70.523628,74.975291,No
-97,Surogate Rune 26B-A4B v3 (v1.6 pool),Surogate,Yes,ranked,73.42639,73.46808,56.055736,90.880424,86.536732,71.034419,,,No
-98,Jeff-1.0-Large,,Yes,ranked,73.357127,81.503217,71.898864,91.107571,88.474967,54.52364,,,No
-99,Lychee-27B,LycheeAI,Yes,ranked,73.340668,79.84697,74.333879,85.36006,83.816419,57.335286,,,No
-100,oenogarum (plantwaterer; commercially restricted),plantwaterer (Hugging Face),Yes,ranked,73.326838,81.52903,71.806892,91.251168,84.937387,55.891199,72.325953,75.251253,No
-100,Valen-Decision-1.5-9B,Valen Team,Yes,ranked,73.318738,72.440585,55.466976,89.414194,90.062963,70.223154,,,No
-100,"decisio v0.8.0 on gemma-4-31B-it (frozen, FP8 on load, one prefill per state, self-hosted)",Amin Roudaki (@aminry),Yes,ranked,73.219855,79.569742,70.423211,88.716273,91.133767,54.989299,,,No
-103,"decider-12b v1, stock Gemma-4-12B-it (Mapika)",Mark Marosi (Mapika),Yes,ranked,73.214074,71.044496,59.571985,82.517007,90.441874,68.155402,,,No
-103,Starlord-4B-v2.6-EVoD-preview,vincentjinchuan,Yes,ranked,73.206367,81.497276,71.622442,91.372109,78.236261,58.990451,,,No
-103,vLLM-SR d3-mini,vLLM Semantic Router Team (vllm-sr),Yes,ranked,73.180171,68.76766,50.785213,86.750107,93.061986,78.765243,,,No
-103,VLX-Decide-1.0-27B,"OmAI Lab (omlab, Hugging Face)",Yes,ranked,73.15482,81.049636,73.042378,89.056894,84.782274,55.666334,,,No
-103,Sieve-31B-v2,sthanika-ai (Hugging Face),Yes,ranked,73.092479,81.065352,68.693759,93.436944,85.617908,56.225182,,,No
-108,MetaDecision-31B-Rain,MeTask-Rain,Yes,ranked,72.99472,88.277474,85.049648,91.505301,71.854563,54.959199,72.609043,74.499001,No
-109,allec-oavg (plantwaterer; commercially restricted),plantwaterer (Hugging Face),Yes,ranked,72.959751,80.797018,70.509993,91.084043,84.950322,55.891199,71.904986,74.915446,No
-110,Sieve-31B-v3,Sthanika AI,Yes,ranked,72.944054,84.933007,77.428504,92.43751,83.062166,52.454583,72.421466,74.494167,No
-111,Piccolo 9B (agentscope-ai),agentscope-ai (Hugging Face),Yes,ranked,72.844698,74.262207,60.880787,87.643626,87.511397,63.902374,71.328935,75.707055,No
-112,d1 (Liquid AI),Liquid AI,No,ranked,72.816364,74.421692,62.057389,86.785995,87.85292,62.840386,70.397451,74.054337,No
-113,Vera Large,scar-ai (Hugging Face),Yes,ranked,72.801368,79.551778,67.786757,91.3168,88.016356,55.930082,,,No
-114,"iota-decide-4b-v0.3 (Macrocosmos, letter-readout 4B, self-hosted)","Macrocosmos (paid evaluation, PUBLIC visibility)",Yes,ranked,72.798239,68.644547,52.53264,84.756454,87.467768,78.868675,,,No
-115,groundhog-1,Base Labs,Yes,ranked,72.788035,80.944294,68.538845,93.349742,90.54096,53.744102,72.141958,74.583508,No
-116,Cue-Reflex-4B v0.2,OidLabs Team (oidlabs),Yes,ranked,72.672251,64.655356,50.940589,78.370122,89.170966,87.438934,65.167093,76.775796,No
-116,SearchJev-27B,SearchJev,Yes,ranked,72.582541,80.214733,66.30496,94.124506,87.611543,55.587683,,,No
-116,Umpire 35B-A3B,ezoushen (Hugging Face),Yes,ranked,72.52089,72.090752,55.303078,88.878425,79.617854,75.397586,,,No
-119,"swanOne (blockbrain, Qwen3.8-Flash-Next NVFP4)",blockbrain,Yes,ranked,72.469029,72.366277,56.151043,88.58151,82.653555,71.432889,,,No
-120,Piccolo 27B (agentscope-ai),agentscope-ai (Hugging Face),Yes,ranked,72.434551,83.588993,75.75044,91.427545,81.618883,53.102987,71.883466,74.043184,No
-121,"Mercury Decide (Inception; System One decisions API, served free on OpenRouter as inception/mercury-decide:free)","Inception (API, free on OpenRouter) - measurement request, 6 Oct 2026",Yes,ranked,72.249687,73.625215,65.907013,81.343417,84.819955,62.083137,69.828807,73.749632,No
-122,Winnow-12B Q8,Eldan Ring,Yes,ranked,72.212414,71.245862,59.533662,82.958061,86.166428,66.955976,,,No
-123,cribl-decision-1.0-27B (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,72.207024,74.130764,58.615694,89.645834,86.461604,64.040333,70.956132,75.032989,No
-124,Bobcat 1.3 (Gemma 4 31B),sanghwa-na (Hugging Face; code foxl-ai/bobcat on GitHub),Yes,ranked,72.182676,77.859912,68.09354,87.626285,89.298627,55.191305,,,No
-125,JPT-35B-A3B (Qwen3.5-35B-A3B fine-tune),kirp,Yes,ranked,72.170615,70.676733,51.422084,89.931381,90.380679,72.498328,,,No
-126,Starlord-4B-preview,xsdfasfgsa (Hugging Face),Yes,ranked,72.073501,64.947806,58.647519,71.248092,92.119861,73.762662,70.270301,75.759061,No
-127,Chon-1.0-12B-Fast,Ninh (ninhnv / xoai),Yes,ranked,72.036771,70.06718,60.272024,79.862336,83.737731,69.098202,,,No
-128,baselabs elephant-1 (9B),baselabs (Base Labs at Baseten; baselabs on Hugging Face),Yes,ranked,71.999158,70.246826,55.837244,84.656409,89.733069,68.071697,,,No
-129,metask-jev-rain-31B-trained,"MeTask (Hangzhou MeTask Technology Co., Ltd.)",Yes,ranked,71.963925,78.906883,70.719055,87.094712,82.335287,56.130171,,,No
-130,"deck-31B (krishna765, frozen Gemma-4-31B-it, TorchAO FP8 dynamic)",krishna765,Yes,ranked,71.91618,77.590743,73.025126,82.15636,86.376112,55.013965,,,No
-131,"Cygnet (blockbrain, frozen Gemma-4-12B-it)",blockbrain,Yes,ranked,71.883182,70.903411,54.839281,86.96754,91.378434,66.80611,,,No
-132,Minimodels Decision 1.0 (candy-cane),minimodels-ai,Yes,ranked,71.877221,82.474913,74.225074,90.724753,72.480134,57.608053,71.484408,73.345267,No
-133,metask-jev-rain-12B-trained,"MeTask (Hangzhou MeTask Technology Co., Ltd.)",Yes,ranked,71.728117,76.891468,66.489102,87.293833,71.789993,65.18481,,,No
-134,DOPEST 1.0 31B,DOPEST-studio (Hugging Face),Yes,ranked,71.659796,82.033786,73.863614,90.203958,81.973589,52.643216,,,No
-135,"Eikos-27B (caiovicentino1, Qwen3.8-27B)",unknown,Yes,ranked,71.610709,77.189926,64.402708,89.977144,87.887735,56.059517,,,No
-136,Jev 1.13.0 (TypeSafe AI),TypeSafe AI,No,ranked,71.447117,77.12648,63.620758,90.632202,91.211864,54.733842,69.098269,72.35051,No
-136,Cue-Reflex-4B v0.3,OID Labs,Yes,ranked,71.395712,63.085517,51.052119,75.118914,89.700104,83.490136,,,No
-136,Jeffan-31b-1710,tattrongvu (Hugging Face),Yes,ranked,71.268596,81.68367,71.632301,91.735039,84.652614,51.409718,,,No
-139,"Kev 27B (Kev 1.0, Qwen3.8-27B)",Jared Palmer,Yes,ranked,71.257635,78.938961,64.160719,93.717204,82.827889,56.164478,,,No
-140,Gemini Decision 1,Google,No,ranked,71.255142,78.520096,67.400438,89.639753,90.066592,52.518415,70.672145,73.07526,No
-141,"Jev-Omni (akhilaaa3, Gemma-4-12B merged)",akhilaaa3,Yes,ranked,70.989591,71.287366,55.530226,87.044507,84.738299,66.451084,,,No
-142,Celeris-1 Decision (Celeris),Celeris,No,ranked,70.964159,73.622453,58.890193,88.354712,86.925992,60.373088,68.60425,72.507341,No
-143,"GEV-26B-Decide (AutoTrust, Gemma-4-26B-A4B + LoRA + head)",AutoTrust AI Lab,Yes,ranked,70.803797,70.076131,49.817429,90.334834,89.619657,72.564515,,,No
-144,"decisio v0.8.0 on gemma-4-12B-it (frozen, one forward pass, self-hosted)",Amin Roudaki (@aminry),Yes,ranked,70.573847,70.741466,52.324989,89.157944,86.316097,67.725365,,,No
-145,Myles-G 31B (Launchables),Launchables,No,ranked,70.565964,78.818592,73.641868,83.995316,85.948539,51.111615,68.951613,71.556926,No
-146,RSI-Jev v6.1-VL 27B,Shanghua Gao (@GaoShanghua),Yes,ranked,70.400251,73.456975,61.564156,85.349793,84.627071,58.679517,,,No
-147,"Nagi-ENORMOUS 27B (nagisanzenin, Qwen3.8-27B LoRA)",nagisanzenin,Yes,ranked,70.347796,73.765364,62.388186,85.142543,85.820013,57.357977,,,No
-148,"StartLux-Decision v1.1 27B AutoThink (StartLux Labs, Qwen3.8-27B fine-tune, gate 0.6)",StartLux Labs,Yes,ranked,70.205447,78.8041,66.7,90.908199,75.157473,56.568676,,,No
-149,Jev 1.14.0 (TypeSafe AI),TypeSafe AI,No,ranked,70.154185,75.012469,59.942982,90.081957,90.986273,54.815314,67.736707,71.210432,No
-150,metask-jev-rain-31B-trained service v3,"MeTask (Hangzhou MeTask Technology Co., Ltd.)",Yes,ranked,70.150026,79.597231,72.592438,86.602023,73.271776,55.401001,,,No
-151,"decisio v0.9.0 on gemma-4-12B-it (frozen, one prefill per question, self-hosted)",Amin Roudaky / @aminry,Yes,ranked,70.141805,69.95438,52.299106,87.609654,85.27503,67.725365,,,No
-152,Bespoke Nimble 9B v3 (Qwen3.5-9B LoRA),Bespoke Labs,Yes,ranked,70.041884,66.792909,56.540118,77.0457,89.003676,65.757767,,,No
-153,"AutoTrust-Decider-Pro-27B (AutoTrust, Qwen3.8-27B)",AutoTrust AI Lab,Yes,ranked,69.883936,73.86417,56.828665,90.899676,86.468282,58.565381,,,No
-154,"torchcast-decision-12b (Torchcast AI, Gemma-4-12B fine-tune, option-letter logprob readout)",Torchcast AI,Yes,ranked,69.849803,71.738946,60.543201,82.934691,91.341335,56.360342,67.169412,71.412944,No
-154,KnowLine 9B-Gen2,PelaAI (Hugging Face),Yes,ranked,69.810864,72.408943,53.213619,91.604267,91.843808,59.876948,,,No
-154,"Messier One v0.4 (Qwen3.5-4B fine-tune, self-hosted)",Messier AI (@agentmessier-ai),Yes,ranked,69.753773,62.443616,52.025423,72.86181,89.427925,75.663593,,,No
-157,"shisa-de-1 (shisa-ai, Gemma-4-26B-A4B)",shisa-ai,Yes,ranked,69.657493,65.533778,49.903703,81.163853,92.69331,71.147843,,,No
-157,Minimodels Decision Hard,Minimodels,Yes,ranked,69.403598,83.808558,74.390266,93.22685,67.349331,53.714925,,,No
-157,Microsoft-Decision-1 (Azure Foundry),Microsoft,Yes,ranked,69.084166,70.784158,57.169585,84.398731,81.385461,61.452076,65.998144,70.379764,No
-160,"Clef (Cloudflare, Qwen3.8-27B post-train with a joint schema head, multimodal, measured on text)",Cloudflare,Yes,ranked,69.026035,75.329345,59.081655,91.577035,82.805344,55.471921,,,No
-161,"wity-1 (Wity, reasoning always)",Wity (alphanimble),No,ranked,69.003157,77.128548,67.114136,87.14296,68.510598,58.834972,66.940203,70.089572,No
-162,"wity-1 (Wity, reasoning auto)",Wity (alphanimble),No,ranked,68.964709,76.911441,67.88617,85.936711,68.320129,58.834972,66.906986,70.197287,No
-163,Wald 4B v2.1,org2ai,Yes,ranked,68.948092,69.270932,51.951877,86.589986,92.782872,60.828936,,,No
-164,"Hopper 12B trained (gemma-4-12B-it frozen + LoRA r32 unmerged, one forward pass, self-hosted)",HopitAI (@ArchieIndian),Yes,ranked,68.782456,68.146101,51.657681,84.634521,83.639777,66.557445,,,No
-165,Blink v0.3 26B-A4B,Pixilab,Yes,ranked,68.725426,69.9454,49.215816,90.674984,91.136976,71.064575,,,No
-166,"Decision 2.0 Vega 27B (vLLM-SR, Qwen3.8-27B)",vLLM Semantic Router,Yes,ranked,68.65787,71.305342,60.409316,82.201367,83.349422,57.002075,,,No
-166,"Synaps-Decision-1.0-27B-Preview (Synaptivo, LoRA on Qwen3.8-27B merged into the base, self-hosted)",Synaptivo (GitHub PapeMati98),Yes,ranked,68.59194,72.233986,60.487214,83.980759,87.922364,54.047307,66.154755,69.987121,No
-166,"René-1 31B FP8 (salfatigroup, Gemma 4 31B full fine-tune, one-pass option readout)",Elon Salfati / salfatigroup,Yes,ranked,68.590771,75.954083,61.721396,90.186771,86.742811,51.2857,,,No
-169,"AutoJev-27B (denis-pplx, Qwen3.8-27B)",unknown,Yes,ranked,68.562856,71.619835,55.624227,87.615443,88.309974,56.735701,,,No
-170,"OpenJev (thinking, BF16)",razorback16,Yes,ranked,68.401258,75.775873,70.214635,81.337111,72.913709,54.863487,,,No
-171,"Jebadiah 27B (Frontier Infra, Qwen3.8-27B LoRA)",Frontier Infra,Yes,ranked,68.250434,70.232815,57.459691,83.005939,85.078341,57.461432,,,No
-172,"decider chat on Gemma-4-31B-it (Mapika, frozen base, inference technique)",Mapika,Yes,ranked,68.13342,70.445044,58.542904,82.347184,85.762683,56.107084,,,No
-173,attest-31B-v1.0,attest,Yes,ranked,67.856949,69.543213,65.238495,73.847931,96.47489,50.72941,65.646258,69.508423,No
-174,NInfer Qwen3.8-Flash-Next mixed,Igor L. / NInfer contributors,Yes,ranked,67.761316,69.676313,48.980301,90.372325,89.03327,71.766503,,,No
-175,Metask rain 4B,,Yes,ranked,67.700532,65.986401,51.082403,80.8904,78.384565,69.504791,,,No
-176,Sage 1.4 (Levanto Labs),Levanto Labs,No,ranked,67.698279,73.308032,63.700734,82.91533,68.898763,59.478682,65.47342,68.946943,No
-177,FrontiersMind Lumma-fev-27B,FrontiersMind (FrontiersMind on Hugging Face),Yes,ranked,67.574197,72.288556,55.4589,89.118211,85.463467,54.821965,,,No
-178,Respan Span-02,Respan (lihe07),Yes,ranked,67.084388,69.339058,60.897967,77.780149,85.71095,53.528574,,,No
-178,Gemini Decision 2,Google,No,ranked,67.070705,92.930463,88.258521,97.602404,94.800322,47.261022,,,No
-178,NInfer Qwen3.8-27B NVFP4,Igor L. / NInfer contributors,Yes,ranked,66.69283,67.99285,51.800127,84.185573,90.16889,56.488652,,,No
-181,"SPX-CD Flash (SurdAI, hosted /v1/systemone, Oct-4 checkpoint)","SPX AI team (SurdAI, formerly Simplex AI)",Yes,ranked,66.644349,74.315441,58.430518,90.200363,79.188452,52.107175,64.328495,67.894044,No
-182,decider-35b-a3b (Mapika),Mapika,Yes,ranked,66.506115,66.171512,48.72472,83.618304,91.16872,73.181435,,,No
-183,"Diffusion Jev (DiffusionGemma 26B-A4B on patched SGLang, 48-step diffusion readout, self-hosted)",Hangzhi Zhou (@Hangzhi),Yes,ranked,66.481716,58.087508,54.860122,61.314895,86.282178,71.227038,,,No
-183,Bev-large,AISquared,Yes,ranked,66.357055,85.743579,77.862312,93.624846,81.280685,48.401649,,,No
-183,"SPX-CD-Omni (SurdAI, google/gemma-4-12B-it + LoRA r32, one forward pass, self-hosted)",SPX AI team (SurdAI),Yes,ranked,65.955603,68.128662,48.779309,87.478016,89.066494,68.67068,,,No
-186,"Decision 4B v1.6 (FlyMyJev, rank-16 LoRA on Qwen3.5-4B, in-process adapter, self-hosted)",FlyMyJev (flymy.ai),Yes,ranked,63.826353,64.934065,47.772717,82.095414,93.297457,74.742687,45.21652,71.668683,No
-186,KnowLine 31B-Gen2,PelaAI (Hugging Face),Yes,ranked,62.441761,87.004251,77.710127,96.298375,82.196128,47.032217,,,No
-186,OpenAI Decisions (gpt-6-luna),OpenAI,No,ranked,62.37,73.5,56.9,90.1,88.31,48.6,51.52,64.44,No
-189,"Instinct (ZooWork, Qwen3.8-27B)",rayrain-srp (ZooWork),No,ranked,62.23,70.47,47.77,93.17,87.14,64.41,39.53,72.11,No
-189,Copernicus-31B,Poindexter Labs,Yes,ranked,61.7415,86.003482,72.006964,100.0,82.141813,47.032217,,,No
-189,HS1 0.1.2 (Hyland),Hyland,No,ranked,61.068034,64.348569,52.865451,75.831688,93.5138,49.099779,52.374567,62.421813,No
-192,KnowLine 31B-Gen1,PelaAI (Hugging Face),Yes,ranked,60.189833,85.213466,77.437472,92.989461,81.442169,46.490947,,,No
-193,Amazon Strands Decider 26B-A4B,Amazon / AWS (Hugging Face; serving code strands-labs/strands-decider on GitHub),Yes,ranked,60.010819,66.715629,46.726269,86.70499,87.962768,71.896051,,,No
-194,Turion Jev 31B,Turion AI (Hugging Face),Yes,ranked,59.638328,80.878736,70.857368,90.900103,85.857796,46.586791,,,No
-195,KnowLine 4B-Gen5.5,PelaAI (Hugging Face),Yes,ranked,59.161687,66.190382,46.410576,85.970188,92.98478,69.836609,,,No
-196,JevOne,Juspay,Yes,ranked,58.70682,68.860448,45.955077,91.765818,89.584809,72.797445,,,No
-196,Forge 1.99B v1.0,deva670,Yes,ranked,58.351752,61.701046,46.025034,77.377057,96.79191,76.328708,,,No
-196,"Seb-9B-v2 (ironbcc, Qwen3.5-9B fine-tune, one forward pass, stock vLLM, self-hosted)",ironbcc (Hugging Face),Yes,ranked,57.552603,64.822419,46.112786,83.532053,91.975204,68.563136,,,No
-196,Granite Switch 4.1 8B (revision 4.1.2),IBM Granite,Yes,ranked,57.442484,66.886526,47.017244,86.755808,94.368368,54.99836,,,No
-196,TrieDecision-4B,TrieDecision,Yes,ranked,57.090489,58.119482,46.063266,70.175698,93.94382,77.750208,,,No
-196,"pplx-decider-flash-v1.2 (Perplexity, Qwen3.5-4B full fine-tune, marker readout, self-hosted)",Perplexity AI (perplexity-ai on Hugging Face),Yes,ranked,56.651753,61.736568,45.475966,77.997169,91.460331,78.967511,,,No
-202,"APUS-OpenJev-v1-9B (merged bf16 checkpoint-3000 on Qwen3.5-9B, their own native runtime, full depth, self-hosted)",APUS AI-LAB (@cryptoSUN2049),Yes,ranked,56.590694,56.907845,47.205144,66.610546,82.065127,68.400939,,,No
-203,"Aplomb 1 (5.3B decision model on Qwen3.5-4B, trained readout head, self-hosted)",EmpirioLabs (@Adam-Dalloul),Yes,ranked,56.028575,67.087631,45.233408,88.941855,88.751581,72.407013,,,No
-203,Sieve-31B-v4,Sthanika AI,Yes,ranked,55.163796,85.565586,80.861006,90.270166,86.426354,44.51652,54.260671,55.736907,No
-205,JADE (Qwen3.8-27B LoRA),theunnecessarythings,Yes,ranked,53.469283,49.24947,47.934399,50.56454,85.092187,61.104432,,,No
-206,"Tern-35B-A3B (matthewagi, Qwen3.6 35B-A3B MoE decision model, author server, self-hosted)",matthewagi (Hugging Face),Yes,ranked,52.678174,66.394317,44.074593,88.714041,90.729093,71.331353,,,No
-207,AJev lm6q (Gemma 4 31B),andyzhang232 (Hugging Face),Yes,ranked,52.297435,81.399455,71.460738,91.338173,82.454549,44.176439,,,No
-208,NVIDIA Nemotron 3.5 Super VL,NVIDIA,Yes,ranked,52.204846,57.199156,57.489668,56.908644,81.977472,47.221368,51.006317,54.975056,No
-209,APUS_Reflex2.2,APUS (submitter),Yes,ranked_over_cap,51.475064,82.20301,74.936569,89.469452,88.722668,43.488978,51.225305,52.555812,No
-210,Arcbright Elf 1 12B,Arcbright (arcbright on Hugging Face),Yes,ranked,50.952116,64.961397,43.754762,86.168033,91.606456,67.831606,,,No
-210,"WePocketModel1.0-4B (Tencent WeChat AI, Qwen3.5-4B based, learned decision slot, self-hosted)",Tencent (WeChat AI),Yes,ranked,50.790046,63.449887,43.367655,83.532118,82.603459,82.564056,38.229752,62.121085,No
-210,"Plumb-4B (crh225, JevK5 v0.2 + LoRA)",unknown,Yes,ranked,50.367732,65.319978,42.836844,87.803112,93.689028,77.615523,,,No
-210,NVIDIA-Nemotron-3.5-Decision-8B-BF16,NVIDIA,Yes,ranked,50.31411,79.831171,72.435264,87.227079,94.503826,43.09414,,,No
-210,NVIDIA-Nemotron-3.5-Decision-8B-NVFP4,NVIDIA,Yes,ranked,50.112482,78.739422,69.576511,87.902333,96.711544,43.09414,,,No
-210,Starlord-27B-v2.6-EVoD-preview,vincentjinchuan,Yes,ranked,50.058593,85.456667,79.201074,91.71226,73.896129,43.369852,,,No
-210,"wity-1 (Wity, reasoning off)",Wity (alphanimble),No,ranked,49.181452,62.968427,44.111161,81.825693,87.612149,58.834972,32.152868,65.377369,No
-217,Granite Switch 4.1 30B (revision 4.1.2),IBM Granite,Yes,ranked,48.6795,71.522273,56.07553,86.969017,88.388212,43.923664,,,No
-217,"SPX-CD Pro (SurdAI, hosted /v1/systemone, Oct-4 checkpoint)","SPX AI team (SurdAI, formerly Simplex AI)",Yes,ranked,47.553774,78.479596,64.627773,92.331419,77.434312,43.076275,46.273332,48.086823,No
-217,"Decibel-30B-A3B-v0 (Decagon, Qwen3-Omni-30B-A3B thinker fine-tune, self-hosted)",Decagon (decagon-ai),Yes,ranked,47.533244,66.136763,42.500372,89.773153,76.822152,76.247719,33.330913,62.294931,No
-217,"Messier One v0.2 (Qwen3.5-4B fine-tune, one prefill, self-hosted)",Messier AI (@agentmessier-ai),Yes,ranked,47.407256,58.130562,42.351398,73.909727,92.560001,79.429507,,,No
-221,"spark-s1-4b-v6 (Open Spark Jev, abhishek085)",Abhishek Rai (abhishek085),Yes,ranked,47.114595,54.016043,43.23646,64.795626,86.336648,74.963992,,,No
-222,Bev / Bonsai 27B,Reza Sayar,Yes,ranked,46.598367,66.138733,43.775136,88.502329,72.925288,55.73854,,,No
-223,"Clef-Flash (Cloudflare, Qwen3.5-9B post-train with a joint schema head, multimodal, measured on text)",Cloudflare,Yes,ranked,46.071724,63.824241,42.183689,85.464794,88.14168,66.462452,,,No
-224,"Quyet-1.0-Medium (Chinh Nguyen, Qwen3.5-4B decoder, option-letter logits)",Chinh Nguyen (ncchinh),Yes,ranked,45.6598,59.246792,41.733506,76.760078,89.140926,77.976501,,,No
-225,Open-Jev 9B (Zefan Cai),Zefan Cai (@Zefan_Cai),Yes,ranked,45.490036,61.845495,43.885918,79.805071,74.318781,52.71772,,,No
-226,LitJev (Qwen3.8-27B),Zhengxu Yu,Yes,ranked,44.838142,66.603293,43.285494,89.921093,68.069144,55.727863,,,No
-227,Bespoke Nimble 9B (Bespoke Labs),Bespoke Labs,Yes,ranked,44.513608,56.514999,43.14237,69.887627,85.539666,56.423347,,,No
-228,"SimpleJev Qwen3.8-27B (self-hosted, v1.6 pool)",Featherless,Yes,ranked,44.49975,74.892709,57.92931,91.856107,75.967019,42.471696,,,No
-229,Qwen3.5-9B Jev-like data-mix v2,jsaurabh,Yes,ranked,44.386437,60.8654,41.941846,79.788954,85.223025,65.353034,,,No
-230,cribl-decision-1.0-9B (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,44.377389,63.49157,40.916181,86.066959,91.133046,75.030863,36.482455,67.901857,No
-231,"lev (Interfaze AI, Qwen3.5-4B + LoRA r32, label-token readout + candidate-path head, per-bucket temperatures)",Interfaze,Yes,ranked,44.265822,61.704209,41.084702,82.323717,87.525603,76.340843,,,No
-232,Strike-1,Strike (strike-ai.eu),Yes,ranked,44.230359,65.983637,42.463024,89.504251,83.295647,54.059581,36.465577,64.90036,No
-233,"JPT-4B (kirp, Qwen3.5-4B LoRA)",kirp,Yes,ranked,44.195845,63.820193,40.750416,86.889969,87.813441,78.854872,,,No
-233,"Turion-JEV-4B (turion-ai, Qwen3.5-4B fine-tune, self-hosted)",turion-ai,Yes,ranked,43.795186,63.496463,41.249017,85.743909,86.21976,68.224474,31.004604,57.475482,No
-233,APUS-Reflex-2.1-Think,gump2049,Yes,ranked,43.77249,81.265688,68.793052,93.738325,73.873906,41.468047,,,No
-233,jev-local (Qwen3.5-9B),us (GitHub),Yes,ranked,43.765481,57.458382,41.850414,73.06635,72.894612,78.546083,,,No
-237,"Aleria Judge 1.1.1 (ALERIA-ML, inference technique on stock Gemma 4 31B, author server, self-hosted)",ALERIA-ML (GitHub; Aleria AI),Yes,ranked,43.510297,76.860943,68.018029,85.703857,86.379845,41.144414,,,No
-238,Saif 4B (Gyr Technology),Gyr Technology,Yes,ranked,43.237407,64.060509,40.114666,88.006351,91.455991,81.153291,35.485035,65.727038,No
-239,Bespoke Nimble-v4 (Bespoke Labs),Bespoke Labs,No,ranked,43.228743,64.019681,41.405096,86.634266,88.5256,60.742822,32.261296,56.16953,No
-239,lg-decision-4B,SunZhengda,Yes,ranked,43.112765,52.588879,41.641012,63.536746,90.234375,73.990552,,,No
-239,decider-4b v2 (Mapika),Mapika,Yes,ranked,43.083547,64.881665,40.125973,89.637356,90.316318,79.085698,,,No
-242,Jeffan-4B-2010,tattrongvu (Hugging Face),Yes,ranked,43.044489,64.001725,40.099955,87.903495,93.048789,78.677536,,,No
-243,"ClassOne Qwen 3.5 9B (Qwen3.5-9B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,42.993233,50.471174,42.225672,58.716675,89.697842,68.998116,,,No
-244,"Vansa-3.4 (Vansa, hosted System One API)",Vansa,No,ranked,42.57,63.68,40.85,86.52,95.05,61.92,25.3,68.97,No
-245,Wald 4B,,Yes,ranked,42.350679,59.552987,41.003045,78.102928,82.314287,70.538462,,,No
-245,APUS-Reflex-2.1-Think-S,gump2049,Yes,ranked,42.190974,81.842352,69.67131,94.013393,73.88607,40.774621,,,No
-245,"Granite Switch 4.1 30B (revision 4.1.1, decision adapter)",IBM Granite (ibm-granite on Hugging Face),Yes,ranked,40.803902,62.089334,44.59437,79.584298,88.342076,46.610087,37.107869,54.133781,No
-248,"Open-Jev 27B v1.1 (Zefan Cai, LoRA + decision head on Qwen3.8-27B)",Zefan Cai,Yes,ranked,40.451438,67.963069,52.457774,83.468363,72.148226,41.72719,,,No
-249,GPT-6 Luna (low reasoning effort),OpenAI,No,ranked,40.39,97.07,95.66,98.48,71.82,38.98,39.82,40.81,No
-250,GLiClass v4 9B (Knowledgator),knowledgator (Hugging Face),Yes,ranked,40.198292,63.19888,39.637482,86.760278,85.631648,70.90887,,,No
-251,Autoloops – Gemma 4 31B IT,Autoloops,No,ranked,40.17,72.7,58.1,87.31,84.44,40.47,38.2,41.77,No
-252,metask-jev-4b,Wayfind (metask-ai),Yes,ranked,39.852447,61.791104,39.166455,84.415754,90.454945,76.021224,,,No
-253,cribl-decision-2 (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,39.837193,62.741425,38.75715,86.725699,91.183911,83.118073,35.645879,62.786567,No
-254,"Kahn1 4B (Okura66, Qwen3.5-4B LoRA merge, author's sysone engine)",Axel Montzamir (Okura66),Yes,ranked,39.574702,61.743594,39.719718,83.767471,89.234261,64.667381,,,No
-255,JevK5 v0.3 (4B),unknown,Yes,ranked,39.181248,64.167568,38.532013,89.803124,93.828716,77.615523,,,No
-256,GPT-6 Luna (default medium reasoning effort),OpenAI,No,ranked,39.1,98.4,96.88,99.92,71.38,38.41,38.57,39.32,No
-257,"deck-4B v1.0 (krishna765, JevK5 + LoRA, FP8 weight-only)",krishna765,Yes,ranked,39.049725,63.607913,38.62466,88.591167,89.857,78.003384,,,No
-257,Strands Decider E2B (Gemma 4) v2,StrandsAgents (Hugging Face),Yes,ranked,38.508466,60.736682,38.084549,83.388816,93.908146,87.978682,30.110229,50.241872,No
-257,"Seb-9B (ironbcc, Qwen3.5-9B fine-tune, one forward pass, stock vLLM, self-hosted)",ironbcc (Hugging Face),Yes,ranked,37.23052,63.138006,38.312943,87.963069,90.67342,68.563136,,,No
-260,Decision-4B (Eval Engine / Chromia),Eval Engine / Chromia,Yes,ranked,36.962928,59.09507,37.934891,80.25525,90.613394,80.419697,,,No
-261,decisor-4b,,Yes,ranked,36.843649,45.737667,39.606418,51.868917,91.86197,78.687667,,,No
-262,"janus 4B (Icarus AI / cmxu, Qwen3.5-4B + LoRA r64 and pointer decision head)",Icarus AI / cmxu,Yes,ranked,36.791452,62.852566,37.577701,88.12743,92.71898,78.95654,,,No
-263,"Jebadiah 9B v2.1 (Frontier Infra, Qwen3.5-9B LoRA)",Frontier Infra,Yes,ranked,34.691834,63.413489,37.150248,89.676731,90.975769,68.531748,,,No
-264,JevK5 v0.2.0,allebee,Yes,ranked,33.601001,62.824112,36.261124,89.387101,91.225169,77.615523,,,No
-265,Amos 1 medium (Scira),Scira,Yes,ranked,31.638672,62.850218,38.099025,87.60141,86.233759,48.747167,21.482359,41.718497,No
-266,"Decision 2.0 Lux 9B (vLLM-SR, Qwen3.5-9B lineage)",vLLM Semantic Router Team (vllm-sr),Yes,ranked,31.49239,61.649512,35.822704,87.47632,89.532776,68.112899,,,No
-267,"Verdin-4B (Victor Bennett, Qwen3.5-4B + merged LoRA r16 + pointer head)",Victor Bennett (Hugging Face victorbennett; benchmarkheaven.com/submit ref E59F3C77),Yes,ranked,31.275579,59.598775,35.444915,83.752635,90.210575,76.721173,,,No
-268,"TypeCastLM 1.4.0 (Mikhail Gribov, Qwen3.5-4B computed head)",Mikhail Gribov / @MihailGGribov,Yes,ranked,31.127309,56.394148,35.431372,77.356924,92.811325,79.341789,,,No
-269,"blink-4b (thegovind, Qwen3.5-4B derivative)",thegovind,Yes,ranked,30.829295,61.417273,35.035615,87.798931,91.213515,78.063914,,,No
-270,Fastino GLiDE,Fastino,No,ranked,30.57,77.02,66.1,87.95,77.23,35.86,29.46,31.56,No
-270,"Mica v0.1 4B (akivet, LoRA on Qwen3.5-4B, BF16 GGUF via llama.cpp, self-hosted)",akivet (HF sky7350),Yes,ranked,30.492156,62.284152,34.72143,89.846873,91.315552,80.788836,22.096652,41.978093,No
-270,"Imajev-9B (mohit67890, Qwen3.5-9B LoRA)",mohit67890,Yes,ranked,30.40065,62.421045,36.732734,88.109356,79.231521,50.455377,,,No
-273,"jiwo 4b (Qwen3.5-4B backbone with a trained decision head, one forward pass, native probabilities, self-hosted)",eljiwo / jiwidi,Yes,ranked,30.254937,60.227052,34.784392,85.669711,92.179725,78.631903,,,No
-274,Imajev-4B (RTX 5090),unknown,Yes,ranked,29.970851,61.894948,34.62714,89.162757,90.383123,77.806511,,,No
-275,Uniphore-4B-Decider,Uniphore,Yes,ranked,28.324848,57.065336,34.151612,79.97906,87.307901,79.082431,,,No
-276,"Malkuth-4B (newfull5, Kev post-train)",newfull5 (dhtocks),Yes,ranked,28.210502,61.13906,33.840704,88.437416,89.373502,77.491313,,,No
-277,Hopper,HopitAI,Yes,ranked,27.745611,61.19842,33.595309,88.801531,90.603958,76.798206,,,No
-278,SimpleJev Qwen3.6-35B-A3B,Featherless AI,Yes,ranked,27.53,68.29,56.29,80.3,76.09,35.15,22.75,28.83,No
-279,"Decisio v0.9.0 on Qwen3.6-35B-A3B (official FP8, self-hosted)",aminry (Decisio server); Qwen (base weights),Yes,ranked,27.201183,61.488023,33.967759,89.008286,90.994608,61.713562,,,No
-280,Clef-omni,Cloudflare,Yes,ranked,26.947918,58.315927,34.47716,82.154693,86.577705,56.025774,,,No
-281,"JEB-35B-A3B (szybkie.ai, Qwen3.6-35B-A3B LoRA)",szybkie-ai,Yes,ranked,26.844905,61.606219,33.228562,89.983876,92.860511,72.296933,,,No
-282,jqv (Qwen3-32B zero-shot),hjmurmur (Octalab),Yes,ranked,25.811814,61.86477,33.858156,89.871383,82.474532,54.723991,,,No
-283,"CoCo-Decision-4B (corners-ai, LoRA on Qwen3.5-4B, option-label logits of one pass, served by oh-my-jev)",iamupd / corners-ai,Yes,ranked,25.680721,56.920054,32.656828,81.18328,91.236428,79.713329,,,No
-284,"Decision 4B v1.2 (FlyMyJev, Qwen3.5-4B + LoRA)",unknown,Yes,ranked,25.567225,60.413997,32.40311,88.424885,93.875319,77.615523,,,No
-285,Manchego v2.1,oraculumai,Yes,ranked,25.53791,58.275419,32.543039,84.0078,90.575335,78.871894,,,No
-286,Quyet-1.2-Small,Chinh Nguyen (chinhnc on Hugging Face),Yes,ranked,24.618215,56.596278,31.794078,81.398477,93.386399,88.867318,23.545048,37.587042,No
-287,Standard One 3B SH v4 (Standard Thinking),Standard Thinking,Yes,ranked,24.395575,56.040099,34.35735,77.722847,93.10096,48.642189,15.258452,31.491026,No
-288,Sors-2B (SakuraYuyuko),SakuraYuyuko (Hugging Face); madousho-ai (server code),Yes,ranked,23.582672,53.950091,31.350347,76.549836,93.099192,91.072367,21.357777,40.179762,No
-289,Jev-Style-2B,chaoliangUNSW,Yes,ranked,23.581384,58.842004,31.03296,86.651048,94.448171,90.987332,,,No
-290,Raw Qwen3 4B Instruct 2507 direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,22.563882,34.566465,33.951177,35.181752,90.727319,77.90261,,,No
-291,Standard One 3B SH (Standard Thinking),Standard Thinking,Yes,ranked,21.589,55.570713,32.78619,78.355235,86.386054,48.642189,12.82512,27.433376,No
-292,GPT-5.6 Luna (low reasoning effort),OpenAI,No,ranked,21.36,93.64,92.97,94.31,73.21,30.16,20.98,21.75,No
-293,"Jebadiah 9B v2 (Frontier Infra, Qwen3.5-9B LoRA)",frontier-infra,Yes,ranked,21.316898,56.949322,30.587179,83.311465,91.458679,68.531748,,,No
-294,reflex 4B (kshetrajna12),kshetrajna12,Yes,ranked,21.277264,58.85612,30.809733,86.902508,68.758781,77.684642,,,No
-295,"typecastlm (Mikhail Gribov, Qwen3.5-4B computed head)",Mikhail Gribov,Yes,ranked,20.545753,56.544259,29.789007,83.299511,92.660596,78.500938,,,No
-296,Amos 1 large (Scira),Scira,Yes,ranked,20.250534,77.988802,68.170206,87.807398,83.270583,30.049688,19.82321,20.435488,No
-297,"iota-decide-4b (Macrocosmos, Clef joint-head 4B, self-hosted)","Macrocosmos (paid evaluation, PUBLIC visibility)",Yes,ranked,19.730393,57.12434,29.414053,84.834626,87.149494,77.512271,,,No
-298,"Decision 4B v1.1 (FlyMyJev, Qwen3.5-4B + LoRA)",unknown,Yes,ranked,19.516239,57.186755,29.134168,85.239342,93.918703,77.615523,,,No
-299,Standard One 8B SH (Standard Thinking),Standard Thinking,Yes,ranked,18.743073,59.981612,34.464905,85.498319,84.174881,43.211247,12.630726,23.783321,No
-300,kev 8B (research preview),Jared Palmer,Yes,ranked,18.48094,50.009176,29.262179,70.756173,88.458501,68.865682,,,No
-301,"Compass 0.2.0 (adimyth, Qwen3.5-4B LoRA)",adimyth,Yes,ranked,18.456104,56.09156,28.917434,83.265687,83.050838,72.140792,,,No
-302,"Granite Switch 4.1 8B (revision 4.1.1, decision adapter)",IBM Granite (ibm-granite on Hugging Face),Yes,ranked,18.451735,54.775951,29.263264,80.288639,92.689352,59.385542,17.847081,30.721588,No
-303,"pjev-2b (Kailune AI, frozen MiniCPM5-2B + merged LoRA r64, letter-logit readout, T=1 stub)",Kailune AI / @chi2liu (GitHub issue fstandhartinger/jevbench#145),Yes,ranked,18.074373,56.45475,28.754486,84.155014,92.671632,63.524611,11.391973,26.728014,No
-304,Instinct Dual 4B,ZooWork / pierre-srp,No,ranked,17.97,57.21,28.34,86.08,88.56,75.03,10.92,37.03,No
-305,"ArseneLupin v1.1 (IBOU-SEARCH, Qwen3.5-4B LoRA)",IBOU-SEARCH,Yes,ranked,17.273454,55.091324,27.956375,82.226274,89.522853,75.232796,,,No
-306,Gemini 3.1 Flash-Lite,Google,No,ranked,16.93,59.75,58.57,60.93,78.98,29.17,15.19,17.76,No
-307,Standard One 8B (Standard Thinking),Standard Thinking (myeongho12),Yes,ranked,16.909498,58.409673,32.804266,84.015081,92.469984,43.28325,11.013693,24.234026,No
-307,hs-decide-1-flash,hindsight-ai (Hugging Face),Yes,ranked,16.551747,52.566181,27.250222,77.882139,96.493981,84.16159,,,No
-307,"Arbiter-4B (Goddragon, NeoHorse 4B pointer model, author server, self-hosted)",Goddragon (Hugging Face),Yes,ranked,16.509995,52.293224,27.39125,77.195198,92.055949,80.74093,,,No
-310,system-one-open (Gemma 4 E2B LoRA on an L4),mithalouni,Yes,ranked,16.39,51.94,27.94,75.94,79.18,68.33,7.72,36.08,No
-311,"Decider-4B (roudone, NeoHorse 4B pointer model, author server, self-hosted)",roudone (Hugging Face),Yes,ranked,16.335729,56.822253,27.068222,86.576285,91.881674,80.74093,,,No
-312,"SemIf, formerly OpenJev (Qwen3.5-4B, TheoLeeCJ)",Theodore Lee (TheoLeeCJ),Yes,ranked,16.141782,55.350369,27.101137,83.599602,90.437073,77.615523,,,No
-313,RYOTIDE-Qwen9,Csaba Garay,Yes,ranked,16.104888,52.489947,27.627555,77.352338,86.353718,66.106156,,,No
-314,"ClassOne Gemma 4 E4B (Gemma-4-E4B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,16.047289,38.351444,28.182425,48.520464,91.650695,82.055376,,,No
-315,JEV Qwen3.5-9B Base NVFP4,WilfLin,Yes,ranked,15.970465,57.142007,29.251132,85.032882,93.411312,47.592235,10.551005,22.568545,No
-316,DecisionNode Edge 0.9.2,Bynn Intelligence (Hugging Face),Yes,ranked,15.863514,52.142924,26.810082,77.475766,92.889283,86.773106,,,No
-317,openjev-sglang (Qwen3.6-35B-A3B on SGLang),ekzhang,Yes,ranked,15.38,58.67,38.77,78.57,77.66,35.63,8.74,26.17,No
-317,LP-Decision-31B,Listening Post,Yes,ranked,15.375892,91.030042,82.941798,99.118286,76.062067,26.493252,,,No
-317,"ClassOne Qwen 3.5 4B (Qwen3.5-4B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,14.833894,38.092177,27.338168,48.846187,91.039959,79.508855,,,No
-320,"system-one (Qwen3-8B, Sean Goedecke)",Sean Goedecke,Yes,ranked,14.739752,29.718121,29.271509,30.164733,90.519616,68.276168,,,No
-321,"Jez-large-1.0.0 (pragmaticfrontier, Gemma-4-E4B label-logit decision model, author server, self-hosted)",pragmaticfrontier (Hugging Face),Yes,ranked,14.186361,54.392802,25.626747,83.158857,90.75288,83.312061,,,No
-322,Chon-1.0-12B,Ninh (ninhnv / xoai),Yes,ranked,14.152025,42.993963,27.33769,58.650235,64.659192,64.941953,,,No
-323,"RYOTIDE-Qwen (csabag, Qwen3.5-4B stock weights)",csabag,Yes,ranked,13.458141,56.302543,25.18525,87.419836,89.041728,76.721116,,,No
-324,"Noma (Blackdrome AI Labs, Qwen3.5-4B-Base derivative)",BlackdromeAILabs,Yes,ranked,13.266138,54.344262,25.051442,83.637082,93.07973,76.495471,,,No
-325,Amber 4B (MLukauskas),MLukauskas (Hugging Face),Yes,ranked,13.130068,53.75774,24.765045,82.750434,93.440906,86.428421,13.323654,24.76596,No
-326,Raw Qwen3 8B direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,12.101558,30.135339,26.549129,33.721548,88.24584,68.778123,,,No
-327,local-jev Qwen3.5-4B,Amith Chandrappa (amithgc),Yes,ranked,12.014648,54.994113,24.145363,85.842864,85.643786,77.536868,,,No
-328,baselabs joey-1 (2B),baselabs,Yes,ranked,11.596989,55.415982,23.488157,87.343806,92.054367,89.058198,10.45446,20.305441,No
-329,"OpenSourceJev (Qwen3.5-4B Q4_K_M, native llama.cpp)",sabeel111,Yes,ranked,10.555669,48.571422,23.217995,73.924849,75.845072,83.825654,,,No
-330,"Decision 2B (FlyMy.AI, v59)",FlyMy.AI (@denti),Yes,ranked,10.289709,54.822903,22.875473,86.770333,90.394676,66.372758,6.070785,14.30173,No
-331,"open-alternative-jev (Qwen3.5-4B, IkerMoel)",IkerMoel,Yes,ranked,9.429815,49.144972,22.346102,75.943842,90.864327,63.278598,6.319511,15.808691,No
-332,Krino-2B,guru0381,Yes,ranked,9.191435,42.413154,21.998892,62.827415,90.968164,84.192385,,,No
-333,Liquid AI d1-3B,Liquid AI,Yes,ranked,8.853035,49.506656,22.139195,76.874118,94.090015,50.561086,5.217355,12.201151,No
-334,Open-Jev 2B (Zefan Cai),Zefan Cai (@Zefan_Cai),Yes,ranked,8.766158,47.711371,21.804441,73.618302,77.13083,69.611647,,,No
-335,classify-1 (ScaleDown),ScaleDown,No,ranked,8.476552,52.307933,21.787775,82.828091,83.728433,50.787324,4.672849,11.76505,No
-336,"Imajev-2B (mohit67890, Qwen3.5-2B LoRA)",mohit67890,Yes,ranked,8.336535,53.968527,21.160522,86.776532,81.242991,67.349304,,,No
-337,decider-2b (Mapika),Mapika,Yes,ranked,8.006808,44.589479,20.654576,68.524382,94.479029,85.788042,,,No
-338,D1A on Gemma 4 E4B (JohnP1 d1a-e4b),JohnP1 (Hugging Face),Yes,ranked,7.419404,51.106577,19.912072,82.301083,92.428224,81.215018,,,No
-339,"Nemotron Diffusion 8B (pst2154, optimized vLLM)",pst2154,Yes,ranked,7.294935,47.462945,20.388483,74.537407,93.550939,55.491709,4.166409,10.200691,No
-340,Nev-2B (EryriLabs),EryriLabs,Yes,ranked,7.136511,49.91717,20.231948,79.602392,54.828521,86.625424,,,No
-341,DeepSeek V4.1 Flash (thinking default),DeepSeek,Yes,ranked,6.9,89.62,84.48,94.76,65.99,19.56,6.79,7.03,No
-342,kev 4B (research preview),Jared Palmer,Yes,ranked,6.783652,43.981784,19.510708,68.452859,90.221946,77.891034,,,No
-342,Herb-150M v1.1.3,ericlewis (Hugging Face),Yes,ranked,6.521531,41.781527,19.132445,64.430608,96.941749,85.44119,,,No
-342,cribl-decision-2-mini (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,6.325019,50.853887,18.61657,83.091204,93.102235,89.446524,5.74676,12.315838,No
-345,DecisionNode Edge Mini 0.9.2,Bynn Intelligence (Hugging Face),Yes,ranked,5.3531,47.611939,17.556107,77.667772,92.904615,86.773106,,,No
-346,"Malkuth-2B (newfull5, Kev post-train)",newfull5 (dhtocks),Yes,ranked,4.126838,47.633125,15.917395,79.348855,91.9653,83.822595,,,No
-347,Qwen3-Reranker-4B,Qwen,Yes,ranked,4.117472,44.745725,16.337944,73.153507,81.059128,60.564192,,,No
-348,"jiwo 0.8b (Qwen3.5-0.8B backbone with a trained decision head, one forward pass, native probabilities, self-hosted)",eljiwo / jiwidi,Yes,ranked,4.108504,47.207103,15.872105,78.542101,94.318647,84.960354,,,No
-349,ZeroEntropy zerank-2,ZeroEntropy,Yes,ranked,3.71123,49.398509,15.596612,83.200407,81.795109,60.564192,,,No
-350,Vega 4B,Nandakishor M,Yes,ranked,3.608782,36.578675,15.696265,57.461084,83.939927,61.702749,,,No
-351,"EXAONE-4.0-1.2B-JEV v0.3 (unofficial fine-tune of LGAI-EXAONE/EXAONE-4.0-1.2B, native option-label softmax, two reads averaged, self-hosted)",Dongmin Kim / @carrtesy - unofficial personal project,Yes,ranked,3.265807,47.679952,14.831288,80.528615,93.817138,57.91948,1.695485,5.268678,No
-352,SimpleJev Qwen3.8-27B,Featherless AI,Yes,ranked,3.22,71.6,52.88,90.33,76.44,14.9,2.1,3.31,No
-353,Raw Phi-4 mini direct logits,Microsoft / neutral reproduction,Yes,ranked,2.478528,35.337852,13.660238,57.015466,91.525208,53.220512,0.968481,4.125777,No
-354,decision-machine-1 (milliseconds.ai),milliseconds.ai (Baptiste Laget),No,ranked,2.35,46.13,13.11,79.15,92.87,58.33,0.89,8.58,No
-355,"SimpleJev (Qwen3.5-0.8B, CPU)",sabeel111 / Featherless AI,Yes,ranked,1.991018,31.07287,12.677525,49.468216,58.645019,76.868498,,,No
-355,H2O-Lightning-27B v2.0,H2O.ai,Yes,ranked,1.482566,82.856939,74.867342,90.846536,67.212676,10.986481,,,Yes
-355,Jeetu Decider 2B,Jeetu456 (Hugging Face),Yes,ranked,1.236085,41.663434,10.191329,73.135538,90.899241,85.877961,,,No
-358,"JevAct (einptein, jev1-2b-v2)",einptein,No,ranked,1.11,28.77,10.1,47.44,76.36,68.56,0.3,5.7,No
-359,D1A on Gemma 4 E2B (JohnP1 d1a-e2b),JohnP1 (Hugging Face),Yes,ranked,0.849391,45.493951,8.855548,82.132354,93.269679,84.028609,,,No
-360,smalljev semantic-v9,Aditya (isHeSatoshi),Yes,ranked,0.77189,42.95073,8.670534,77.230926,90.119727,60.774692,0.246564,1.643208,No
-361,Gutsy 0.8B v0.3,Omar / @kouhxp,Yes,ranked,0.762689,42.248491,8.600979,75.896003,71.567895,84.910997,,,No
-362,Vega-U (Qwen3.5-4B reader),Nandakishor M,Yes,ranked,0.737692,42.63531,8.456733,76.813886,88.819959,79.443489,,,No
-363,PurpleMIST-Mini-1.0 (Olaverse),Olaverse,Yes,ranked,0.723945,43.031846,8.37758,77.686113,88.54014,86.346441,,,No
-364,kev 0.6B (research preview),Jared Palmer,Yes,ranked,0.545062,36.932672,7.598789,66.266556,91.487348,84.200676,,,No
-365,"jul fast (usejul/jul-decision-minicpm5-2b: MiniCPM5-2B fine-tune with a pointer head, option probabilities from one pass, self-hosted via `jul serve`)",Julien Lestel / @jlestel (JuL),Yes,ranked,0.517234,42.62929,7.464512,77.794068,90.559298,68.987098,0.23984,1.118489,No
-366,OpenDecision (ModernBERT-large zero-shot),Deepan Wadhwa,Yes,ranked,0.508496,37.995645,7.425225,68.566064,86.36099,79.107049,0.209154,1.114059,No
-367,"ClassOne Gemma 4 E2B (Gemma-4-E2B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,0.500014,15.208879,7.802105,22.615653,93.079212,85.790781,,,No
-368,Qwen3.5-0.8B Decision Model (Mourad Ghafiri),Mourad Ghafiri,Yes,ranked,0.474998,42.626924,7.297271,77.956577,55.907474,86.074806,,,No
-369,Fastino GLiNER-2.5-Decide (hosted API),Fastino,No,ranked,0.343399,34.572116,7.011351,62.132881,84.984478,45.815586,0.107786,1.039662,No
-370,Deem 0.8B v1,LibertAI,Yes,ranked,0.324746,18.079517,6.531204,29.62783,84.832827,86.84459,,,No
-371,"Decision Fast (FlyMy.AI, v53a)",FlyMy.AI (@denti),Yes,ranked,0.299562,40.594032,6.110691,75.077372,91.472239,86.643261,,,No
-372,"Quyet-1.0-Small-EN (Chinh Nguyen, ModernBERT-base encoder with fixed heads)",Chinh Nguyen (ncchinh),Yes,ranked,0.29239,39.538077,6.054813,73.021341,94.889507,89.112965,0.055076,0.857065,No
-373,"ClassOne Qwen 3.5 2B (Qwen3.5-2B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,0.240369,19.218889,5.814528,32.62325,92.941821,85.837306,,,No
-374,Laya typed-decisions,Convai Innovations,Yes,ranked,0.216366,44.220618,5.471271,82.969965,69.340795,82.529428,0.038429,0.588797,No
-375,Vega-U (Qwen3.5-0.8B reader),Nandakishor M,Yes,ranked,0.20081,36.13823,5.342899,66.933561,73.056486,85.77194,,,No
-376,"WaterSheep (Samrat Dutta, ModernBERT-base encoder with calibrated heads, served by the author's own `watersheep --serve`)",Samrat Dutta,Yes,ranked,0.194797,35.543102,5.30524,65.780965,77.392702,68.671365,0.067788,0.594733,No
-377,openJev Verdict 1.4,Hemant (heman10x),Yes,ranked,0.172165,40.367404,5.035901,75.698907,80.935593,86.623135,0.037382,0.46703,No
-378,Raw Qwen3 0.6B direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,0.167919,8.247747,5.554865,10.940629,93.428093,84.137474,,,No
-379,"lev-350m (Franck Verrot, LFM2.5-350M)",Franck Verrot (franckverrot),Yes,ranked,0.153756,43.345904,4.827562,81.864245,93.762577,80.037978,0.036595,0.391152,No
-380,Raw Qwen3 1.7B direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,0.137925,8.320307,5.124287,11.516327,93.095393,84.137474,,,No
-381,kev 0.5B,Jared Palmer,Yes,ranked,0.1319,32.90231,4.598434,61.206185,92.390611,84.195729,,,No
-382,"Jez-small-1.0.0 (pragmaticfrontier, Qwen3.5-0.8B label-logit decision model, author server, self-hosted)",pragmaticfrontier (Hugging Face),Yes,ranked,0.131045,43.232306,4.560235,81.904376,92.508291,86.20982,,,No
-383,"openJev Verdict (heman10x, ModernBERT-base 151M)",Hemant (heman10x),Yes,ranked,0.096456,26.632203,4.14964,49.114766,78.451857,86.623135,0.016676,0.274537,No
-384,"Quyet-1.0-Small (Chinh Nguyen, SEA-LION-ModernBERT-300M encoder with fixed heads)",Chinh Nguyen (ncchinh),Yes,ranked,0.089637,32.492364,4.019046,60.965681,94.902808,79.562612,0.02096,0.303209,No
-385,Reflex Instinct 0.6B (Atlas AI),Atlas AI / @leemadov,Yes,ranked,0.085134,38.556357,3.960062,73.152653,58.971714,86.3601,,,No
-386,"watt-flash-0.1 (Zaitgeist Labs, 140M mmBERT-small encoder with an option-marker scorer, one forward pass per request, self-hosted)",Zaitgeist Labs / Christian Oezbek (GitHub @coezbek / @zaitgeist-charly),Yes,ranked,0.074529,41.569073,3.759263,79.378882,73.828609,89.002532,0.004015,0.378286,No
-387,"Quyet-1.0-Tiny (Chinh Nguyen, mmBERT-small encoder (16 layers kept) with fixed heads)",Chinh Nguyen (ncchinh),Yes,ranked,0.070647,31.080529,3.696477,58.46458,95.077962,88.435906,0.019766,0.2734,No
-388,Phocinae-Largha-150M-v1,Phocinae / NovelNexus AI,Yes,ranked,0.065526,30.240174,3.609767,56.870581,76.507019,95.306677,0.007598,0.224929,No
-389,Liquid AI d1-omni-600M,Liquid AI,Yes,ranked,0.049056,32.791105,3.261585,62.320625,93.992441,73.103916,0.007929,0.338965,No
-390,Vega 0.8B,Nandakishor M,Yes,ranked,0.040388,32.994691,3.053296,62.936086,89.163381,68.0312,,,No
-391,open-jev-deberta-v3-large (local CPU),Kotoba Labs,Yes,ranked,0.032353,35.397661,2.829341,67.96598,67.31986,77.592235,0.001609,0.164495,No
-392,modernbert-jev v2,ksonny4 / @kubelpe,Yes,ranked,0.025389,34.646633,2.610747,66.682519,57.799247,70.369927,0.000897,0.129844,No
-393,Julia-1 (Supersonic Labs),Supersonic Labs / @supersonicai (Hugging Face SupersonicLabs),Yes,ranked,0.0194,9.854655,2.441273,17.268036,77.746639,89.748593,0.000703,0.139491,No
-394,"verdict-small (Manavarya09, multilingual-e5-small 118M)",Manavarya09 (Manav),Yes,ranked,0.01899,37.630857,2.34171,72.920004,88.747448,100.0,0.000348,0.128526,No
-395,"Tacet Sonata (CodePawl, 144M packed encoder on mmBERT-small, option-marker softmax in one pass, in-process via the author's tacet package)",CodePawl / @anxuanng,Yes,ranked,0.015686,24.235271,2.209691,46.260851,79.169759,89.014674,0.001014,0.1115,No
-396,"Laya (Convai Innovations, ModernBERT-large 421M)",Convai Innovations,Yes,ranked,0.008559,32.50715,1.791034,63.223266,72.744383,84.894028,0.000202,0.067104,No
-397,Mixedbread mxbai-rerank-base-v2,Mixedbread,Yes,ranked,0.002274,43.874216,1.140707,86.607725,92.056009,60.335893,4e-06,0.032179,No
-398,Laya multilingual,Convai Innovations,Yes,ranked,3.8e-05,16.971883,0.287918,33.655847,76.951395,82.155165,0.0,0.016095,No
-399,Certo v1 (AltSlate Labs),AltSlate Labs,Yes,ranked,1.3e-05,43.174372,0.202787,86.145957,92.447973,96.91308,0.0,0.004428,No
-400,"CLM-8B (Contrastive-LM, clm-latest)","Contrastive-LM (Kwok, Kang, Suresh, Saad-Falcon, Pavone, Ré, Mirhoseini)",Yes,ranked,4e-06,20.081855,0.130756,40.032954,91.721963,73.744629,,,No
-401,BAAI bge-reranker-v2-m3,BAAI,Yes,ranked,0.0,44.082796,0.065122,88.100469,93.567874,59.325605,0.0,0.008573,No
-402,Alibaba GTE Reranker ModernBERT-base,Alibaba-NLP,Yes,ranked,0.0,41.727812,0.0,83.455623,93.505371,69.269654,0.0,0.003663,No
-402,Mirror,Bluusun,Yes,ranked,0.0,25.806386,0.0,51.612772,74.039357,89.273008,0.0,0.0,No
-402,Open Jev JSON Canvas (JoshuaSP),JoshuaSP,Yes,ranked,0.0,30.596109,61.192218,0.0,85.234078,70.675034,,,No
-402,Qwen3.8 27B (Chutes TEE),Qwen / Chutes,Yes,ranked,0.0,48.59,33.36,63.81,54.99,0.0,0.0,0.0,No
+7,"decide-1.1 (decide.sh, API)","decide.sh (paid priority evaluation, public)",No,ranked,79.883395,81.63451,72.848463,90.420556,90.545293,70.213722,79.238188,81.888208,No
+8,H2O-Lightning-4B v1.4.1,H2O.ai,Yes,ranked,79.509769,74.671867,61.544377,87.799356,93.861735,83.220488,,,No
+8,Jev 1.16.0 (TypeSafe AI),TypeSafe AI,No,ranked,79.414102,89.366756,79.268832,99.46468,98.863921,56.867115,,,No
+8,H2O-Lightning-31B v1.3.4 (@c35ed950),"H2O.ai (paid evaluation, PUBLIC visibility)",Yes,ranked,79.253413,87.855777,84.985988,90.725567,90.341168,60.193952,79.21067,80.731613,Yes
+8,Starlord-4B-v2.2-preview,xsdfasfgsa (Hugging Face),Yes,ranked,79.167267,76.593325,67.00876,86.177889,93.690305,75.046099,76.78492,80.524406,No
+8,Torchcast Decision 31B v1.0,Torchcast AI,Yes,ranked,78.906967,89.451685,85.474251,93.429118,87.261355,59.417527,,,No
+8,H2O-Lightning-27B v2.0 (JevBench mode),H2O.ai,Yes,ranked,78.869093,91.336832,85.192661,97.481004,90.760035,56.489589,,,Yes
+8,Strands Decider v2 31B,StrandsAgents (Hugging Face),Yes,ranked,78.564048,90.430936,85.290266,95.571606,86.812361,58.116726,77.292161,79.034459,No
+8,SenseNova Decision 4B,SenseNova,Yes,ranked,78.534542,73.818746,67.24047,80.397021,95.198393,76.229068,,,No
+8,Super Decider,Singularity Compute,No,ranked,78.482191,84.867484,78.886685,90.848284,85.306387,64.264246,76.939896,79.391699,No
+17,SubQ Snap 1.2,Subquadratic,No,ranked,78.405858,83.841254,75.470929,92.211579,87.046841,64.792989,77.731718,80.311234,No
+18,WeMM-JEV (Rover00),Rover00 (Hugging Face),Yes,ranked,78.348504,86.2907,78.32318,94.258221,88.099764,61.250463,77.78786,79.935544,No
+18,Starlord-4B-v2.0-preview,xsdfasfgsa (Hugging Face),Yes,ranked,78.222497,74.66131,66.126918,83.195703,93.731652,75.046099,75.893014,79.819012,No
+18,Myles-G 12B (Launchables),Launchables,No,ranked,78.196883,70.65141,57.254091,84.048729,85.292647,99.356831,74.671744,80.110488,No
+18,Decisio mini 4B v1 (commit),Tachara AI Lab,Yes,ranked,78.143933,74.084359,60.054473,88.114245,95.020921,78.969325,,,No
+18,Strands Decider v2 12B,StrandsAgents (Hugging Face),Yes,ranked,78.034594,78.413549,66.305208,90.52189,90.771085,70.852792,75.904943,79.084212,No
+18,IF-YFXJ-27B-v4,peng12345,Yes,ranked,78.019139,88.537553,77.075107,100.0,88.887538,58.668429,,,No
+18,"H2O-Lightning-4B v1.1 (H2O.ai, Qwen3.5-4B fine-tune, stock vLLM + open shim)",H2O.ai,Yes,ranked,77.93773,74.996196,60.038399,89.953994,92.372075,78.588915,,,Yes
+25,Arcbright Elf 1 12B (r2),Arcbright (arcbright on Hugging Face),Yes,ranked,77.859166,77.489252,63.910413,91.068091,92.528572,71.737854,,,No
+25,Starlord-4B-v2.3-preview,xsdfasfgsa (Hugging Face),Yes,ranked,77.839875,72.24187,65.420405,79.063335,95.196992,77.225017,,,No
+25,SubQ Snap 1.3,Subquadratic,No,ranked,77.809272,85.051052,75.50695,94.595155,93.794768,59.063258,,,No
+25,Starlord-27B-v2.5,xsdfasfgsa,Yes,ranked,77.759081,91.157288,83.332695,98.981881,87.57851,55.804631,,,No
+25,"SD-JEV-4B-v12.1.0 (Kego, author-hosted API)",Kego,Yes,ranked,77.692641,75.158337,63.336793,86.979882,81.705578,83.609674,76.334729,80.43118,No
+30,kettei-fat (Sqwish),Sqwish,No,ranked,77.691229,86.309986,79.839188,92.780784,92.907996,57.407734,76.065724,78.395961,No
+30,AutoTrust Decider Pro Vision 27B v1.1,autotrust,Yes,ranked,77.674364,83.535351,75.071524,91.999179,88.810771,62.31751,,,No
+30,Qoder Decision 1 (formerly Starlord-27B-v2.4),xsdfasfgsa,Yes,ranked,77.631007,91.326808,84.162099,98.491517,87.047662,55.546753,,,No
+30,T-Decision-1-9B,T-Tech,Yes,ranked,77.599316,77.480204,63.012869,91.94754,94.785912,70.16946,,,No
+30,UbiAgent Meteor v1.0 27B,chiranko,Yes,ranked,77.580796,90.038867,83.060108,97.017627,87.809275,56.104277,,,No
+30,Strands Decider v2 E4B,StrandsAgents (Hugging Face),Yes,ranked,77.552409,72.458505,56.329687,88.587324,92.632195,85.16643,74.04736,79.311396,No
+30,Wald 26B-A4B (Gemma 4 26B-A4B),org2ai (Hugging Face),Yes,ranked,77.547032,76.782161,65.508546,88.055777,92.018725,70.959104,,,No
+37,Starlord-27B-v2.0-preview,xsdfasfgsa,Yes,ranked,77.414262,84.480177,75.431515,93.528839,88.137802,61.067777,76.67675,79.154391,No
+38,Jeff-1.1-Qwen-4B (jgeuter),jgeuter (Hugging Face),Yes,ranked,77.404576,77.265547,65.284729,89.246364,78.37104,80.682511,,,No
+39,Karpo-Decision-31B,MachinePulse AI,Yes,ranked,77.399192,87.159504,80.175945,94.143062,88.290891,57.940017,76.971834,78.890521,No
+40,z3-mini-soup-preview (Zils AI),"Zils AI (zils-ai, Hugging Face)",Yes,ranked,77.340167,72.088323,57.493652,86.682994,93.338406,82.806468,75.616552,80.608032,No
+40,Saif 4B r3,GyrTech,Yes,ranked,77.169493,70.209823,60.780654,79.638992,95.548388,80.914091,,,No
+40,MOBIUS-1 Flash,vLLM Semantic Router Team (vllm-sr),Yes,ranked,77.169478,79.141966,71.105997,87.177935,92.287194,64.66665,,,No
+40,T-Decision-1-27B,T-Tech,Yes,ranked,77.159876,85.063737,75.893499,94.233975,89.651799,59.17893,,,No
+40,Blink v0.5 26B-A4B (NVFP4),PixilabAI,Yes,ranked,77.158993,76.612659,59.551393,93.673925,96.010183,71.644021,,,No
+40,Decisio 12B tuned commit-think (variant of the Decisio family),tachara-ai (Hugging Face),Yes,ranked,77.065288,76.283328,65.736567,86.830089,90.605151,70.730541,,,No
+40,Metror-R1,Wxy1304,Yes,ranked,76.99985,80.682515,64.240838,97.124191,92.656648,65.388962,,,No
+40,Torchcast Decision 4B (v1.2),Torchcast AI,Yes,ranked,76.967905,72.606672,60.262524,84.950819,90.894311,79.350298,,,No
+48,"iota-decide-4b-v0.4 (Macrocosmos, letter-readout 4B, self-hosted)","Macrocosmos (paid priority evaluation, public)",Yes,ranked,76.96254,71.613933,57.322899,85.904966,92.237934,83.015079,75.482568,80.337004,No
+48,PKU-KCL-Meteor-v1.5-4B,chiranko,Yes,ranked,76.952118,74.001366,56.969499,91.033234,94.903055,77.489013,,,No
+48,Decisio 12B v3 (commit),Tachara AI Lab,Yes,ranked,76.901147,76.905817,67.080777,86.730857,91.551936,68.237284,,,No
+48,VLX-Decide-1.1-27B-Preview (JevBench mode),OmAI Lab,Yes,ranked,76.888499,88.122281,83.261695,92.982868,84.737226,57.282947,,,No
+48,Blink v0.5 26B-A4B (BF16),PixilabAI,Yes,ranked,76.863149,76.693645,59.21954,94.16775,94.544957,71.644021,,,No
+48,PKU-KCL-Meteor-v1.5-9B,chiranko,Yes,ranked,76.851208,78.857527,63.190359,94.524694,93.442592,66.923537,,,No
+48,VisionJEV 1.0.0,taoszhang (Hugging Face),Yes,ranked,76.829559,84.179638,75.896736,92.46254,84.805632,61.422655,,,No
+48,Starlord-27B-v2.7,xsdfasfgsa,Yes,ranked,76.693775,86.262445,79.936473,92.588417,88.741612,56.894537,,,No
+48,Quyet-1.2-Large,Chinh Nguyen (chinhnc on Hugging Face),Yes,ranked,76.645874,81.741923,74.516964,88.966882,88.263223,61.734419,75.968672,78.526835,No
+48,Sage-Decision-1.5-9B,InternLM,Yes,ranked,76.645165,78.767734,61.505481,96.029987,93.26477,67.593783,,,No
+48,LP-Cyber 4B,Listening Post,Yes,ranked,76.523806,71.656463,58.970766,84.342159,94.766624,77.489013,,,No
+48,"Fastino GLiDE (hosted API, 22 Oct 2026)",Fastino,No,ranked,76.441111,84.455981,76.068429,92.843532,87.004139,59.111126,74.900336,77.088749,No
+48,PKU-KCL-Meteor-v1.5-27B,chiranko,Yes,ranked,76.255842,87.436139,78.083515,96.788763,87.428725,55.933007,,,No
+48,UbiAgent Meteor v1.0 9B,chiranko,Yes,ranked,76.243395,77.464972,61.980304,92.94964,93.750533,67.094807,,,No
+48,Starlord-27B-v2.2-preview,xsdfasfgsa (Hugging Face),Yes,ranked,76.163887,89.319751,85.120076,93.519427,87.85646,53.490094,74.987604,76.715563,No
+48,Artemis-Decision-35B-FP8,TurinTech,Yes,ranked,76.158393,78.802947,62.665707,94.940186,80.555974,73.433574,,,No
+48,Sage-Decision-1.5-4B,InternLM,Yes,ranked,76.130935,73.823464,53.861702,93.785227,95.075631,78.159259,,,No
+48,Nirnaya Turbo 1.0,Darkrider,Yes,ranked,76.120972,79.437622,62.643913,96.23133,91.939016,65.289953,,,No
+48,GLiDE-27B,Fastino,Yes,ranked,76.047766,87.108365,76.571573,97.645156,85.465003,56.827918,,,No
+48,FlyAI Decision 27B,FlyaiLab,Yes,ranked,76.04756,80.444387,68.229412,92.659363,89.616772,62.533672,,,No
+48,d1-ultra (Liquid AI),Liquid AI,No,ranked,76.046015,80.477043,69.700412,91.253674,88.9443,62.300794,73.893511,76.975731,No
+48,SingVL S1 27B,inclusionAI,Yes,ranked,76.027017,84.176687,71.2451,97.108273,88.181564,59.036059,,,No
+48,StartLux-Decision v1.1 4B Instant,StartLux Labs,Yes,ranked,76.020593,74.897508,52.601605,97.193411,95.555,77.805546,,,No
+48,Forge 3.31B v1.0,devabuilds,Yes,ranked,76.015865,70.895495,59.932227,81.858764,95.795411,75.301183,,,No
+48,Adjudex 9B v6,newsbang,Yes,ranked,75.976623,75.993298,59.518651,92.467944,93.738335,69.619634,,,No
+48,T-Decision-1-4B,T-Tech,Yes,ranked,75.958691,71.096264,54.19341,87.999118,95.932451,80.515152,,,No
+48,pplx-decider-v1.3,Perplexity AI,Yes,ranked,75.937557,84.417309,74.345869,94.488748,85.722866,58.90863,,,No
+48,Saif 9B r3,GyrTech,Yes,ranked,75.912556,73.360216,62.592928,84.127505,94.212349,70.348616,,,No
+48,"Fastino GLiDE 1.2 (open weights, self-hosted)",Fastino (Hugging Face),Yes,ranked,75.903419,84.922576,76.381009,93.464142,85.499033,58.102512,,,No
+48,Starlord-27B-v2.8,xsdfasfgsa,Yes,ranked,75.815305,85.596944,78.788942,92.404946,88.102595,55.880519,,,No
+48,"Bobcat Flash 1.2 (Gemma-4-26B-A4B-it + two merged rank-64 LoRA adapters, typed-decision readout at the first answer position, FP8, self-hosted)",Foxl AI / The Bobcat Authors,Yes,ranked,75.789532,73.049841,65.569396,80.530287,90.600034,71.065588,,,No
+48,LP-Cyber 9B,Listening Post,Yes,ranked,75.73928,76.975899,65.883999,88.0678,91.548626,65.11893,,,No
+48,SubQ Snap 1.1 (SubQ),SubQ,No,ranked,75.737025,81.911122,75.757105,88.065139,84.901042,60.67742,74.09062,76.664418,No
+81,"H2O-Lightning-31B v1.0.7 (H2O.ai, Gemma-4-31B-it fine-tune, vLLM + h2oai overlay, one-engine FP8 profile, self-hosted)","H2O.ai (paid evaluation, PUBLIC visibility)",Yes,ranked,75.726596,84.338804,79.298031,89.379576,89.508386,56.020617,,,No
+81,Minimodels Decision Speed,minimodels-ai,Yes,ranked,75.722976,90.122139,83.688123,96.556155,85.389953,53.170698,,,No
+81,AirDecision-4B-v1.4,YellowPlus,Yes,ranked,75.69697,70.541332,57.766981,83.315682,92.585875,78.566812,,,No
+81,"Microsoft-Decision-1 (updated weights, Oct 2026)",Microsoft,Yes,ranked,75.681656,77.435655,64.225372,90.645939,89.343762,66.40927,74.340554,78.096975,No
+81,GLiDE-9B,Fastino,Yes,ranked,75.65943,78.573939,61.067773,96.080105,92.069491,65.68619,,,No
+81,"StartLux-Decision v1.1 27B Instant (StartLux Labs, Qwen3.8-27B fine-tune)",StartLux Labs,Yes,ranked,75.628237,82.557721,73.19433,91.921112,90.323603,57.877602,,,No
+81,IF-YFXJ-32B-v2,peng12345,Yes,ranked,75.577388,87.075866,76.478541,97.67319,86.627907,55.345024,,,No
+81,Starlord-27B-v2.6,xsdfasfgsa,Yes,ranked,75.519213,84.942371,78.170718,91.714024,87.909325,55.880519,,,No
+81,FinDecide Qwen4-35B-A3B FP8,harshatheg,Yes,ranked,75.50369,75.167867,54.21715,96.118585,94.011505,74.115888,,,No
+81,LP-Cyber 1.9B,Listening Post,Yes,ranked,75.500469,70.777821,50.769953,90.785689,96.735428,83.817464,,,No
+81,Vera Large 3o,Scar AI,Yes,ranked,75.421149,86.379587,76.338967,96.420208,84.672516,56.323514,,,No
+81,LP-Decision-4B,Listening Post,Yes,ranked,75.38079,72.845221,58.905854,86.784587,94.43715,71.552055,,,No
+81,Drex Max (Nace AI),Nace AI,No,ranked,75.376211,84.229083,78.890215,89.56795,89.642517,55.336763,73.866565,76.21494,No
+94,baselabs mammoth-1 (27B),baselabs (Base Labs at Baseten; baselabs on Hugging Face),Yes,ranked,75.370363,85.233002,76.204475,94.261529,84.408958,57.166365,,,No
+94,Starlord-27B-v2.6.1-EVoD-preview,vincentjinchuan,Yes,ranked,75.273589,90.5738,84.146205,97.001394,84.756679,52.225319,,,No
+94,FlyAI Decision 4B (1223),FlyaiLab,Yes,ranked,75.270567,68.889277,52.274759,85.503794,96.120343,83.942491,,,No
+94,APUS-Reflex-2.2-Loop,gump2049,Yes,ranked,75.231174,87.166008,77.864487,96.46753,85.821218,54.620004,,,No
+94,kudhab,plantwaterer,Yes,ranked,75.216556,85.974105,72.508788,99.439423,88.074988,55.623495,,,No
+94,CueReflex-E4B v0.4,OidLabs Team (oidlabs),Yes,ranked,75.180418,68.400145,54.674302,82.125988,92.683644,83.68613,,,No
+94,Decisio 12B tuned commit (variant of the Decisio family),tachara-ai (Hugging Face),Yes,ranked,75.161313,75.696862,62.780895,88.612829,90.312199,66.967097,,,No
+94,Saif 27B r3,GyrTech,Yes,ranked,75.149767,79.898076,75.30849,84.487662,88.767555,59.358085,,,No
+94,Minimodels Fusion,minimodels-ai,Yes,ranked,75.13913,86.44753,75.272355,97.622705,85.697572,55.441502,,,No
+94,Jeff-1.1-Medium (jgeuter),jgeuter (Hugging Face),Yes,ranked,75.105959,81.888282,74.493938,89.282626,73.981492,66.151137,,,No
+94,Xiaoyi SearchJev 27B A4,jun-axi-2024,Yes,ranked,75.087181,88.50358,78.588919,98.418241,84.705503,53.819451,,,No
+94,AirDecision-4B-v1.3,YellowPlus,Yes,ranked,75.080491,68.777776,58.677232,78.878321,92.202567,78.676154,,,No
+94,MetaDecision-31B-Rain-v3.2,MeTask-Rain,Yes,ranked,75.066664,85.484709,74.375335,96.594083,85.571368,56.173781,,,No
+94,Sage-Decision-1.5-27B,InternLM,Yes,ranked,75.03133,85.221433,70.442866,100.0,87.348967,56.603253,,,No
+94,Philly Decider v2 (PhillyLabs),PhillyLabs (Hugging Face),Yes,ranked,75.014344,69.299287,56.082379,82.516195,93.195679,79.093411,,,No
+94,Jina Decision v1,Jina AI,Yes,ranked,75.009989,72.514656,69.642778,75.386533,94.004847,66.381128,,,No
+94,Cloudflare Clef-2,Cloudflare,Yes,ranked,74.960627,73.853144,63.161668,84.544619,84.704763,71.967435,,,No
+94,"Perplexity Decider v1.1 27B (Qwen3.8-27B, noncausal decision readout)",Perplexity,Yes,ranked,74.929683,82.709836,75.590954,89.828719,86.359678,57.331192,,,No
+94,CyberHound-4B v1,WellDunDun,Yes,ranked,74.910371,70.964765,52.883781,89.045749,92.749723,80.154725,,,No
+94,Minimodels Decision Fast,minimodels-ai,Yes,ranked,74.869744,88.871728,84.750343,92.993113,82.878039,53.170698,,,No
+94,Jeffan-9B-1211,tattrongvu,Yes,ranked,74.866781,77.439998,60.344315,94.535681,91.557217,65.11893,,,No
+94,Bespoke Nimble-v4-max (Bespoke Labs),Bespoke Labs,No,ranked,74.821155,79.717453,68.184919,91.249987,87.927084,60.742822,72.72058,75.716567,No
+94,DawDun 4B v1.2,mzl163,Yes,ranked,74.794008,70.324204,55.685585,84.962824,90.939015,78.394376,,,No
+94,Decisio mini 4B v1 (calibrated),Tachara AI Lab,Yes,ranked,74.71862,71.464921,51.540552,91.389291,94.997119,78.969325,,,No
+94,Chon-1.0-E4B,Ninh (ninhnv / xoai),Yes,ranked,74.717922,68.502883,55.488533,81.517234,88.710176,83.521751,,,No
+119,vLLM-SR d3-turbo,vLLM Semantic Router Team (vllm-sr),Yes,ranked,74.664207,82.591139,74.828974,90.353304,85.643775,57.255896,,,No
+119,pplx-decider-flash-v1.3,Perplexity AI,Yes,ranked,74.660517,68.478674,54.884149,82.073199,93.078853,80.464636,,,No
+119,vLLM-SR d3,vLLM Semantic Router Team (vllm-sr),Yes,ranked,74.613822,82.149649,72.923427,91.37587,87.007586,57.276076,,,No
+119,Karpo Decision 12B,MachinePulseAI,Yes,ranked,74.596098,75.062303,57.528607,92.595999,92.830962,68.177568,,,No
+119,bison-1,Base Labs,Yes,ranked,74.554947,85.549346,78.112841,92.985851,90.563297,52.484107,74.11269,76.004583,No
+124,Super Decider (thinking),Singularity Compute,No,ranked,74.540503,85.852266,80.008998,91.695533,79.830082,56.397623,73.296689,75.309761,No
+124,StandardOne-35B-SH,StandardThinking,Yes,ranked,74.51961,74.472181,57.707587,91.236775,84.955585,73.437327,,,No
+124,Decision-King v1.1 (xsdfasfgsa),xsdfasfgsa (Hugging Face),Yes,ranked,74.502175,79.877073,72.819288,86.934858,82.777283,61.073896,73.765434,76.687873,No
+124,"basal-omni-2.0-mini-preview (Remek Kinas, Gemma-4-E4B-it, typed-decision readout, self-hosted)","Remek Kinas (Remigiusz Kinas; Hugging Face Remek, GitHub rkinas)",Yes,ranked,74.484629,68.990552,55.890892,82.090213,91.04937,79.079016,70.006887,76.452108,No
+124,Stealth-Sheep-27B,yabel,Yes,ranked,74.482961,83.649306,71.745258,95.553354,87.554437,55.933007,,,No
+124,APUS-Reflex-v2.3,APUS (gump2049),Yes,ranked,74.472779,86.498377,76.482445,96.51431,87.612811,53.019484,,,No
+124,KnowLine 26B-A4B-Gen2.5,PelaAI (Hugging Face),Yes,ranked,74.448187,77.339342,65.238259,89.440425,89.461279,62.338051,,,No
+131,Torchcast Decision 4B (v1.1),Torchcast AI,Yes,ranked,74.386937,68.662605,54.208418,83.116792,93.528285,79.350298,,,No
+132,"SubQ Snap (preview, SubQ)",SubQ,No,ranked,74.378451,81.473727,72.250052,90.697401,86.358261,57.693901,72.525023,75.252116,No
+132,KnowLine 12B-Gen1,PelaAI (Hugging Face),Yes,ranked,74.356461,80.822016,64.724738,96.919295,88.529002,59.768283,,,No
+132,MetaDecision-12B-Rain,MeTask-Rain,Yes,ranked,74.34545,81.909857,64.705351,99.114363,79.944258,63.491475,,,No
+132,StartLux-Decision v1.1 9B Instant,StartLux Labs,Yes,ranked,74.343626,75.777351,56.090168,95.464534,94.085826,67.24007,,,No
+132,Nirnaya Flash 1.0,Darkrider,Yes,ranked,74.223454,73.512181,50.845799,96.178563,93.304618,76.282872,,,No
+132,AutoLab-Jev 27B,tinnel123,Yes,ranked,74.209591,82.550721,73.115377,91.986065,87.148763,55.933007,,,No
+132,KnowLine 35B-A3B-Gen1.5,PelaAI (Hugging Face),Yes,ranked,74.116372,76.650606,60.317985,92.983228,91.724581,63.558454,,,No
+139,"basal-omni-1.0-ultra (Remek Kinas, Gemma-4-31B-it + merged LoRA, typed-decision readout, self-hosted)","Remek Kinas (Remigiusz Kinas; Hugging Face Remek, GitHub rkinas)",Yes,ranked,74.05642,82.132361,74.058109,90.206612,86.631933,55.924618,,,No
+139,AutoTrust-Decider-Pro-35B,autotrust,Yes,ranked,74.027419,70.384863,54.853188,85.916538,93.054515,74.526972,,,No
+139,"Xor 26B-A4B (Juspay, Gemma-4-26B-A4B, bf16)",Juspay,Yes,ranked,74.008429,71.185395,57.477979,84.89281,90.842556,72.138032,,,No
+142,"torchcast-decision-27b (Torchcast AI, Qwen3.8-27B fine-tune)",Torchcast AI,Yes,ranked,74.00389,80.219125,70.394563,90.043687,87.626497,57.710809,,,No
+142,Valen-Decision-1.5-27B,Valen Team,Yes,ranked,73.959692,81.798959,68.814903,94.783015,83.995281,58.493443,,,No
+142,Arcbright Elf 1 31B,Arcbright (arcbright on Hugging Face),Yes,ranked,73.950464,81.788419,71.946188,91.630649,89.868924,55.09554,,,No
+142,Valen-Decision-1.5-4B,Valen Team,Yes,ranked,73.947508,70.884394,50.766688,91.0021,90.680486,80.78863,,,No
+142,"pplx-decider-v1.2 (Perplexity, Qwen3.8-27B full fine-tune, marker readout, self-hosted)",Perplexity AI (perplexity-ai on Hugging Face),Yes,ranked,73.923605,80.839962,71.717779,89.962146,85.966241,57.411505,,,No
+147,Piccolo 4B (agentscope-ai),agentscope-ai (Hugging Face),Yes,ranked,73.872316,71.218495,56.349251,86.08774,88.056474,74.467849,72.203004,77.106784,No
+148,"Quyet-1.0-Large (Chinh Nguyen, Gemma-4-31B decoder, option-letter logits)",Chinh Nguyen (ncchinh),Yes,ranked,73.77735,81.688805,73.401359,89.97625,86.354823,55.868159,,,No
+149,"Nimble-v4-max (open weights, self-hosted)",Bespoke Labs,Yes,ranked,73.75671,81.15705,70.95116,91.362941,84.785259,57.476907,,,No
+149,FlyAI Decision 4B Loop,FlyaiLab,Yes,ranked,73.74131,67.500147,52.331292,82.669003,95.184992,79.79341,,,No
+149,Sage 1.3.0 (Levanto Labs),Levanto Labs,No,ranked,73.72798,78.595543,65.592909,91.598176,91.593833,58.231204,71.403227,74.842357,No
+152,decider-12b v2 (Mapika),Mark Marosi (Mapika),Yes,ranked,73.726718,71.34907,61.943967,80.754173,90.455325,68.155402,,,No
+153,Xevn-4B,quevirus (Hugging Face),Yes,ranked,73.724842,68.639893,52.145237,85.134549,91.647629,80.508038,,,No
+153,d3-ultra,vLLM Semantic Router Team (vllm-sr),Yes,ranked,73.724453,82.77515,76.955432,88.594868,85.785159,54.593541,,,No
+153,Jeffan-27B-1211,tattrongvu,Yes,ranked,73.723815,80.724746,66.282273,95.16722,86.93796,58.277481,,,No
+153,Nexus SmallDecision 26B A4B v2.0,Nexus Syntegra,Yes,ranked,73.722697,73.16376,60.582018,85.745501,93.365798,65.028609,,,No
+153,wps-decision-1 v1.1,Kingsoft Office,Yes,ranked,73.682741,70.861411,58.08765,83.635172,93.535971,69.330494,,,No
+153,Qwen4-35B-A3B-Decision,colesmcintosh,Yes,ranked,73.645919,71.834421,55.037594,88.631248,87.687845,74.306631,,,No
+153,Jeff-1.1-Large (jgeuter),jgeuter (Hugging Face),Yes,ranked,73.589966,85.852743,81.604947,90.100539,72.19754,58.304017,,,No
+153,dddd-decision-model-v1.0,Ernnnn,Yes,ranked,73.572422,82.454383,73.454121,91.454645,85.878863,55.018915,,,No
+153,Karpo Decision 9B,MachinePulseAI,Yes,ranked,73.544006,73.386123,54.265556,92.506691,94.559775,68.606122,,,No
+153,Drex Max v1 (open weights),Nace.AI,Yes,ranked,73.495437,79.981736,74.337584,85.625887,87.425551,56.003624,,,No
+153,kettei-chub (Sqwish),Sqwish,No,ranked,73.447128,73.142905,62.182715,84.103096,94.896924,62.690472,70.523628,74.975291,No
+164,Surogate Rune 26B-A4B v3 (v1.6 pool),Surogate,Yes,ranked,73.42639,73.46808,56.055736,90.880424,86.536732,71.034419,,,No
+165,Jeff-1.0-Large,,Yes,ranked,73.357127,81.503217,71.898864,91.107571,88.474967,54.52364,,,No
+166,Lychee-27B,LycheeAI,Yes,ranked,73.340668,79.84697,74.333879,85.36006,83.816419,57.335286,,,No
+167,oenogarum (plantwaterer; commercially restricted),plantwaterer (Hugging Face),Yes,ranked,73.326838,81.52903,71.806892,91.251168,84.937387,55.891199,72.325953,75.251253,No
+167,Valen-Decision-1.5-9B,Valen Team,Yes,ranked,73.318738,72.440585,55.466976,89.414194,90.062963,70.223154,,,No
+167,"decisio v0.8.0 on gemma-4-31B-it (frozen, FP8 on load, one prefill per state, self-hosted)",Amin Roudaki (@aminry),Yes,ranked,73.219855,79.569742,70.423211,88.716273,91.133767,54.989299,,,No
+170,"decider-12b v1, stock Gemma-4-12B-it (Mapika)",Mark Marosi (Mapika),Yes,ranked,73.214074,71.044496,59.571985,82.517007,90.441874,68.155402,,,No
+170,Starlord-4B-v2.6-EVoD-preview,vincentjinchuan,Yes,ranked,73.206367,81.497276,71.622442,91.372109,78.236261,58.990451,,,No
+170,Domr Decide Loop 4B v1,RuneLab AI (runelab-ai),Yes,ranked,73.18861,67.186214,54.6288,79.743628,93.740384,76.103486,,,No
+170,vLLM-SR d3-mini,vLLM Semantic Router Team (vllm-sr),Yes,ranked,73.180171,68.76766,50.785213,86.750107,93.061986,78.765243,,,No
+170,VLX-Decide-1.0-27B,"OmAI Lab (omlab, Hugging Face)",Yes,ranked,73.15482,81.049636,73.042378,89.056894,84.782274,55.666334,,,No
+170,Sleabhac 27B,plantwaterer,Yes,ranked,73.138221,87.359757,78.799528,95.919987,83.923321,50.865888,,,No
+170,vLLM-SR d3-flash,vLLM Semantic Router Team (vllm-sr),Yes,ranked,73.128995,72.528523,56.4628,88.594247,92.960565,66.923537,,,No
+170,OpenJev 2 (FP8),OpenJev,Yes,ranked,73.092992,72.408043,59.188609,85.627477,92.315045,65.279686,,,No
+170,Sieve-31B-v2,sthanika-ai (Hugging Face),Yes,ranked,73.092479,81.065352,68.693759,93.436944,85.617908,56.225182,,,No
+179,MetaDecision-31B-Rain,MeTask-Rain,Yes,ranked,72.99472,88.277474,85.049648,91.505301,71.854563,54.959199,72.609043,74.499001,No
+179,Sieve-9B-v3,sthanika-ai,Yes,ranked,72.981851,72.201788,57.164102,87.239475,93.212996,66.120809,,,No
+179,allec-oavg (plantwaterer; commercially restricted),plantwaterer (Hugging Face),Yes,ranked,72.959751,80.797018,70.509993,91.084043,84.950322,55.891199,71.904986,74.915446,No
+182,Sieve-31B-v3,Sthanika AI,Yes,ranked,72.944054,84.933007,77.428504,92.43751,83.062166,52.454583,72.421466,74.494167,No
+182,Lumma-Fev-27B-v2,FrontiersMind,Yes,ranked,72.930829,78.921556,63.96942,93.873692,87.378803,58.4215,,,No
+182,Matilda-Decision-v1-Flash,Maincode,Yes,ranked,72.866986,73.69285,53.85415,93.531551,93.391447,66.994154,,,No
+182,Piccolo 9B (agentscope-ai),agentscope-ai (Hugging Face),Yes,ranked,72.844698,74.262207,60.880787,87.643626,87.511397,63.902374,71.328935,75.707055,No
+182,Sieve-27B-v2,sthanika-ai,Yes,ranked,72.838428,79.074082,62.136918,96.011246,85.947655,59.622685,,,No
+182,d1 (Liquid AI),Liquid AI,No,ranked,72.816364,74.421692,62.057389,86.785995,87.85292,62.840386,70.397451,74.054337,No
+188,Vera Large,scar-ai (Hugging Face),Yes,ranked,72.801368,79.551778,67.786757,91.3168,88.016356,55.930082,,,No
+189,"iota-decide-4b-v0.3 (Macrocosmos, letter-readout 4B, self-hosted)","Macrocosmos (paid evaluation, PUBLIC visibility)",Yes,ranked,72.798239,68.644547,52.53264,84.756454,87.467768,78.868675,,,No
+190,groundhog-1,Base Labs,Yes,ranked,72.788035,80.944294,68.538845,93.349742,90.54096,53.744102,72.141958,74.583508,No
+190,Starlord-4B-v2.6.1-EVoD-preview,vincentjinchuan,Yes,ranked,72.787102,79.946491,68.65531,91.237673,79.695413,59.237787,,,No
+190,WeText-Decision-v1,fushh7,Yes,ranked,72.774189,84.205619,76.298569,92.112669,85.536939,51.783926,,,No
+190,wps-decision-1 v1.0,Kingsoft Office,Yes,ranked,72.750726,71.263072,56.444334,86.08181,93.401927,66.923537,,,No
+190,Kai-Decider-31B-Gemma4,Kroonen AI,Yes,ranked,72.721608,80.51386,65.088258,95.939462,87.538931,56.199346,,,No
+190,Cue-Reflex-4B v0.2,OidLabs Team (oidlabs),Yes,ranked,72.672251,64.655356,50.940589,78.370122,89.170966,87.438934,65.167093,76.775796,No
+190,SearchJev-27B,SearchJev,Yes,ranked,72.582541,80.214733,66.30496,94.124506,87.611543,55.587683,,,No
+190,Umpire 35B-A3B,ezoushen (Hugging Face),Yes,ranked,72.52089,72.090752,55.303078,88.878425,79.617854,75.397586,,,No
+198,"swanOne (blockbrain, Qwen3.8-Flash-Next NVFP4)",blockbrain,Yes,ranked,72.469029,72.366277,56.151043,88.58151,82.653555,71.432889,,,No
+198,Boole-4B,Seth Hobson,Yes,ranked,72.443548,69.619919,49.612955,89.626883,94.991243,79.851778,,,No
+198,Piccolo 27B (agentscope-ai),agentscope-ai (Hugging Face),Yes,ranked,72.434551,83.588993,75.75044,91.427545,81.618883,53.102987,71.883466,74.043184,No
+198,GS1-4B,BIGAI,Yes,ranked,72.423468,68.458194,50.61097,86.305418,86.959897,80.737345,,,No
+198,Darwin-27B-RSI-Decision,FINAL-Bench,Yes,ranked,72.391695,77.635892,62.777482,92.494301,87.74073,58.4215,,,No
+198,"Mercury Decide (Inception; System One decisions API, served free on OpenRouter as inception/mercury-decide:free)","Inception (API, free on OpenRouter) - measurement request, 6 Oct 2026",Yes,ranked,72.249687,73.625215,65.907013,81.343417,84.819955,62.083137,69.828807,73.749632,No
+198,Decido-1 26B-A4B,Decido AI,Yes,ranked,72.233901,70.425287,54.077569,86.773004,87.006848,72.118668,,,No
+198,Kai Decider 26B (Inkling 2 Mini),Kroonen AI,Yes,ranked,72.224777,75.673961,55.22701,96.120912,82.778122,67.606285,,,No
+198,Winnow-12B Q8,Eldan Ring,Yes,ranked,72.212414,71.245862,59.533662,82.958061,86.166428,66.955976,,,No
+207,cribl-decision-1.0-27B (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,72.207024,74.130764,58.615694,89.645834,86.461604,64.040333,70.956132,75.032989,No
+207,Piccolo1.5-4B,agentscope-ai,Yes,ranked,72.205331,73.92612,53.561337,94.290903,91.096305,66.030496,,,No
+207,Bobcat 1.3 (Gemma 4 31B),sanghwa-na (Hugging Face; code foxl-ai/bobcat on GitHub),Yes,ranked,72.182676,77.859912,68.09354,87.626285,89.298627,55.191305,,,No
+207,River Decider v0,riverai-org,Yes,ranked,72.172642,79.993444,62.545323,97.441564,88.372726,56.003624,,,No
+207,JPT-35B-A3B (Qwen3.5-35B-A3B fine-tune),kirp,Yes,ranked,72.170615,70.676733,51.422084,89.931381,90.380679,72.498328,,,No
+207,GS1-27B,BIGAI,Yes,ranked,72.120212,78.206021,66.687309,89.724734,80.481729,59.181339,,,No
+207,Starlord-4B-preview,xsdfasfgsa (Hugging Face),Yes,ranked,72.073501,64.947806,58.647519,71.248092,92.119861,73.762662,70.270301,75.759061,No
+207,AnyJev-Tacitus-31B,morriszjm,Yes,ranked,72.046482,83.500102,67.774114,99.226091,88.170992,51.692346,,,No
+207,Chon-1.0-12B-Fast,Ninh (ninhnv / xoai),Yes,ranked,72.036771,70.06718,60.272024,79.862336,83.737731,69.098202,,,No
+216,baselabs elephant-1 (9B),baselabs (Base Labs at Baseten; baselabs on Hugging Face),Yes,ranked,71.999158,70.246826,55.837244,84.656409,89.733069,68.071697,,,No
+217,metask-jev-rain-31B-trained,"MeTask (Hangzhou MeTask Technology Co., Ltd.)",Yes,ranked,71.963925,78.906883,70.719055,87.094712,82.335287,56.130171,,,No
+217,Saif 2B r3,GyrTech,Yes,ranked,71.946794,67.413954,49.169015,85.658892,97.186676,87.242542,,,No
+217,"deck-31B (krishna765, frozen Gemma-4-31B-it, TorchAO FP8 dynamic)",krishna765,Yes,ranked,71.91618,77.590743,73.025126,82.15636,86.376112,55.013965,,,No
+217,Matilda-Decision-v1,Maincode,Yes,ranked,71.910436,76.875845,68.583106,85.168585,87.362999,56.003624,,,No
+217,Cerno 9B v1.2,apertixai,Yes,ranked,71.890649,75.58663,57.155895,94.017365,90.20958,60.89236,,,No
+217,"Cygnet (blockbrain, frozen Gemma-4-12B-it)",blockbrain,Yes,ranked,71.883182,70.903411,54.839281,86.96754,91.378434,66.80611,,,No
+223,Minimodels Decision 1.0 (candy-cane),minimodels-ai,Yes,ranked,71.877221,82.474913,74.225074,90.724753,72.480134,57.608053,71.484408,73.345267,No
+224,metask-jev-rain-12B-trained,"MeTask (Hangzhou MeTask Technology Co., Ltd.)",Yes,ranked,71.728117,76.891468,66.489102,87.293833,71.789993,65.18481,,,No
+224,OneJev1.6-27B,OmniJev,Yes,ranked,71.681114,77.653965,58.810739,96.497191,88.810469,58.220511,,,No
+224,DOPEST 1.0 31B,DOPEST-studio (Hugging Face),Yes,ranked,71.659796,82.033786,73.863614,90.203958,81.973589,52.643216,,,No
+224,Cerno 4B v1.3,apertixai,Yes,ranked,71.65888,74.059899,54.096744,94.023053,89.048631,64.644966,,,No
+224,"Eikos-27B (caiovicentino1, Qwen3.8-27B)",unknown,Yes,ranked,71.610709,77.189926,64.402708,89.977144,87.887735,56.059517,,,No
+229,Jev 1.13.0 (TypeSafe AI),TypeSafe AI,No,ranked,71.447117,77.12648,63.620758,90.632202,91.211864,54.733842,69.098269,72.35051,No
+229,Cue-Reflex-4B v0.3,OID Labs,Yes,ranked,71.395712,63.085517,51.052119,75.118914,89.700104,83.490136,,,No
+229,MetaDecision-12B-Rain-v2,MeTask-Rain,Yes,ranked,71.388419,87.041262,74.146756,99.935769,73.95048,52.588012,,,No
+229,ColdSnow-Qwen3.8-27B-v2,EduardoMora,Yes,ranked,71.329825,77.006648,59.708482,94.304814,90.665058,56.510057,,,No
+229,Jeffan-31b-1710,tattrongvu (Hugging Face),Yes,ranked,71.268596,81.68367,71.632301,91.735039,84.652614,51.409718,,,No
+234,"Kev 27B (Kev 1.0, Qwen3.8-27B)",Jared Palmer,Yes,ranked,71.257635,78.938961,64.160719,93.717204,82.827889,56.164478,,,No
+235,Gemini Decision 1,Google,No,ranked,71.255142,78.520096,67.400438,89.639753,90.066592,52.518415,70.672145,73.07526,No
+235,Jevora-27B v1,kadirbekovvv,Yes,ranked,71.015125,73.22044,67.258014,79.182867,84.464147,58.859626,,,No
+235,"Jev-Omni (akhilaaa3, Gemma-4-12B merged)",akhilaaa3,Yes,ranked,70.989591,71.287366,55.530226,87.044507,84.738299,66.451084,,,No
+238,Celeris-1 Decision (Celeris),Celeris,No,ranked,70.964159,73.622453,58.890193,88.354712,86.925992,60.373088,68.60425,72.507341,No
+238,Diorite G4 31B v1.0,Leucodiorite,Yes,ranked,70.941306,77.542033,58.863713,96.220354,87.048944,57.091823,,,No
+238,"GEV-26B-Decide (AutoTrust, Gemma-4-26B-A4B + LoRA + head)",AutoTrust AI Lab,Yes,ranked,70.803797,70.076131,49.817429,90.334834,89.619657,72.564515,,,No
+238,blink-27b,thegovind,Yes,ranked,70.720324,76.9253,61.416095,92.434506,87.36292,55.513995,,,No
+238,ColdSnow-Qwen3.8-27B,EduardoMora,Yes,ranked,70.60618,74.973783,61.344227,88.603339,88.3098,56.367293,,,No
+238,"decisio v0.8.0 on gemma-4-12B-it (frozen, one forward pass, self-hosted)",Amin Roudaki (@aminry),Yes,ranked,70.573847,70.741466,52.324989,89.157944,86.316097,67.725365,,,No
+244,Myles-G 31B (Launchables),Launchables,No,ranked,70.565964,78.818592,73.641868,83.995316,85.948539,51.111615,68.951613,71.556926,No
+244,Piccolo1.5-9B,agentscope-ai,Yes,ranked,70.467569,77.651013,58.153382,97.148645,88.929121,55.465021,,,No
+244,Cerno 27B v1.1,apertixai,Yes,ranked,70.417687,80.307984,69.311187,91.304781,86.969744,50.186582,,,No
+244,RSI-Jev v6.1-VL 27B,Shanghua Gao (@GaoShanghua),Yes,ranked,70.400251,73.456975,61.564156,85.349793,84.627071,58.679517,,,No
+248,"Nagi-ENORMOUS 27B (nagisanzenin, Qwen3.8-27B LoRA)",nagisanzenin,Yes,ranked,70.347796,73.765364,62.388186,85.142543,85.820013,57.357977,,,No
+248,Ainvest-Decision-31b-v3.0,Ainvest-World,Yes,ranked,70.338063,82.294945,67.312495,97.277396,83.466859,50.629202,,,No
+248,Kai Decider 27B (Qwen3.8),Kroonen AI,Yes,ranked,70.272952,76.908683,59.312227,94.505138,85.729211,56.132775,,,No
+248,"StartLux-Decision v1.1 27B AutoThink (StartLux Labs, Qwen3.8-27B fine-tune, gate 0.6)",StartLux Labs,Yes,ranked,70.205447,78.8041,66.7,90.908199,75.157473,56.568676,,,No
+248,OpenJev 1.1,OpenJev,Yes,ranked,70.165122,81.593435,66.058973,97.127897,86.940636,49.972915,,,No
+248,Jev 1.14.0 (TypeSafe AI),TypeSafe AI,No,ranked,70.154185,75.012469,59.942982,90.081957,90.986273,54.815314,67.736707,71.210432,No
+254,metask-jev-rain-31B-trained service v3,"MeTask (Hangzhou MeTask Technology Co., Ltd.)",Yes,ranked,70.150026,79.597231,72.592438,86.602023,73.271776,55.401001,,,No
+255,"decisio v0.9.0 on gemma-4-12B-it (frozen, one prefill per question, self-hosted)",Amin Roudaky / @aminry,Yes,ranked,70.141805,69.95438,52.299106,87.609654,85.27503,67.725365,,,No
+256,Bespoke Nimble 9B v3 (Qwen3.5-9B LoRA),Bespoke Labs,Yes,ranked,70.041884,66.792909,56.540118,77.0457,89.003676,65.757767,,,No
+257,"AutoTrust-Decider-Pro-27B (AutoTrust, Qwen3.8-27B)",AutoTrust AI Lab,Yes,ranked,69.883936,73.86417,56.828665,90.899676,86.468282,58.565381,,,No
+257,Logits Sigma-1 (Gemma 4 31B),Logits,Yes,ranked,69.857141,78.784086,65.836794,91.731378,85.454305,51.368759,,,No
+257,"torchcast-decision-12b (Torchcast AI, Gemma-4-12B fine-tune, option-letter logprob readout)",Torchcast AI,Yes,ranked,69.849803,71.738946,60.543201,82.934691,91.341335,56.360342,67.169412,71.412944,No
+257,KnowLine 9B-Gen2,PelaAI (Hugging Face),Yes,ranked,69.810864,72.408943,53.213619,91.604267,91.843808,59.876948,,,No
+257,"Messier One v0.4 (Qwen3.5-4B fine-tune, self-hosted)",Messier AI (@agentmessier-ai),Yes,ranked,69.753773,62.443616,52.025423,72.86181,89.427925,75.663593,,,No
+262,"shisa-de-1 (shisa-ai, Gemma-4-26B-A4B)",shisa-ai,Yes,ranked,69.657493,65.533778,49.903703,81.163853,92.69331,71.147843,,,No
+262,GS1-9B,BIGAI,Yes,ranked,69.653675,67.509183,51.057473,83.960893,85.615166,70.171869,,,No
+262,LP-Decision-2B,Listening Post,Yes,ranked,69.620157,67.818725,49.044561,86.592889,96.553973,77.011861,,,No
+262,Minimodels Decision Hard,Minimodels,Yes,ranked,69.403598,83.808558,74.390266,93.22685,67.349331,53.714925,,,No
+262,Microsoft-Decision-1 (Azure Foundry),Microsoft,Yes,ranked,69.084166,70.784158,57.169585,84.398731,81.385461,61.452076,65.998144,70.379764,No
+267,"Clef (Cloudflare, Qwen3.8-27B post-train with a joint schema head, multimodal, measured on text)",Cloudflare,Yes,ranked,69.026035,75.329345,59.081655,91.577035,82.805344,55.471921,,,No
+268,"wity-1 (Wity, reasoning always)",Wity (alphanimble),No,ranked,69.003157,77.128548,67.114136,87.14296,68.510598,58.834972,66.940203,70.089572,No
+269,"wity-1 (Wity, reasoning auto)",Wity (alphanimble),No,ranked,68.964709,76.911441,67.88617,85.936711,68.320129,58.834972,66.906986,70.197287,No
+270,Wald 4B v2.1,org2ai,Yes,ranked,68.948092,69.270932,51.951877,86.589986,92.782872,60.828936,,,No
+271,"Hopper 12B trained (gemma-4-12B-it frozen + LoRA r32 unmerged, one forward pass, self-hosted)",HopitAI (@ArchieIndian),Yes,ranked,68.782456,68.146101,51.657681,84.634521,83.639777,66.557445,,,No
+272,Blink v0.3 26B-A4B,Pixilab,Yes,ranked,68.725426,69.9454,49.215816,90.674984,91.136976,71.064575,,,No
+273,"Decision 2.0 Vega 27B (vLLM-SR, Qwen3.8-27B)",vLLM Semantic Router,Yes,ranked,68.65787,71.305342,60.409316,82.201367,83.349422,57.002075,,,No
+273,"Synaps-Decision-1.0-27B-Preview (Synaptivo, LoRA on Qwen3.8-27B merged into the base, self-hosted)",Synaptivo (GitHub PapeMati98),Yes,ranked,68.59194,72.233986,60.487214,83.980759,87.922364,54.047307,66.154755,69.987121,No
+273,"René-1 31B FP8 (salfatigroup, Gemma 4 31B full fine-tune, one-pass option readout)",Elon Salfati / salfatigroup,Yes,ranked,68.590771,75.954083,61.721396,90.186771,86.742811,51.2857,,,No
+276,"AutoJev-27B (denis-pplx, Qwen3.8-27B)",unknown,Yes,ranked,68.562856,71.619835,55.624227,87.615443,88.309974,56.735701,,,No
+276,eshbartur (Qwen3.5 4B),plantwaterer,Yes,ranked,68.480023,72.748933,48.706675,96.791192,93.629516,72.017516,,,No
+276,"OpenJev (thinking, BF16)",razorback16,Yes,ranked,68.401258,75.775873,70.214635,81.337111,72.913709,54.863487,,,No
+279,"Jebadiah 27B (Frontier Infra, Qwen3.8-27B LoRA)",Frontier Infra,Yes,ranked,68.250434,70.232815,57.459691,83.005939,85.078341,57.461432,,,No
+279,Drex v1.5 (open weights),Nace.AI,Yes,ranked,68.229274,63.712237,49.951292,77.473183,91.948989,67.986025,,,No
+279,"decider chat on Gemma-4-31B-it (Mapika, frozen base, inference technique)",Mapika,Yes,ranked,68.13342,70.445044,58.542904,82.347184,85.762683,56.107084,,,No
+282,attest-31B-v1.0,attest,Yes,ranked,67.856949,69.543213,65.238495,73.847931,96.47489,50.72941,65.646258,69.508423,No
+283,NInfer Qwen3.8-Flash-Next mixed,Igor L. / NInfer contributors,Yes,ranked,67.761316,69.676313,48.980301,90.372325,89.03327,71.766503,,,No
+284,Metask rain 4B,,Yes,ranked,67.700532,65.986401,51.082403,80.8904,78.384565,69.504791,,,No
+285,Sage 1.4 (Levanto Labs),Levanto Labs,No,ranked,67.698279,73.308032,63.700734,82.91533,68.898763,59.478682,65.47342,68.946943,No
+286,FrontiersMind Lumma-fev-27B,FrontiersMind (FrontiersMind on Hugging Face),Yes,ranked,67.574197,72.288556,55.4589,89.118211,85.463467,54.821965,,,No
+286,Lumma-Fev-4B-v2,FrontiersMind,Yes,ranked,67.207802,69.257182,48.028494,90.485871,94.876865,79.977506,,,No
+286,Respan Span-02,Respan (lihe07),Yes,ranked,67.084388,69.339058,60.897967,77.780149,85.71095,53.528574,,,No
+286,Gemini Decision 2,Google,No,ranked,67.070705,92.930463,88.258521,97.602404,94.800322,47.261022,,,No
+286,NInfer Qwen3.8-27B NVFP4,Igor L. / NInfer contributors,Yes,ranked,66.69283,67.99285,51.800127,84.185573,90.16889,56.488652,,,No
+291,"SPX-CD Flash (SurdAI, hosted /v1/systemone, Oct-4 checkpoint)","SPX AI team (SurdAI, formerly Simplex AI)",Yes,ranked,66.644349,74.315441,58.430518,90.200363,79.188452,52.107175,64.328495,67.894044,No
+292,decider-35b-a3b (Mapika),Mapika,Yes,ranked,66.506115,66.171512,48.72472,83.618304,91.16872,73.181435,,,No
+293,"Diffusion Jev (DiffusionGemma 26B-A4B on patched SGLang, 48-step diffusion readout, self-hosted)",Hangzhi Zhou (@Hangzhi),Yes,ranked,66.481716,58.087508,54.860122,61.314895,86.282178,71.227038,,,No
+293,Bev-large,AISquared,Yes,ranked,66.357055,85.743579,77.862312,93.624846,81.280685,48.401649,,,No
+293,"SPX-CD-Omni (SurdAI, google/gemma-4-12B-it + LoRA r32, one forward pass, self-hosted)",SPX AI team (SurdAI),Yes,ranked,65.955603,68.128662,48.779309,87.478016,89.066494,68.67068,,,No
+293,hdatf-Decision-4B-ko-v1,HDATF,Yes,ranked,65.074156,71.189943,47.194238,95.185648,94.652664,79.977506,,,No
+293,Drex v2.0 (open weights),Nace.AI,Yes,ranked,64.726699,71.162952,47.975049,94.350854,86.096654,72.273345,,,No
+298,Mica v0.5 4B (INT8),akivet,Yes,ranked,64.09422,67.335838,47.134562,87.537115,97.334709,79.702755,,,No
+298,Jevora-9B v1 (V1.6),kadirbekovvv,Yes,ranked,64.043749,54.033832,51.301215,56.76645,90.643831,69.850156,,,No
+298,"Decision 4B v1.6 (FlyMyJev, rank-16 LoRA on Qwen3.5-4B, in-process adapter, self-hosted)",FlyMyJev (flymy.ai),Yes,ranked,63.826353,64.934065,47.772717,82.095414,93.297457,74.742687,45.21652,71.668683,No
+298,Uzhi-Decide-9B v2.4,Uzhi-AI,Yes,ranked,63.681474,65.758105,48.058885,83.457326,93.358494,68.828582,,,No
+298,APUS-Reflex4-10M,APUS AI,Yes,ranked,63.444226,68.118021,47.973404,88.262637,86.49732,69.908317,,,No
+298,T-Decision-1-2B,T-Tech,Yes,ranked,63.373082,68.520589,46.396043,90.645135,97.59301,86.843604,,,No
+298,RSI-Jev v7.0-VL 4B,Shanghua Gao (@GaoShanghua),Yes,ranked,62.889767,69.199026,46.677712,91.720341,94.72409,79.689952,,,No
+298,ColdSnow-Qwen3.6-35B-A3B,EduardoMora,Yes,ranked,62.843897,70.3702,47.156145,93.584255,92.886111,71.645144,,,No
+298,KnowLine 31B-Gen2,PelaAI (Hugging Face),Yes,ranked,62.441761,87.004251,77.710127,96.298375,82.196128,47.032217,,,No
+298,OpenAI Decisions (gpt-6-luna),OpenAI,No,ranked,62.37,73.5,56.9,90.1,88.31,48.6,51.52,64.44,No
+298,Inola Decider Open 1.8.4,Inola AI,Yes,ranked,62.302969,64.226464,46.938622,81.514306,95.176803,79.985906,,,No
+298,"Instinct (ZooWork, Qwen3.8-27B)",rayrain-srp (ZooWork),No,ranked,62.23,70.47,47.77,93.17,87.14,64.41,39.53,72.11,No
+298,LION-4B-V1.0,SEAS-AI,Yes,ranked,62.094218,72.741528,46.371913,99.111143,93.902915,76.306437,,,No
+311,RSI-Jev v7.1-VL 4B,Shanghua Gao (@GaoShanghua),Yes,ranked,61.771927,71.455065,46.1273,96.78283,94.771826,79.689952,,,No
+311,Copernicus-31B,Poindexter Labs,Yes,ranked,61.7415,86.003482,72.006964,100.0,82.141813,47.032217,,,No
+311,Luopan-4B-v1.1,SEAS-AI,Yes,ranked,61.726104,69.752846,46.771819,92.733873,93.67138,72.122942,,,No
+311,Colibri 4B,betitanx / Artinos,Yes,ranked,61.267324,63.533199,46.534517,80.531881,94.716215,82.737381,,,No
+311,Duumvir Decider 31B,tardellirs,Yes,ranked,61.206966,88.436921,78.98607,97.887772,81.73246,46.532369,,,No
+311,HS1 0.1.2 (Hyland),Hyland,No,ranked,61.068034,64.348569,52.865451,75.831688,93.5138,49.099779,52.374567,62.421813,No
+311,Vela 2.0 9B,vLLM Semantic Router Team (vllm-sr),Yes,ranked,60.950251,70.306319,46.876289,93.736349,90.667953,68.244535,,,No
+311,Uzhi-Decide-9B v2.5 Cleanroom,Uzhi-AI,Yes,ranked,60.293558,64.680397,47.013225,82.347569,93.372872,68.828582,,,No
+311,KnowLine 31B-Gen1,PelaAI (Hugging Face),Yes,ranked,60.189833,85.213466,77.437472,92.989461,81.442169,46.490947,,,No
+320,Amazon Strands Decider 26B-A4B,Amazon / AWS (Hugging Face; serving code strands-labs/strands-decider on GitHub),Yes,ranked,60.010819,66.715629,46.726269,86.70499,87.962768,71.896051,,,No
+320,Mako 4B v1.0,danuka97,Yes,ranked,59.824081,68.638813,45.723548,91.554079,93.678498,80.343666,,,No
+320,JPT-9B,kirp,Yes,ranked,59.65784,66.451889,46.551306,86.352471,93.913982,69.403088,,,No
+320,Turion Jev 31B,Turion AI (Hugging Face),Yes,ranked,59.638328,80.878736,70.857368,90.900103,85.857796,46.586791,,,No
+320,Seligo2-31B,OmniJev,Yes,ranked,59.49434,85.091718,70.183437,100.0,82.559019,46.404195,,,No
+320,Cerno 31B v1,apertixai,Yes,ranked,59.193144,82.464793,66.570669,98.358917,86.792482,46.422564,,,No
+320,KnowLine 4B-Gen5.5,PelaAI (Hugging Face),Yes,ranked,59.161687,66.190382,46.410576,85.970188,92.98478,69.836609,,,No
+320,Tacit 9B,morriszjm (Hugging Face),Yes,ranked,58.959414,65.659481,46.582047,84.736916,93.174933,67.187722,,,No
+320,Fovea v0.2 (2.6B),hectormh,Yes,ranked,58.815146,63.031666,47.492405,78.570927,86.529158,62.425982,,,No
+320,JevOne,Juspay,Yes,ranked,58.70682,68.860448,45.955077,91.765818,89.584809,72.797445,,,No
+320,munku (Gemma 4 31B),plantwaterer,Yes,ranked,58.472677,83.784215,69.122697,98.445733,79.260189,46.360513,,,No
+320,Forge 1.99B v1.0,deva670,Yes,ranked,58.351752,61.701046,46.025034,77.377057,96.79191,76.328708,,,No
+320,Inkling-2-Mini-TTH-Decision v4.0 (Thinking OFF),lollofam (Lorenzo Famiglini),Yes,ranked,58.238179,68.566854,46.566713,90.566996,83.977131,66.003179,,,No
+320,Liquamen,plantwaterer,Yes,ranked,57.948426,81.771748,68.155712,95.387784,79.252895,46.360513,,,No
+334,d3-nano,vLLM Semantic Router Team (vllm-sr),Yes,ranked,57.655569,60.871832,45.469203,76.274461,96.715277,83.817464,,,No
+334,FlexDM-LoRA 2.1,1000luca,Yes,ranked,57.583564,81.229983,68.275392,94.184575,85.027685,45.989919,,,No
+334,"Seb-9B-v2 (ironbcc, Qwen3.5-9B fine-tune, one forward pass, stock vLLM, self-hosted)",ironbcc (Hugging Face),Yes,ranked,57.552603,64.822419,46.112786,83.532053,91.975204,68.563136,,,No
+334,Granite Switch 4.1 8B (revision 4.1.2),IBM Granite,Yes,ranked,57.442484,66.886526,47.017244,86.755808,94.368368,54.99836,,,No
+334,LightDecision-1 27B,LightDecision-1 Team (shenjunhao),Yes,ranked,57.296281,78.782481,59.121761,98.443202,82.222599,46.617254,,,No
+334,TrieDecision-4B,TrieDecision,Yes,ranked,57.090489,58.119482,46.063266,70.175698,93.94382,77.750208,,,No
+334,Matilda-Decision-v1-Mini,Maincode,Yes,ranked,56.953197,68.373452,44.88605,91.860855,94.848766,77.55963,,,No
+334,"pplx-decider-flash-v1.2 (Perplexity, Qwen3.5-4B full fine-tune, marker readout, self-hosted)",Perplexity AI (perplexity-ai on Hugging Face),Yes,ranked,56.651753,61.736568,45.475966,77.997169,91.460331,78.967511,,,No
+342,"APUS-OpenJev-v1-9B (merged bf16 checkpoint-3000 on Qwen3.5-9B, their own native runtime, full depth, self-hosted)",APUS AI-LAB (@cryptoSUN2049),Yes,ranked,56.590694,56.907845,47.205144,66.610546,82.065127,68.400939,,,No
+343,"Aplomb 1 (5.3B decision model on Qwen3.5-4B, trained readout head, self-hosted)",EmpirioLabs (@Adam-Dalloul),Yes,ranked,56.028575,67.087631,45.233408,88.941855,88.751581,72.407013,,,No
+343,LightDecision-1 4B,LightDecision-1 Team (shenjunhao),Yes,ranked,55.919413,65.678237,45.47307,85.883404,92.064873,68.17326,,,No
+343,"WeMM-Decision-1220 (27B, 21 Dec 2026 weights)",Tencent,Yes,ranked,55.884311,83.353389,75.446137,91.260641,82.257679,45.199843,,,No
+343,tiny-decision-1.1b,AdelZakirov,Yes,ranked,55.876923,68.847577,44.079628,93.615525,95.978693,84.389833,,,No
+343,WeMM-Decision-1220 (27B),Tencent,Yes,ranked,55.668576,84.19874,78.077683,90.319797,81.854276,45.037967,,,No
+343,Sieve-31B-v4,Sthanika AI,Yes,ranked,55.163796,85.565586,80.861006,90.270166,86.426354,44.51652,54.260671,55.736907,No
+343,OpenJev Flash 9B,OpenJev,Yes,ranked,54.91773,68.935261,44.596091,93.274432,95.313783,69.896848,,,No
+350,LGD-Branch-4B,dream-only,Yes,ranked,53.630044,68.85339,44.102053,93.604728,89.880229,73.838391,,,No
+350,Uzhi-Decide-9B v2.0,Uzhi-AI,Yes,ranked,53.485828,64.40263,44.630751,84.174508,92.762165,68.868967,,,No
+350,JADE (Qwen3.8-27B LoRA),theunnecessarythings,Yes,ranked,53.469283,49.24947,47.934399,50.56454,85.092187,61.104432,,,No
+350,CoCo-Decision-2.4-4B,corners-ai,Yes,ranked,53.180616,59.886792,44.389962,75.383622,94.56763,77.421681,,,No
+350,OneJev1.6-9B,OmniJev,Yes,ranked,53.05161,70.110959,43.922188,96.299731,94.502319,69.211041,,,No
+350,Sav-4B (Q8_0),sahenjp,Yes,ranked,52.915602,67.249409,44.142008,90.356811,89.890798,71.068309,,,No
+350,"Tern-35B-A3B (matthewagi, Qwen3.6 35B-A3B MoE decision model, author server, self-hosted)",matthewagi (Hugging Face),Yes,ranked,52.678174,66.394317,44.074593,88.714041,90.729093,71.331353,,,No
+350,Verdin-4B v1.3,Victor Bennett,Yes,ranked,52.550594,70.349175,43.168095,97.530254,94.119811,78.777441,,,No
+350,OnePass Gemma 4 31B v7,adamhadani,Yes,ranked,52.429484,81.504147,73.564331,89.443963,85.514018,44.035511,,,No
+350,AJev lm6q (Gemma 4 31B),andyzhang232 (Hugging Face),Yes,ranked,52.297435,81.399455,71.460738,91.338173,82.454549,44.176439,,,No
+360,NVIDIA Nemotron 3.5 Super VL,NVIDIA,Yes,ranked,52.204846,57.199156,57.489668,56.908644,81.977472,47.221368,51.006317,54.975056,No
+360,Karpo Decision 4B,MachinePulseAI,Yes,ranked,51.883732,67.181125,43.083235,91.279015,95.751866,79.171597,,,No
+360,APUS_Reflex2.2,APUS (submitter),Yes,ranked_over_cap,51.475064,82.20301,74.936569,89.469452,88.722668,43.488978,51.225305,52.555812,No
+360,YURIS-Decision,ONYULTEA,Yes,ranked,51.060885,78.90344,68.478961,89.327919,78.370361,44.189186,,,No
+360,Arcbright Elf 1 12B,Arcbright (arcbright on Hugging Face),Yes,ranked,50.952116,64.961397,43.754762,86.168033,91.606456,67.831606,,,No
+360,"WePocketModel1.0-4B (Tencent WeChat AI, Qwen3.5-4B based, learned decision slot, self-hosted)",Tencent (WeChat AI),Yes,ranked,50.790046,63.449887,43.367655,83.532118,82.603459,82.564056,38.229752,62.121085,No
+360,Copernicus-57B,Poindexter Labs,Yes,ranked,50.620128,86.340411,76.321034,96.359787,78.059346,43.337993,,,No
+360,"Plumb-4B (crh225, JevK5 v0.2 + LoRA)",unknown,Yes,ranked,50.367732,65.319978,42.836844,87.803112,93.689028,77.615523,,,No
+360,NVIDIA-Nemotron-3.5-Decision-8B-BF16,NVIDIA,Yes,ranked,50.31411,79.831171,72.435264,87.227079,94.503826,43.09414,,,No
+360,NVIDIA-Nemotron-3.5-Decision-8B-NVFP4,NVIDIA,Yes,ranked,50.112482,78.739422,69.576511,87.902333,96.711544,43.09414,,,No
+370,Starlord-27B-v2.6-EVoD-preview,vincentjinchuan,Yes,ranked,50.058593,85.456667,79.201074,91.71226,73.896129,43.369852,,,No
+370,Piccolo1.5-27B,agentscope-ai,Yes,ranked,49.691531,84.627566,70.876055,98.379077,80.517759,43.124998,,,No
+370,ReflexLM-18.9B-v1.0,superjuzi,Yes,ranked,49.268935,65.0873,43.773019,86.401581,85.935328,61.848177,,,No
+370,"wity-1 (Wity, reasoning off)",Wity (alphanimble),No,ranked,49.181452,62.968427,44.111161,81.825693,87.612149,58.834972,32.152868,65.377369,No
+370,d3.1-nano,vLLM Semantic Router Team (vllm-sr),Yes,ranked,49.109341,66.550806,41.95747,91.144143,95.345998,82.904908,,,No
+370,ClassOne Qwen 3.5 4B v1.1 (Nov 2026 weights),devops-thiago,Yes,ranked,49.107116,56.55463,43.258261,69.850999,93.081154,78.166695,,,No
+370,Granite Switch 4.1 30B (revision 4.1.2),IBM Granite,Yes,ranked,48.6795,71.522273,56.07553,86.969017,88.388212,43.923664,,,No
+377,ClassOne Qwen 3.5 9B (Nov 2026 weights),devops-thiago,Yes,ranked,47.957334,52.692043,44.10541,61.278677,91.660877,66.671242,,,No
+377,"SPX-CD Pro (SurdAI, hosted /v1/systemone, Oct-4 checkpoint)","SPX AI team (SurdAI, formerly Simplex AI)",Yes,ranked,47.553774,78.479596,64.627773,92.331419,77.434312,43.076275,46.273332,48.086823,No
+377,"Decibel-30B-A3B-v0 (Decagon, Qwen3-Omni-30B-A3B thinker fine-tune, self-hosted)",Decagon (decagon-ai),Yes,ranked,47.533244,66.136763,42.500372,89.773153,76.822152,76.247719,33.330913,62.294931,No
+377,Uzhi-Decide-9B,Uzhi-AI,Yes,ranked,47.485272,66.119474,42.23063,90.008319,92.746969,68.868967,,,No
+377,"Messier One v0.2 (Qwen3.5-4B fine-tune, one prefill, self-hosted)",Messier AI (@agentmessier-ai),Yes,ranked,47.407256,58.130562,42.351398,73.909727,92.560001,79.429507,,,No
+382,"spark-s1-4b-v6 (Open Spark Jev, abhishek085)",Abhishek Rai (abhishek085),Yes,ranked,47.114595,54.016043,43.23646,64.795626,86.336648,74.963992,,,No
+382,Tractus-decision-9B,Ethan Xie (Ethan33X),Yes,ranked,47.018848,64.832289,42.24015,87.424428,93.545028,67.056682,,,No
+382,StartLux-Decision v1.1 2B Instant,StartLux Labs,Yes,ranked,46.850402,69.13467,40.825865,97.443476,97.283753,84.133997,,,No
+382,Migom 4B,smolnikov,Yes,ranked,46.75462,66.002225,41.333018,90.671431,94.437813,79.035061,,,No
+382,OneJev1.6-4B,OmniJev,Yes,ranked,46.718391,66.421621,41.203157,91.640086,95.921793,79.776516,,,No
+382,Bev / Bonsai 27B,Reza Sayar,Yes,ranked,46.598367,66.138733,43.775136,88.502329,72.925288,55.73854,,,No
+388,"Clef-Flash (Cloudflare, Qwen3.5-9B post-train with a joint schema head, multimodal, measured on text)",Cloudflare,Yes,ranked,46.071724,63.824241,42.183689,85.464794,88.14168,66.462452,,,No
+389,"Quyet-1.0-Medium (Chinh Nguyen, Qwen3.5-4B decoder, option-letter logits)",Chinh Nguyen (ncchinh),Yes,ranked,45.6598,59.246792,41.733506,76.760078,89.140926,77.976501,,,No
+390,Open-Jev 9B (Zefan Cai),Zefan Cai (@Zefan_Cai),Yes,ranked,45.490036,61.845495,43.885918,79.805071,74.318781,52.71772,,,No
+391,LitJev (Qwen3.8-27B),Zhengxu Yu,Yes,ranked,44.838142,66.603293,43.285494,89.921093,68.069144,55.727863,,,No
+392,Bespoke Nimble 9B (Bespoke Labs),Bespoke Labs,Yes,ranked,44.513608,56.514999,43.14237,69.887627,85.539666,56.423347,,,No
+393,"SimpleJev Qwen3.8-27B (self-hosted, v1.6 pool)",Featherless,Yes,ranked,44.49975,74.892709,57.92931,91.856107,75.967019,42.471696,,,No
+394,Qwen3.5-9B Jev-like data-mix v2,jsaurabh,Yes,ranked,44.386437,60.8654,41.941846,79.788954,85.223025,65.353034,,,No
+395,cribl-decision-1.0-9B (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,44.377389,63.49157,40.916181,86.066959,91.133046,75.030863,36.482455,67.901857,No
+396,"lev (Interfaze AI, Qwen3.5-4B + LoRA r32, label-token readout + candidate-path head, per-bucket temperatures)",Interfaze,Yes,ranked,44.265822,61.704209,41.084702,82.323717,87.525603,76.340843,,,No
+397,Strike-1,Strike (strike-ai.eu),Yes,ranked,44.230359,65.983637,42.463024,89.504251,83.295647,54.059581,36.465577,64.90036,No
+398,"JPT-4B (kirp, Qwen3.5-4B LoRA)",kirp,Yes,ranked,44.195845,63.820193,40.750416,86.889969,87.813441,78.854872,,,No
+398,Bielik-One 4B,SpeakLeash,Yes,ranked,44.053977,67.330024,40.631683,94.028365,92.814479,71.737097,,,No
+398,"Turion-JEV-4B (turion-ai, Qwen3.5-4B fine-tune, self-hosted)",turion-ai,Yes,ranked,43.795186,63.496463,41.249017,85.743909,86.21976,68.224474,31.004604,57.475482,No
+398,APUS-Reflex-2.1-Think,gump2049,Yes,ranked,43.77249,81.265688,68.793052,93.738325,73.873906,41.468047,,,No
+398,jev-local (Qwen3.5-9B),us (GitHub),Yes,ranked,43.765481,57.458382,41.850414,73.06635,72.894612,78.546083,,,No
+398,PurpleMIST-Mini-2.0,Olaverse Labs,Yes,ranked,43.602656,66.003002,41.121049,90.884956,86.763875,65.780012,,,No
+398,"Aleria Judge 1.1.1 (ALERIA-ML, inference technique on stock Gemma 4 31B, author server, self-hosted)",ALERIA-ML (GitHub; Aleria AI),Yes,ranked,43.510297,76.860943,68.018029,85.703857,86.379845,41.144414,,,No
+405,Saif 4B (Gyr Technology),Gyr Technology,Yes,ranked,43.237407,64.060509,40.114666,88.006351,91.455991,81.153291,35.485035,65.727038,No
+406,Bespoke Nimble-v4 (Bespoke Labs),Bespoke Labs,No,ranked,43.228743,64.019681,41.405096,86.634266,88.5256,60.742822,32.261296,56.16953,No
+406,lg-decision-4B,SunZhengda,Yes,ranked,43.112765,52.588879,41.641012,63.536746,90.234375,73.990552,,,No
+406,decider-4b v2 (Mapika),Mapika,Yes,ranked,43.083547,64.881665,40.125973,89.637356,90.316318,79.085698,,,No
+409,Jeffan-4B-2010,tattrongvu (Hugging Face),Yes,ranked,43.044489,64.001725,40.099955,87.903495,93.048789,78.677536,,,No
+410,"ClassOne Qwen 3.5 9B (Qwen3.5-9B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,42.993233,50.471174,42.225672,58.716675,89.697842,68.998116,,,No
+411,"Vansa-3.4 (Vansa, hosted System One API)",Vansa,No,ranked,42.57,63.68,40.85,86.52,95.05,61.92,25.3,68.97,No
+412,Wald 4B,,Yes,ranked,42.350679,59.552987,41.003045,78.102928,82.314287,70.538462,,,No
+412,APUS-Reflex-2.1-Think-S,gump2049,Yes,ranked,42.190974,81.842352,69.67131,94.013393,73.88607,40.774621,,,No
+412,"Granite Switch 4.1 30B (revision 4.1.1, decision adapter)",IBM Granite (ibm-granite on Hugging Face),Yes,ranked,40.803902,62.089334,44.59437,79.584298,88.342076,46.610087,37.107869,54.133781,No
+415,"Open-Jev 27B v1.1 (Zefan Cai, LoRA + decision head on Qwen3.8-27B)",Zefan Cai,Yes,ranked,40.451438,67.963069,52.457774,83.468363,72.148226,41.72719,,,No
+416,GPT-6 Luna (low reasoning effort),OpenAI,No,ranked,40.39,97.07,95.66,98.48,71.82,38.98,39.82,40.81,No
+417,GLiClass v4 9B (Knowledgator),knowledgator (Hugging Face),Yes,ranked,40.198292,63.19888,39.637482,86.760278,85.631648,70.90887,,,No
+418,Autoloops – Gemma 4 31B IT,Autoloops,No,ranked,40.17,72.7,58.1,87.31,84.44,40.47,38.2,41.77,No
+419,metask-jev-4b,Wayfind (metask-ai),Yes,ranked,39.852447,61.791104,39.166455,84.415754,90.454945,76.021224,,,No
+420,cribl-decision-2 (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,39.837193,62.741425,38.75715,86.725699,91.183911,83.118073,35.645879,62.786567,No
+421,"Kahn1 4B (Okura66, Qwen3.5-4B LoRA merge, author's sysone engine)",Axel Montzamir (Okura66),Yes,ranked,39.574702,61.743594,39.719718,83.767471,89.234261,64.667381,,,No
+422,JevK5 v0.3 (4B),unknown,Yes,ranked,39.181248,64.167568,38.532013,89.803124,93.828716,77.615523,,,No
+423,GPT-6 Luna (default medium reasoning effort),OpenAI,No,ranked,39.1,98.4,96.88,99.92,71.38,38.41,38.57,39.32,No
+424,"deck-4B v1.0 (krishna765, JevK5 + LoRA, FP8 weight-only)",krishna765,Yes,ranked,39.049725,63.607913,38.62466,88.591167,89.857,78.003384,,,No
+424,Valen Decision 1.5 2B,Valen-Team,Yes,ranked,38.797439,60.068064,38.341136,81.794992,92.515679,86.896041,,,No
+424,Strands Decider E2B (Gemma 4) v2,StrandsAgents (Hugging Face),Yes,ranked,38.508466,60.736682,38.084549,83.388816,93.908146,87.978682,30.110229,50.241872,No
+424,ClassOne Gemma 4 E4B (Nov 2026 weights),devops-thiago,Yes,ranked,38.463298,50.034578,39.508235,60.560922,93.842749,80.315507,,,No
+424,Vela 2.0 4B,vLLM Semantic Router Team (vllm-sr),Yes,ranked,37.923179,66.666982,37.819646,95.514317,93.052934,78.81001,,,No
+424,LingDT-Decision-Fast-1.1 (FP8),antdigital-ai,Yes,ranked,37.632771,53.567157,39.267966,67.866348,86.72929,72.318514,,,No
+424,"Seb-9B (ironbcc, Qwen3.5-9B fine-tune, one forward pass, stock vLLM, self-hosted)",ironbcc (Hugging Face),Yes,ranked,37.23052,63.138006,38.312943,87.963069,90.67342,68.563136,,,No
+431,Decision-4B (Eval Engine / Chromia),Eval Engine / Chromia,Yes,ranked,36.962928,59.09507,37.934891,80.25525,90.613394,80.419697,,,No
+432,decisor-4b,,Yes,ranked,36.843649,45.737667,39.606418,51.868917,91.86197,78.687667,,,No
+433,"janus 4B (Icarus AI / cmxu, Qwen3.5-4B + LoRA r64 and pointer decision head)",Icarus AI / cmxu,Yes,ranked,36.791452,62.852566,37.577701,88.12743,92.71898,78.95654,,,No
+433,Karpo Decision 2B,MachinePulseAI,Yes,ranked,36.71319,64.496165,37.057791,91.934539,97.173038,85.500049,,,No
+433,Sors-2B v6.2 (4 Dec 2026),SakuraYuyuko,Yes,ranked,34.870763,66.017235,36.152486,95.881983,95.959605,87.267959,,,No
+433,"Jebadiah 9B v2.1 (Frontier Infra, Qwen3.5-9B LoRA)",Frontier Infra,Yes,ranked,34.691834,63.413489,37.150248,89.676731,90.975769,68.531748,,,No
+437,Rev-gen1-midi,delip,Yes,ranked,34.346049,59.608185,51.021582,68.194788,78.187733,39.427262,,,No
+437,Uzhi-Decide-4B,Uzhi-AI,Yes,ranked,34.197821,66.244509,36.170129,96.318889,94.47158,79.394058,,,No
+437,JevK5 v0.2.0,allebee,Yes,ranked,33.601001,62.824112,36.261124,89.387101,91.225169,77.615523,,,No
+437,Tacit 8B,morriszjm (Hugging Face),Yes,ranked,32.956475,65.420865,36.06934,94.772391,93.91291,70.23545,,,No
+437,PurpleMIST-Flash-1.0 (Olaverse),Olaverse (Hugging Face olaverse; benchmarkheaven.com/submit ref 6195A889),Yes,ranked,32.884085,60.110744,36.576696,83.644792,87.712575,69.452514,,,No
+437,Kai-Decider-30B-Glimmer,Kroonen AI,Yes,ranked,32.5115,75.181259,56.928195,93.434323,90.513357,36.764217,,,No
+443,T-Decision-1-0.8B,T-Tech,Yes,ranked,32.203263,60.870755,35.2305,86.51101,97.952549,86.843604,,,No
+443,"Kev-9B v2 (Jared Palmer, Qwen3.5-9B-Base LoRA + pointer head)",jaredpalmer,Yes,ranked,32.189107,61.498059,36.224789,86.771328,89.017658,67.282845,,,No
+443,Stealth-Sheep-2B,yabel,Yes,ranked,32.048094,60.053571,35.342633,84.764509,96.722645,83.817464,,,No
+443,Amos 1 medium (Scira),Scira,Yes,ranked,31.638672,62.850218,38.099025,87.60141,86.233759,48.747167,21.482359,41.718497,No
+447,"Decision 2.0 Lux 9B (vLLM-SR, Qwen3.5-9B lineage)",vLLM Semantic Router Team (vllm-sr),Yes,ranked,31.49239,61.649512,35.822704,87.47632,89.532776,68.112899,,,No
+447,Tractus-decision-4B,Ethan Xie (Ethan33X),Yes,ranked,31.397549,65.922427,34.973344,96.871509,94.956582,77.622157,,,No
+447,"Verdin-4B (Victor Bennett, Qwen3.5-4B + merged LoRA r16 + pointer head)",Victor Bennett (Hugging Face victorbennett; benchmarkheaven.com/submit ref E59F3C77),Yes,ranked,31.275579,59.598775,35.444915,83.752635,90.210575,76.721173,,,No
+450,"TypeCastLM 1.4.0 (Mikhail Gribov, Qwen3.5-4B computed head)",Mikhail Gribov / @MihailGGribov,Yes,ranked,31.127309,56.394148,35.431372,77.356924,92.811325,79.341789,,,No
+451,"blink-4b (thegovind, Qwen3.5-4B derivative)",thegovind,Yes,ranked,30.829295,61.417273,35.035615,87.798931,91.213515,78.063914,,,No
+452,Fastino GLiDE,Fastino,No,ranked,30.57,77.02,66.1,87.95,77.23,35.86,29.46,31.56,No
+453,"RYOTIDE-Gemma (csabag, Gemma-4-E4B stock weights)",csabag,Yes,ranked,30.5175,54.522267,35.358086,73.686448,89.07386,80.214171,,,No
+453,"Mica v0.1 4B (akivet, LoRA on Qwen3.5-4B, BF16 GGUF via llama.cpp, self-hosted)",akivet (HF sky7350),Yes,ranked,30.492156,62.284152,34.72143,89.846873,91.315552,80.788836,22.096652,41.978093,No
+453,"Imajev-9B (mohit67890, Qwen3.5-9B LoRA)",mohit67890,Yes,ranked,30.40065,62.421045,36.732734,88.109356,79.231521,50.455377,,,No
+453,Rev-gen1-mini,delip,Yes,ranked,30.373997,47.188031,37.007067,57.368995,88.565798,60.983268,,,No
+453,"jiwo 4b (Qwen3.5-4B backbone with a trained decision head, one forward pass, native probabilities, self-hosted)",eljiwo / jiwidi,Yes,ranked,30.254937,60.227052,34.784392,85.669711,92.179725,78.631903,,,No
+458,Imajev-4B (RTX 5090),unknown,Yes,ranked,29.970851,61.894948,34.62714,89.162757,90.383123,77.806511,,,No
+458,Juan y Medio 14B,sergiogmn,Yes,ranked,29.59106,47.055819,36.165563,57.946075,91.955535,66.941627,,,No
+458,Uniphore-4B-Decider,Uniphore,Yes,ranked,28.324848,57.065336,34.151612,79.97906,87.307901,79.082431,,,No
+458,Matilda-Decision-v1-Nano,Maincode,Yes,ranked,28.301983,60.619777,33.514649,87.724905,96.691191,83.888081,,,No
+458,"Malkuth-4B (newfull5, Kev post-train)",newfull5 (dhtocks),Yes,ranked,28.210502,61.13906,33.840704,88.437416,89.373502,77.491313,,,No
+458,Migom 2B,smolnikov,Yes,ranked,28.011542,61.124869,33.29859,88.951147,96.659112,85.363513,,,No
+458,StartLux-Decision v1.1 0.8B Instant,StartLux Labs,Yes,ranked,27.982596,64.246706,33.137069,95.356344,97.702522,84.133997,,,No
+458,GS1-2B,BIGAI,Yes,ranked,27.894035,57.012143,33.624989,80.399297,89.364247,87.065796,,,No
+466,Hopper,HopitAI,Yes,ranked,27.745611,61.19842,33.595309,88.801531,90.603958,76.798206,,,No
+467,SimpleJev Qwen3.6-35B-A3B,Featherless AI,Yes,ranked,27.53,68.29,56.29,80.3,76.09,35.15,22.75,28.83,No
+468,"Decisio v0.9.0 on Qwen3.6-35B-A3B (official FP8, self-hosted)",aminry (Decisio server); Qwen (base weights),Yes,ranked,27.201183,61.488023,33.967759,89.008286,90.994608,61.713562,,,No
+469,Clef-omni,Cloudflare,Yes,ranked,26.947918,58.315927,34.47716,82.154693,86.577705,56.025774,,,No
+469,Colibri 2B,betitanx / Artinos,Yes,ranked,26.93636,43.118017,34.356395,51.879639,96.423713,88.030588,,,No
+469,"JEB-35B-A3B (szybkie.ai, Qwen3.6-35B-A3B LoRA)",szybkie-ai,Yes,ranked,26.844905,61.606219,33.228562,89.983876,92.860511,72.296933,,,No
+469,MOBIUS-1,vLLM Semantic Router Team (vllm-sr),Yes,ranked,26.474416,86.671363,76.697588,96.645138,87.628204,32.854303,,,No
+469,Laya System One (GLiClass),kleinpanic93,Yes,ranked,26.125391,54.443205,32.958485,75.927926,94.974783,80.093918,,,No
+469,jqv (Qwen3-32B zero-shot),hjmurmur (Octalab),Yes,ranked,25.811814,61.86477,33.858156,89.871383,82.474532,54.723991,,,No
+475,"CoCo-Decision-4B (corners-ai, LoRA on Qwen3.5-4B, option-label logits of one pass, served by oh-my-jev)",iamupd / corners-ai,Yes,ranked,25.680721,56.920054,32.656828,81.18328,91.236428,79.713329,,,No
+476,"Decision 4B v1.2 (FlyMyJev, Qwen3.5-4B + LoRA)",unknown,Yes,ranked,25.567225,60.413997,32.40311,88.424885,93.875319,77.615523,,,No
+477,Manchego v2.1,oraculumai,Yes,ranked,25.53791,58.275419,32.543039,84.0078,90.575335,78.871894,,,No
+478,Quyet-1.2-Small,Chinh Nguyen (chinhnc on Hugging Face),Yes,ranked,24.618215,56.596278,31.794078,81.398477,93.386399,88.867318,23.545048,37.587042,No
+479,Standard One 3B SH v4 (Standard Thinking),Standard Thinking,Yes,ranked,24.395575,56.040099,34.35735,77.722847,93.10096,48.642189,15.258452,31.491026,No
+479,onepass 1.7B,samadpls,Yes,ranked,24.068544,60.052844,31.311999,88.793688,96.973234,85.720759,,,No
+479,Sors-2B (SakuraYuyuko),SakuraYuyuko (Hugging Face); madousho-ai (server code),Yes,ranked,23.582672,53.950091,31.350347,76.549836,93.099192,91.072367,21.357777,40.179762,No
+482,Jev-Style-2B,chaoliangUNSW,Yes,ranked,23.581384,58.842004,31.03296,86.651048,94.448171,90.987332,,,No
+482,d3-lite,vLLM Semantic Router Team (vllm-sr),Yes,ranked,23.380885,53.897379,31.337706,76.457053,97.244378,83.817464,,,No
+482,Raw Qwen3 4B Instruct 2507 direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,22.563882,34.566465,33.951177,35.181752,90.727319,77.90261,,,No
+482,Valen Decision 1.5 0.8B,Valen-Team,Yes,ranked,21.885434,53.740283,30.514041,76.966525,92.602263,86.896041,,,No
+482,Juanito 4B,sergiogmn,Yes,ranked,21.699775,57.0643,30.335518,83.793082,95.74273,79.940561,,,No
+482,Standard One 3B SH (Standard Thinking),Standard Thinking,Yes,ranked,21.589,55.570713,32.78619,78.355235,86.386054,48.642189,12.82512,27.433376,No
+488,GPT-5.6 Luna (low reasoning effort),OpenAI,No,ranked,21.36,93.64,92.97,94.31,73.21,30.16,20.98,21.75,No
+488,GS1-0.8B,BIGAI,Yes,ranked,21.340385,57.50706,30.042147,84.971972,89.873858,87.065796,,,No
+488,"Jebadiah 9B v2 (Frontier Infra, Qwen3.5-9B LoRA)",frontier-infra,Yes,ranked,21.316898,56.949322,30.587179,83.311465,91.458679,68.531748,,,No
+491,reflex 4B (kshetrajna12),kshetrajna12,Yes,ranked,21.277264,58.85612,30.809733,86.902508,68.758781,77.684642,,,No
+491,ClassOne Qwen 3.5 2B (Nov 2026 weights),devops-thiago,Yes,ranked,21.010698,44.168181,30.820067,57.516294,94.919718,83.565169,,,No
+491,Strands Decider 2B Qwen3.5 v1,StrandsAgents (Hugging Face),Yes,ranked,20.827831,60.980052,29.461739,92.498366,95.840656,87.015241,,,No
+491,"typecastlm (Mikhail Gribov, Qwen3.5-4B computed head)",Mikhail Gribov,Yes,ranked,20.545753,56.544259,29.789007,83.299511,92.660596,78.500938,,,No
+495,Amos 1 large (Scira),Scira,Yes,ranked,20.250534,77.988802,68.170206,87.807398,83.270583,30.049688,19.82321,20.435488,No
+495,Soku 2.1,Shisa AI,Yes,ranked,20.009835,80.403058,65.105077,95.701039,76.715862,30.03601,,,No
+495,"iota-decide-4b (Macrocosmos, Clef joint-head 4B, self-hosted)","Macrocosmos (paid evaluation, PUBLIC visibility)",Yes,ranked,19.730393,57.12434,29.414053,84.834626,87.149494,77.512271,,,No
+495,Decido-1-Fast 1.7B,Decido AI,Yes,ranked,19.685047,54.372302,29.133854,79.61075,95.684768,85.818538,,,No
+495,"Decision 4B v1.1 (FlyMyJev, Qwen3.5-4B + LoRA)",unknown,Yes,ranked,19.516239,57.186755,29.134168,85.239342,93.918703,77.615523,,,No
+495,Karpo Decision 0.8B,MachinePulseAI,Yes,ranked,18.952474,59.0758,28.43478,89.71682,97.582318,85.500049,,,No
+495,Standard One 8B SH (Standard Thinking),Standard Thinking,Yes,ranked,18.743073,59.981612,34.464905,85.498319,84.174881,43.211247,12.630726,23.783321,No
+502,kev 8B (research preview),Jared Palmer,Yes,ranked,18.48094,50.009176,29.262179,70.756173,88.458501,68.865682,,,No
+503,"Compass 0.2.0 (adimyth, Qwen3.5-4B LoRA)",adimyth,Yes,ranked,18.456104,56.09156,28.917434,83.265687,83.050838,72.140792,,,No
+504,"Granite Switch 4.1 8B (revision 4.1.1, decision adapter)",IBM Granite (ibm-granite on Hugging Face),Yes,ranked,18.451735,54.775951,29.263264,80.288639,92.689352,59.385542,17.847081,30.721588,No
+505,"pjev-2b (Kailune AI, frozen MiniCPM5-2B + merged LoRA r64, letter-logit readout, T=1 stub)",Kailune AI / @chi2liu (GitHub issue fstandhartinger/jevbench#145),Yes,ranked,18.074373,56.45475,28.754486,84.155014,92.671632,63.524611,11.391973,26.728014,No
+506,Instinct Dual 4B,ZooWork / pierre-srp,No,ranked,17.97,57.21,28.34,86.08,88.56,75.03,10.92,37.03,No
+506,Sav-0.8B (Q8_0),sahenjp,Yes,ranked,17.813529,54.252325,28.143648,80.361002,95.374523,78.852208,,,No
+506,Decido-1-Max 26B-A4B,Decido AI,Yes,ranked,17.462998,84.966347,75.686504,94.24619,59.523315,28.699672,,,No
+506,Tetractys Nano v3.1.0,Kith Precision Services,Yes,ranked,17.359357,55.473178,28.16042,82.785935,71.52084,86.813091,,,No
+506,Matilda-Decision-v1-Edge,Maincode,Yes,ranked,17.333333,57.598875,27.527117,87.670634,97.175637,83.888081,,,No
+506,"ArseneLupin v1.1 (IBOU-SEARCH, Qwen3.5-4B LoRA)",IBOU-SEARCH,Yes,ranked,17.273454,55.091324,27.956375,82.226274,89.522853,75.232796,,,No
+512,Gemini 3.1 Flash-Lite,Google,No,ranked,16.93,59.75,58.57,60.93,78.98,29.17,15.19,17.76,No
+513,Standard One 8B (Standard Thinking),Standard Thinking (myeongho12),Yes,ranked,16.909498,58.409673,32.804266,84.015081,92.469984,43.28325,11.013693,24.234026,No
+513,Tractus-decision-2B,Ethan Xie (Ethan33X),Yes,ranked,16.656734,60.509119,26.984387,94.033852,96.844588,83.850324,,,No
+513,hs-decide-1-flash,hindsight-ai (Hugging Face),Yes,ranked,16.551747,52.566181,27.250222,77.882139,96.493981,84.16159,,,No
+513,"Arbiter-4B (Goddragon, NeoHorse 4B pointer model, author server, self-hosted)",Goddragon (Hugging Face),Yes,ranked,16.509995,52.293224,27.39125,77.195198,92.055949,80.74093,,,No
+513,JPT-0.8B,kirp,Yes,ranked,16.475959,56.702348,26.944934,86.459761,97.666713,86.297015,,,No
+513,system-one-open (Gemma 4 E2B LoRA on an L4),mithalouni,Yes,ranked,16.39,51.94,27.94,75.94,79.18,68.33,7.72,36.08,No
+513,APUS-Reflex-2.2-Think,gump2049,Yes,ranked,16.371574,84.372652,74.434383,94.310922,74.101471,27.498198,,,No
+513,ezpz-1,ozy2ez,Yes,ranked,16.337045,61.153336,26.748443,95.558229,96.514215,84.313535,,,No
+513,"Decider-4B (roudone, NeoHorse 4B pointer model, author server, self-hosted)",roudone (Hugging Face),Yes,ranked,16.335729,56.822253,27.068222,86.576285,91.881674,80.74093,,,No
+522,"SemIf, formerly OpenJev (Qwen3.5-4B, TheoLeeCJ)",Theodore Lee (TheoLeeCJ),Yes,ranked,16.141782,55.350369,27.101137,83.599602,90.437073,77.615523,,,No
+523,RYOTIDE-Qwen9,Csaba Garay,Yes,ranked,16.104888,52.489947,27.627555,77.352338,86.353718,66.106156,,,No
+524,"ClassOne Gemma 4 E4B (Gemma-4-E4B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,16.047289,38.351444,28.182425,48.520464,91.650695,82.055376,,,No
+525,JEV Qwen3.5-9B Base NVFP4,WilfLin,Yes,ranked,15.970465,57.142007,29.251132,85.032882,93.411312,47.592235,10.551005,22.568545,No
+525,Strands Decider 2B Hobson v21,StrandsAgents (Hugging Face),Yes,ranked,15.968317,57.076351,26.605648,87.547053,95.915637,87.015241,,,No
+525,DecisionNode Edge 0.9.2,Bynn Intelligence (Hugging Face),Yes,ranked,15.863514,52.142924,26.810082,77.475766,92.889283,86.773106,,,No
+528,openjev-sglang (Qwen3.6-35B-A3B on SGLang),ekzhang,Yes,ranked,15.38,58.67,38.77,78.57,77.66,35.63,8.74,26.17,No
+528,LP-Decision-31B,Listening Post,Yes,ranked,15.375892,91.030042,82.941798,99.118286,76.062067,26.493252,,,No
+528,Rev-gen1-micro,delip,Yes,ranked,14.950607,50.423222,26.762944,74.083499,91.463456,67.311719,,,No
+528,"ClassOne Qwen 3.5 4B (Qwen3.5-4B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,14.833894,38.092177,27.338168,48.846187,91.039959,79.508855,,,No
+532,"system-one (Qwen3-8B, Sean Goedecke)",Sean Goedecke,Yes,ranked,14.739752,29.718121,29.271509,30.164733,90.519616,68.276168,,,No
+532,ClassOne Gemma 4 E2B v1.1 (Nov 2026 weights),devops-thiago,Yes,ranked,14.676999,42.327599,26.590406,58.064792,95.907354,84.58827,,,No
+532,"Jez-large-1.0.0 (pragmaticfrontier, Gemma-4-E4B label-logit decision model, author server, self-hosted)",pragmaticfrontier (Hugging Face),Yes,ranked,14.186361,54.392802,25.626747,83.158857,90.75288,83.312061,,,No
+535,Chon-1.0-12B,Ninh (ninhnv / xoai),Yes,ranked,14.152025,42.993963,27.33769,58.650235,64.659192,64.941953,,,No
+535,Vela 2.0 0.8B,vLLM Semantic Router Team (vllm-sr),Yes,ranked,13.881386,52.646957,25.356121,79.937793,96.039424,85.138462,,,No
+535,onepass 0.6B,samadpls,Yes,ranked,13.814626,57.5848,25.080379,90.08922,97.889802,85.720759,,,No
+535,"RYOTIDE-Qwen (csabag, Qwen3.5-4B stock weights)",csabag,Yes,ranked,13.458141,56.302543,25.18525,87.419836,89.041728,76.721116,,,No
+539,"Noma (Blackdrome AI Labs, Qwen3.5-4B-Base derivative)",BlackdromeAILabs,Yes,ranked,13.266138,54.344262,25.051442,83.637082,93.07973,76.495471,,,No
+540,Amber 4B (MLukauskas),MLukauskas (Hugging Face),Yes,ranked,13.130068,53.75774,24.765045,82.750434,93.440906,86.428421,13.323654,24.76596,No
+540,Tacit 2B,morriszjm (Hugging Face),Yes,ranked,12.975283,54.83772,24.605557,85.069883,96.456563,84.081648,,,No
+540,Cogent-Large,eyed-labs,Yes,ranked,12.282838,60.922673,24.309854,97.535492,76.34914,80.029153,,,No
+540,Raw Qwen3 8B direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,12.101558,30.135339,26.549129,33.721548,88.24584,68.778123,,,No
+544,local-jev Qwen3.5-4B,Amith Chandrappa (amithgc),Yes,ranked,12.014648,54.994113,24.145363,85.842864,85.643786,77.536868,,,No
+545,baselabs joey-1 (2B),baselabs,Yes,ranked,11.596989,55.415982,23.488157,87.343806,92.054367,89.058198,10.45446,20.305441,No
+545,Horopter 1B,jmccardle,Yes,ranked,11.133392,57.761049,23.577331,91.944766,86.701398,66.381289,,,No
+545,Ameli Decision 0.6B v1.1,Smolnikov Research,Yes,ranked,10.955453,43.63115,23.462168,63.800132,98.347935,83.817464,,,No
+545,Tractus-decision-0.8B,Ethan Xie (Ethan33X),Yes,ranked,10.886539,42.016887,23.510125,60.523648,97.415445,83.950608,,,No
+545,d3-edge,vLLM Semantic Router Team (vllm-sr),Yes,ranked,10.733872,49.314766,22.994445,75.635086,98.287122,83.817464,,,No
+545,"OpenSourceJev (Qwen3.5-4B Q4_K_M, native llama.cpp)",sabeel111,Yes,ranked,10.555669,48.571422,23.217995,73.924849,75.845072,83.825654,,,No
+551,"Decision 2B (FlyMy.AI, v59)",FlyMy.AI (@denti),Yes,ranked,10.289709,54.822903,22.875473,86.770333,90.394676,66.372758,6.070785,14.30173,No
+551,Tacit 1.7B,morriszjm (Hugging Face),Yes,ranked,10.105349,50.630149,22.382278,78.87802,97.275856,85.594801,,,No
+551,Rev-gen1-nano,delip,Yes,ranked,9.786909,35.705979,23.370735,48.041223,92.309662,67.311719,,,No
+551,"open-alternative-jev (Qwen3.5-4B, IkerMoel)",IkerMoel,Yes,ranked,9.429815,49.144972,22.346102,75.943842,90.864327,63.278598,6.319511,15.808691,No
+555,Krino-2B,guru0381,Yes,ranked,9.191435,42.413154,21.998892,62.827415,90.968164,84.192385,,,No
+556,Liquid AI d1-3B,Liquid AI,Yes,ranked,8.853035,49.506656,22.139195,76.874118,94.090015,50.561086,5.217355,12.201151,No
+557,Open-Jev 2B (Zefan Cai),Zefan Cai (@Zefan_Cai),Yes,ranked,8.766158,47.711371,21.804441,73.618302,77.13083,69.611647,,,No
+557,Decido-1-Ultra 0.6B,Decido AI,Yes,ranked,8.714752,53.610058,21.030517,86.189599,96.182683,85.818538,,,No
+557,classify-1 (ScaleDown),ScaleDown,No,ranked,8.476552,52.307933,21.787775,82.828091,83.728433,50.787324,4.672849,11.76505,No
+560,"Imajev-2B (mohit67890, Qwen3.5-2B LoRA)",mohit67890,Yes,ranked,8.336535,53.968527,21.160522,86.776532,81.242991,67.349304,,,No
+560,Horopter 0.4B,jmccardle,Yes,ranked,8.205021,55.482283,20.822164,90.142401,87.165103,71.664027,,,No
+560,decider-2b (Mapika),Mapika,Yes,ranked,8.006808,44.589479,20.654576,68.524382,94.479029,85.788042,,,No
+560,Vektor-D1,Uddipan242,Yes,ranked,7.840775,54.004426,20.111421,87.897431,97.805698,89.187408,,,No
+560,GLiNER2.5-Decide-1B,Fastino,Yes,ranked,7.80787,49.043408,20.529883,77.556933,93.50241,71.066461,,,No
+560,Vela 2.0 0.3B,vLLM Semantic Router Team (vllm-sr),Yes,ranked,7.473191,44.922453,20.03374,69.811166,97.85785,87.187003,,,No
+560,GLiNER2.5 Base v1,Fastino,Yes,ranked,7.434743,33.256794,20.691764,45.821824,95.891125,86.508106,,,No
+560,D1A on Gemma 4 E4B (JohnP1 d1a-e4b),JohnP1 (Hugging Face),Yes,ranked,7.419404,51.106577,19.912072,82.301083,92.428224,81.215018,,,No
+568,"Nemotron Diffusion 8B (pst2154, optimized vLLM)",pst2154,Yes,ranked,7.294935,47.462945,20.388483,74.537407,93.550939,55.491709,4.166409,10.200691,No
+568,uno-320m-gym,jasperan,Yes,ranked,7.233073,45.429263,19.742764,71.115762,98.855691,87.779394,,,No
+568,Nev-2B (EryriLabs),EryriLabs,Yes,ranked,7.136511,49.91717,20.231948,79.602392,54.828521,86.625424,,,No
+571,DeepSeek V4.1 Flash (thinking default),DeepSeek,Yes,ranked,6.9,89.62,84.48,94.76,65.99,19.56,6.79,7.03,No
+572,kev 4B (research preview),Jared Palmer,Yes,ranked,6.783652,43.981784,19.510708,68.452859,90.221946,77.891034,,,No
+572,OmniDecision v1,kunal0011,Yes,ranked,6.605749,55.075476,18.944803,91.206149,96.23141,78.180134,,,No
+572,jeff (GLiFormer Large v1),Logan Markewich,Yes,ranked,6.572674,51.534269,18.977438,84.091101,95.240826,79.461628,,,No
+572,Herb-150M v1.1.3,ericlewis (Hugging Face),Yes,ranked,6.521531,41.781527,19.132445,64.430608,96.941749,85.44119,,,No
+572,cribl-decision-2-mini (Cribl),"Cribl (cribl-ai, Hugging Face)",Yes,ranked,6.325019,50.853887,18.61657,83.091204,93.102235,89.446524,5.74676,12.315838,No
+572,GLiNER2 Large v1,Fastino,Yes,ranked,6.300449,36.059896,19.286297,52.833494,92.808008,77.477206,,,No
+572,Kroha-decision,d0rj,Yes,ranked,6.260754,59.337617,18.675234,100.0,74.379055,82.38037,,,No
+572,DecisionGator 0.5.0,freeideas (Carl Free),Yes,ranked,5.723679,48.063286,18.312619,77.813952,69.837434,83.561908,,,No
+572,Lumma-Fev-0.1B-v2,FrontiersMind,Yes,ranked,5.707641,50.922061,17.856423,83.987699,98.420893,88.391911,,,No
+572,GLiNER2.5-multi-Decide,Fastino,Yes,ranked,5.582858,52.368109,17.736404,86.999813,95.081534,85.010928,,,No
+572,"jevora-9b-v1 (kadirbekovvv / doxanocap, Qwen3.5-9B-Base derivative)",kadirbekovvv,Yes,ranked,5.552951,36.92431,18.416504,55.432116,90.40621,69.804651,,,No
+583,DecisionNode Edge Mini 0.9.2,Bynn Intelligence (Hugging Face),Yes,ranked,5.3531,47.611939,17.556107,77.667772,92.904615,86.773106,,,No
+583,GLiNER2.5 Small v1,Fastino,Yes,ranked,5.347409,47.309014,17.52427,77.093759,97.153938,86.508106,,,No
+583,Polyphonic v21,loopsrage,Yes,ranked,4.964476,32.313552,17.75004,46.877063,92.0879,76.849718,,,No
+583,EmbeddingGemma 2 Typed Decision,mrm8488,Yes,ranked,4.84275,52.571733,16.864913,88.278552,95.178696,77.866592,,,No
+583,Krit-Decider,SupraLabs,Yes,ranked,4.824589,55.620208,17.043444,94.196972,67.695269,81.492081,,,No
+583,uno-150m-gym,jasperan,Yes,ranked,4.780592,40.790657,16.864145,64.71717,98.951983,96.810294,,,No
+583,Polyphonic v12,loopsrage,Yes,ranked,4.601927,44.676665,16.744707,72.608623,91.232281,76.742443,,,No
+583,GLiNER2.5 Multi v1,Fastino,Yes,ranked,4.555582,39.974914,16.701286,63.248541,95.087095,85.010928,,,No
+583,Polyphonic v9,loopsrage,Yes,ranked,4.433461,47.260929,16.421099,78.100758,93.487949,77.41374,,,No
+583,Polyphonic v23,loopsrage,Yes,ranked,4.358971,33.978522,16.760199,51.196846,91.756321,76.849718,,,No
+583,Polyphonic v15,loopsrage,Yes,ranked,4.237428,35.231493,16.511357,53.951629,92.717798,76.599908,,,No
+583,"Malkuth-2B (newfull5, Kev post-train)",newfull5 (dhtocks),Yes,ranked,4.126838,47.633125,15.917395,79.348855,91.9653,83.822595,,,No
+595,Qwen3-Reranker-4B,Qwen,Yes,ranked,4.117472,44.745725,16.337944,73.153507,81.059128,60.564192,,,No
+596,"jiwo 0.8b (Qwen3.5-0.8B backbone with a trained decision head, one forward pass, native probabilities, self-hosted)",eljiwo / jiwidi,Yes,ranked,4.108504,47.207103,15.872105,78.542101,94.318647,84.960354,,,No
+596,Polyphonic v11,loopsrage,Yes,ranked,3.991641,29.351675,16.421099,42.282251,92.560001,78.522359,,,No
+596,ZeroEntropy zerank-2,ZeroEntropy,Yes,ranked,3.71123,49.398509,15.596612,83.200407,81.795109,60.564192,,,No
+599,Vega 4B,Nandakishor M,Yes,ranked,3.608782,36.578675,15.696265,57.461084,83.939927,61.702749,,,No
+600,"EXAONE-4.0-1.2B-JEV v0.3 (unofficial fine-tune of LGAI-EXAONE/EXAONE-4.0-1.2B, native option-label softmax, two reads averaged, self-hosted)",Dongmin Kim / @carrtesy - unofficial personal project,Yes,ranked,3.265807,47.679952,14.831288,80.528615,93.817138,57.91948,1.695485,5.268678,No
+601,SimpleJev Qwen3.8-27B,Featherless AI,Yes,ranked,3.22,71.6,52.88,90.33,76.44,14.9,2.1,3.31,No
+602,Raw Phi-4 mini direct logits,Microsoft / neutral reproduction,Yes,ranked,2.478528,35.337852,13.660238,57.015466,91.525208,53.220512,0.968481,4.125777,No
+603,decision-machine-1 (milliseconds.ai),milliseconds.ai (Baptiste Laget),No,ranked,2.35,46.13,13.11,79.15,92.87,58.33,0.89,8.58,No
+604,"SimpleJev (Qwen3.5-0.8B, CPU)",sabeel111 / Featherless AI,Yes,ranked,1.991018,31.07287,12.677525,49.468216,58.645019,76.868498,,,No
+604,H2O-Lightning-27B v2.0,H2O.ai,Yes,ranked,1.482566,82.856939,74.867342,90.846536,67.212676,10.986481,,,Yes
+604,Jeetu Decider 2B,Jeetu456 (Hugging Face),Yes,ranked,1.236085,41.663434,10.191329,73.135538,90.899241,85.877961,,,No
+607,"JevAct (einptein, jev1-2b-v2)",einptein,No,ranked,1.11,28.77,10.1,47.44,76.36,68.56,0.3,5.7,No
+608,D1A on Gemma 4 E2B (JohnP1 d1a-e2b),JohnP1 (Hugging Face),Yes,ranked,0.849391,45.493951,8.855548,82.132354,93.269679,84.028609,,,No
+609,smalljev semantic-v9,Aditya (isHeSatoshi),Yes,ranked,0.77189,42.95073,8.670534,77.230926,90.119727,60.774692,0.246564,1.643208,No
+610,Gutsy 0.8B v0.3,Omar / @kouhxp,Yes,ranked,0.762689,42.248491,8.600979,75.896003,71.567895,84.910997,,,No
+611,Vega-U (Qwen3.5-4B reader),Nandakishor M,Yes,ranked,0.737692,42.63531,8.456733,76.813886,88.819959,79.443489,,,No
+612,PurpleMIST-Mini-1.0 (Olaverse),Olaverse,Yes,ranked,0.723945,43.031846,8.37758,77.686113,88.54014,86.346441,,,No
+613,kev 0.6B (research preview),Jared Palmer,Yes,ranked,0.545062,36.932672,7.598789,66.266556,91.487348,84.200676,,,No
+614,"jul fast (usejul/jul-decision-minicpm5-2b: MiniCPM5-2B fine-tune with a pointer head, option probabilities from one pass, self-hosted via `jul serve`)",Julien Lestel / @jlestel (JuL),Yes,ranked,0.517234,42.62929,7.464512,77.794068,90.559298,68.987098,0.23984,1.118489,No
+615,OpenDecision (ModernBERT-large zero-shot),Deepan Wadhwa,Yes,ranked,0.508496,37.995645,7.425225,68.566064,86.36099,79.107049,0.209154,1.114059,No
+616,"ClassOne Gemma 4 E2B (Gemma-4-E2B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,0.500014,15.208879,7.802105,22.615653,93.079212,85.790781,,,No
+617,Qwen3.5-0.8B Decision Model (Mourad Ghafiri),Mourad Ghafiri,Yes,ranked,0.474998,42.626924,7.297271,77.956577,55.907474,86.074806,,,No
+618,Fastino GLiNER-2.5-Decide (hosted API),Fastino,No,ranked,0.343399,34.572116,7.011351,62.132881,84.984478,45.815586,0.107786,1.039662,No
+619,Deem 0.8B v1,LibertAI,Yes,ranked,0.324746,18.079517,6.531204,29.62783,84.832827,86.84459,,,No
+620,"Decision Fast (FlyMy.AI, v53a)",FlyMy.AI (@denti),Yes,ranked,0.299562,40.594032,6.110691,75.077372,91.472239,86.643261,,,No
+621,"Quyet-1.0-Small-EN (Chinh Nguyen, ModernBERT-base encoder with fixed heads)",Chinh Nguyen (ncchinh),Yes,ranked,0.29239,39.538077,6.054813,73.021341,94.889507,89.112965,0.055076,0.857065,No
+622,"ClassOne Qwen 3.5 2B (Qwen3.5-2B backbone with ClassOne decision heads, schema-constrained single forward pass, self-hosted)",Thiago Silva / @devops_thiago,Yes,ranked,0.240369,19.218889,5.814528,32.62325,92.941821,85.837306,,,No
+623,Laya typed-decisions,Convai Innovations,Yes,ranked,0.216366,44.220618,5.471271,82.969965,69.340795,82.529428,0.038429,0.588797,No
+624,Vega-U (Qwen3.5-0.8B reader),Nandakishor M,Yes,ranked,0.20081,36.13823,5.342899,66.933561,73.056486,85.77194,,,No
+625,"WaterSheep (Samrat Dutta, ModernBERT-base encoder with calibrated heads, served by the author's own `watersheep --serve`)",Samrat Dutta,Yes,ranked,0.194797,35.543102,5.30524,65.780965,77.392702,68.671365,0.067788,0.594733,No
+626,openJev Verdict 1.4,Hemant (heman10x),Yes,ranked,0.172165,40.367404,5.035901,75.698907,80.935593,86.623135,0.037382,0.46703,No
+627,Raw Qwen3 0.6B direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,0.167919,8.247747,5.554865,10.940629,93.428093,84.137474,,,No
+628,"lev-350m (Franck Verrot, LFM2.5-350M)",Franck Verrot (franckverrot),Yes,ranked,0.153756,43.345904,4.827562,81.864245,93.762577,80.037978,0.036595,0.391152,No
+629,Raw Qwen3 1.7B direct logits,Alibaba Qwen / neutral reproduction,Yes,ranked,0.137925,8.320307,5.124287,11.516327,93.095393,84.137474,,,No
+630,kev 0.5B,Jared Palmer,Yes,ranked,0.1319,32.90231,4.598434,61.206185,92.390611,84.195729,,,No
+631,"Jez-small-1.0.0 (pragmaticfrontier, Qwen3.5-0.8B label-logit decision model, author server, self-hosted)",pragmaticfrontier (Hugging Face),Yes,ranked,0.131045,43.232306,4.560235,81.904376,92.508291,86.20982,,,No
+632,"openJev Verdict (heman10x, ModernBERT-base 151M)",Hemant (heman10x),Yes,ranked,0.096456,26.632203,4.14964,49.114766,78.451857,86.623135,0.016676,0.274537,No
+633,"Quyet-1.0-Small (Chinh Nguyen, SEA-LION-ModernBERT-300M encoder with fixed heads)",Chinh Nguyen (ncchinh),Yes,ranked,0.089637,32.492364,4.019046,60.965681,94.902808,79.562612,0.02096,0.303209,No
+634,Reflex Instinct 0.6B (Atlas AI),Atlas AI / @leemadov,Yes,ranked,0.085134,38.556357,3.960062,73.152653,58.971714,86.3601,,,No
+635,"watt-flash-0.1 (Zaitgeist Labs, 140M mmBERT-small encoder with an option-marker scorer, one forward pass per request, self-hosted)",Zaitgeist Labs / Christian Oezbek (GitHub @coezbek / @zaitgeist-charly),Yes,ranked,0.074529,41.569073,3.759263,79.378882,73.828609,89.002532,0.004015,0.378286,No
+636,"Quyet-1.0-Tiny (Chinh Nguyen, mmBERT-small encoder (16 layers kept) with fixed heads)",Chinh Nguyen (ncchinh),Yes,ranked,0.070647,31.080529,3.696477,58.46458,95.077962,88.435906,0.019766,0.2734,No
+637,Phocinae-Largha-150M-v1,Phocinae / NovelNexus AI,Yes,ranked,0.065526,30.240174,3.609767,56.870581,76.507019,95.306677,0.007598,0.224929,No
+638,Liquid AI d1-omni-600M,Liquid AI,Yes,ranked,0.049056,32.791105,3.261585,62.320625,93.992441,73.103916,0.007929,0.338965,No
+639,Vega 0.8B,Nandakishor M,Yes,ranked,0.040388,32.994691,3.053296,62.936086,89.163381,68.0312,,,No
+640,open-jev-deberta-v3-large (local CPU),Kotoba Labs,Yes,ranked,0.032353,35.397661,2.829341,67.96598,67.31986,77.592235,0.001609,0.164495,No
+641,modernbert-jev v2,ksonny4 / @kubelpe,Yes,ranked,0.025389,34.646633,2.610747,66.682519,57.799247,70.369927,0.000897,0.129844,No
+642,Julia-1 (Supersonic Labs),Supersonic Labs / @supersonicai (Hugging Face SupersonicLabs),Yes,ranked,0.0194,9.854655,2.441273,17.268036,77.746639,89.748593,0.000703,0.139491,No
+643,"verdict-small (Manavarya09, multilingual-e5-small 118M)",Manavarya09 (Manav),Yes,ranked,0.01899,37.630857,2.34171,72.920004,88.747448,100.0,0.000348,0.128526,No
+644,"Tacet Sonata (CodePawl, 144M packed encoder on mmBERT-small, option-marker softmax in one pass, in-process via the author's tacet package)",CodePawl / @anxuanng,Yes,ranked,0.015686,24.235271,2.209691,46.260851,79.169759,89.014674,0.001014,0.1115,No
+645,"Laya (Convai Innovations, ModernBERT-large 421M)",Convai Innovations,Yes,ranked,0.008559,32.50715,1.791034,63.223266,72.744383,84.894028,0.000202,0.067104,No
+646,Mixedbread mxbai-rerank-base-v2,Mixedbread,Yes,ranked,0.002274,43.874216,1.140707,86.607725,92.056009,60.335893,4e-06,0.032179,No
+647,Laya multilingual,Convai Innovations,Yes,ranked,3.8e-05,16.971883,0.287918,33.655847,76.951395,82.155165,0.0,0.016095,No
+648,Certo v1 (AltSlate Labs),AltSlate Labs,Yes,ranked,1.3e-05,43.174372,0.202787,86.145957,92.447973,96.91308,0.0,0.004428,No
+649,"CLM-8B (Contrastive-LM, clm-latest)","Contrastive-LM (Kwok, Kang, Suresh, Saad-Falcon, Pavone, Ré, Mirhoseini)",Yes,ranked,4e-06,20.081855,0.130756,40.032954,91.721963,73.744629,,,No
+650,BAAI bge-reranker-v2-m3,BAAI,Yes,ranked,0.0,44.082796,0.065122,88.100469,93.567874,59.325605,0.0,0.008573,No
+651,Alibaba GTE Reranker ModernBERT-base,Alibaba-NLP,Yes,ranked,0.0,41.727812,0.0,83.455623,93.505371,69.269654,0.0,0.003663,No
+651,Mirror,Bluusun,Yes,ranked,0.0,25.806386,0.0,51.612772,74.039357,89.273008,0.0,0.0,No
+651,Open Jev JSON Canvas (JoshuaSP),JoshuaSP,Yes,ranked,0.0,30.596109,61.192218,0.0,85.234078,70.675034,,,No
+651,Qwen3.8 27B (Chutes TEE),Qwen / Chutes,Yes,ranked,0.0,48.59,33.36,63.81,54.99,0.0,0.0,0.0,No
+,PieDecision-4B-v1.3,letoan9319,Yes,partial,74.801389,69.080653,50.385208,87.776099,96.586168,84.162504,,,No
 ,metask-jev-rain-12B,,Yes,wrapper,73.079104,78.296465,66.748774,89.844156,75.190613,65.258205,,,No
 ,classifier.dev (fast tier),mrmps (@michael_chomsky),No,wrapper,71.35,78.25,65.16,91.33,78.21,58.89,67.79,74.01,No
+,Sanad-Duet,johnthegreat,Yes,ensemble,65.040934,87.742503,76.47491,99.010097,83.506423,47.75158,,,No
+,Logits-Sigma-1-Duo,logitshq,Yes,ensemble,49.311546,82.998743,70.557429,95.440058,79.057035,43.16838,,,No
+,PieDecision-2-2B,letoan9319,Yes,partial,32.082795,57.773142,35.350819,80.195465,95.907717,89.777414,,,No
+,PieDecision-0.8B-v1.3,letoan9319,Yes,partial,25.943326,54.010038,32.520308,75.499769,98.255858,90.490956,,,No
 ,Alibaba decision-model,Alibaba Cloud (Model Studio),Yes,unranked,,,,,80.008487,54.193302,,,No
 ,"APUS-OpenJev-v1-35B-A3B (merged bf16 checkpoint-5949 MoE on Qwen3.5-35B-A3B, their own native runtime, full depth, self-hosted)",APUS AI-LAB (@cryptoSUN2049),Yes,listed,,60.362298,52.808647,67.91595,80.33899,,,,No
 ,APUS-Reflex2.1,APUS (submitter),Yes,unranked,,80.285289,71.955567,88.61501,88.868191,,,,No
@@ -413,13 +667,18 @@ rank,model,author,open_weights,listing,composite,capability,intelligence,calibra
 ,"Bongard-mini (AgentBull, T5Gemma-2 4B-4B)",AgentBull (@0xDing),Yes,listed,,54.785837,25.213893,84.357781,90.46278,,,,No
 ,DecisionNode Flash,Bynn,No,unranked,,65.959851,45.176901,86.742802,90.911864,,,,No
 ,DecisionNode,Bynn,No,unranked,,74.394497,58.166047,90.622948,82.666435,,,,No
-,"jevora-9b-v1 (kadirbekovvv / doxanocap, Qwen3.5-9B-Base derivative)",kadirbekovvv,Yes,listed,,36.92431,18.416504,55.432116,90.40621,,,,No
-,"Kev-9B v2 (Jared Palmer, Qwen3.5-9B-Base LoRA + pointer head)",jaredpalmer,Yes,listed,,61.498059,36.224789,86.771328,89.017658,,,,No
 ,"Nagi-HUGE 12B (nagisanzenin, Gemma-4-12B LoRA)",nagisanzenin,Yes,listed,,64.039956,54.806645,73.273267,88.382938,,,,No
 ,Nemotron Deciffusion 8B v2 (pst2154),pst2154,Yes,listed,,69.319797,49.60039,89.039203,87.359103,,,,No
-,PurpleMIST-Flash-1.0 (Olaverse),Olaverse (Hugging Face olaverse; benchmarkheaven.com/submit ref 6195A889),Yes,listed,,60.110744,36.576696,83.644792,87.712575,,,,No
-,"RYOTIDE-Gemma (csabag, Gemma-4-E4B stock weights)",csabag,Yes,listed,,54.522267,35.358086,73.686448,89.07386,,,,No
 ,"TDE general large v0.1 (tdelab, ModernBERT-large encoder)",tdelab,Yes,listed,,30.85255,5.640753,56.064346,93.947498,,,,No
 ,Trio-Spark v1.3 (MachineFi),MachineFi,No,listed,,57.0259,28.409113,85.642688,76.180584,,,,No
 ,uRun Sense,uRun,Yes,unranked,,,,,79.379833,66.659226,,,No
 ,APUS_Reflex2.2 (3 Dec draw),gump2049 (Hugging Face),Yes,unranked,,83.865065,72.904036,94.826093,90.681535,,,,No
+,Prism,daruokta,Yes,unranked,,63.053967,27.872806,98.235128,90.666844,,,,No
+,H2O-Lightning-4B-Nemotron-Nano,H2O.ai,Yes,unranked,,60.967449,45.620659,76.314239,95.929418,,,,No
+,Bielik-One 7B v3.0,SpeakLeash,Yes,unranked,,63.576989,35.905345,91.248632,90.685981,,,,No
+,Bielik-One 11B v3.1,SpeakLeash,Yes,unranked,,65.510966,40.363122,90.65881,88.667314,,,,No
+,RWKV7-Decision-2.9B v1.1,RWKV-Agent-Lab,Yes,unranked,,61.453738,32.598037,90.309439,93.207848,,,,No
+,D-Edge-Decision,deshwalmahesh,Yes,unranked,,67.551478,43.880797,91.22216,94.286951,,,,No
+,Tsukuyomi Decision 1,matsuage-kiyoaki,Yes,unranked,,53.19672,18.601808,87.791632,92.563044,,,,No
+,Larva 64M,yugeshkarunamurthy,Yes,unranked,,58.21055,16.421099,100.0,96.982031,,,,No
+,Cortex-0.59B System-One,Visthar Solutions (siddiVinayaka),Yes,unranked,,47.028569,16.421099,77.636038,90.438899,,,,No
